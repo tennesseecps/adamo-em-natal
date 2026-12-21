@@ -2,6 +2,8 @@
     "schemaVersion":  1,
     "categories":  [
                        "Atividades aquáticas",
+                       "Barco ou catamarã",
+                       "Buggy e quadriciclo",
                        "Comprinhas",
                        "Gastronomia",
                        "Histórico e cultural",
@@ -10,7 +12,10 @@
                        "Pôr do sol",
                        "Praia",
                        "Programação cultural",
-                       "Trilha"
+                       "Trilha",
+                       "Turismo científico",
+                       "Turismo esportivo",
+                       "Turismo rural"
                    ],
     "activities":  [
                        {
@@ -2865,6 +2870,1470 @@
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
                            "eventDate":  "2027-01-02"
+                       },
+                       {
+                           "id":  "recMJIW1REzZLEDcj",
+                           "name":  "Auto do Potengi",
+                           "category":  "Barco ou catamarã",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recbF5IyfVLI9WtlQ",
+                           "name":  "Barra do Cunhaú com barco e transporte",
+                           "category":  "Barco ou catamarã",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rechyDbv71wFYWJOY",
+                           "name":  "City tour histórico + barco no Potengi",
+                           "category":  "Barco ou catamarã",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recUCFMzjrfsZYJ9U",
+                           "name":  "Entardecer na Lagoa de Guaraíras",
+                           "category":  "Barco ou catamarã",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recVWbyHJagZDK95s",
+                           "name":  "Forró a bordo no Potengi",
+                           "category":  "Barco ou catamarã",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recyLDfXhhWT9mSLq",
+                           "name":  "Galinhos com barco e transporte",
+                           "category":  "Barco ou catamarã",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recnU8KKEbOMHvvIr",
+                           "name":  "Passeio ecológico em Barra do Cunhaú",
+                           "category":  "Barco ou catamarã",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recLnK33GBrC9Mj1F",
+                           "name":  "Pôr do sol no Rio Potengi",
+                           "category":  "Barco ou catamarã",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recR2YkH7fXWIIjik",
+                           "name":  "Roteiro interior litorâneo",
+                           "category":  "Barco ou catamarã",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rece1GfWfwUu6zOxY",
+                           "name":  "Roteiro Natal histórico",
+                           "category":  "Barco ou catamarã",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recmIYiVln09fBNCl",
+                           "name":  "Roteiro natureza e gastronomia",
+                           "category":  "Barco ou catamarã",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec4NjmizB5PgNQoD",
+                           "name":  "Roteiro Pipa e entardecer",
+                           "category":  "Barco ou catamarã",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recR1nn5rvxbRAF1S",
+                           "name":  "Circuito das lagoas do litoral sul",
+                           "category":  "Buggy e quadriciclo",
+                           "subcategory":  "Buggy",
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recoBHCx9awtmPDaj",
+                           "name":  "Dunas fixas de Genipabu",
+                           "category":  "Buggy e quadriciclo",
+                           "subcategory":  "Buggy",
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recGDTzzxx9tQaygZ",
+                           "name":  "Dunas móveis de Genipabu",
+                           "category":  "Buggy e quadriciclo",
+                           "subcategory":  "Buggy",
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec7AsIlMlKQREWGM",
+                           "name":  "Litoral norte + dunas móveis",
+                           "category":  "Buggy e quadriciclo",
+                           "subcategory":  "Buggy",
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recWQeOm5SOJcgjf5",
+                           "name":  "Litoral norte tradicional",
+                           "category":  "Buggy e quadriciclo",
+                           "subcategory":  "Buggy",
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recbaUwTiAXmiP0pW",
+                           "name":  "Litoral sul até Pipa",
+                           "category":  "Buggy e quadriciclo",
+                           "subcategory":  "Buggy",
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recDrzJEYBBSZXQpF",
+                           "name":  "Lagoa do Carcará",
+                           "category":  "Buggy e quadriciclo",
+                           "subcategory":  "Quadriciclo",
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec3ATvAvfqVRW7sk",
+                           "name":  "Pipa, Barra do Cunhaú",
+                           "category":  "Buggy e quadriciclo",
+                           "subcategory":  "Quadriciclo",
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recu9pFkRLoPeYTyb",
+                           "name":  "Pipa, Cacimbinhas e pôr do sol",
+                           "category":  "Buggy e quadriciclo",
+                           "subcategory":  "Quadriciclo",
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recBPhhAKKWzdjjqF",
+                           "name":  "Pipa, Chapadão e Sibaúma",
+                           "category":  "Buggy e quadriciclo",
+                           "subcategory":  "Quadriciclo",
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "receS8FlNkScPqqvp",
+                           "name":  "Pipa, Dunas de Malembá",
+                           "category":  "Buggy e quadriciclo",
+                           "subcategory":  "Quadriciclo",
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recdbK5iOtsuqRyIK",
+                           "name":  "Pirangi, quatro lagoas",
+                           "category":  "Buggy e quadriciclo",
+                           "subcategory":  "Quadriciclo",
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recImXXcIaqWS1kQL",
+                           "name":  "Pirangi, três lagoas",
+                           "category":  "Buggy e quadriciclo",
+                           "subcategory":  "Quadriciclo",
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec81IfkUDNRr4tZV",
+                           "name":  "Cajueiro de Pirangi",
+                           "category":  "Turismo científico",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recfMFY0OiSywVD7w",
+                           "name":  "Centro de Cultura Espacial da Barreira do Inferno",
+                           "category":  "Turismo científico",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec8czNuZmqtXXZg8",
+                           "name":  "Museu Câmara Cascudo",
+                           "category":  "Turismo científico",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recqBsAziljusV9Dp",
+                           "name":  "Museu de Ciências Morfológicas da UFRN",
+                           "category":  "Turismo científico",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec0J7QoROMKyFG3v",
+                           "name":  "Parque das Ciências da UFRN",
+                           "category":  "Turismo científico",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recUuaaHCkiVQKQId",
+                           "name":  "Planetário de Parnamirim",
+                           "category":  "Turismo científico",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "receBIpSFkLPE0FX4",
+                           "name":  "Roteiro aeroespacial",
+                           "category":  "Turismo científico",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recmnlc73tonQd2KY",
+                           "name":  "Roteiro ciência e litoral",
+                           "category":  "Turismo científico",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recdcJTVAdBLqlzPN",
+                           "name":  "Roteiro ciências naturais",
+                           "category":  "Turismo científico",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recztQXhW1lEqGSI4",
+                           "name":  "Arena Tour",
+                           "category":  "Turismo esportivo",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec84yXHZhVvhkwXw",
+                           "name":  "Beach tennis ou vôlei",
+                           "category":  "Turismo esportivo",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recfyAL0hIZbSxCMQ",
+                           "name":  "Boliche",
+                           "category":  "Turismo esportivo",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recZU8ZXITFrPSK7Y",
+                           "name":  "Boliche e sinuca",
+                           "category":  "Turismo esportivo",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec3RPVqCFllnoT4Z",
+                           "name":  "Chute a gol",
+                           "category":  "Turismo esportivo",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recI2bbgPdAMHJbZ6",
+                           "name":  "Ciclismo",
+                           "category":  "Turismo esportivo",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rechpl06UhCG7VCZp",
+                           "name":  "Corrida ou caminhada esportiva",
+                           "category":  "Turismo esportivo",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recA8mX3u6u0V0kGz",
+                           "name":  "Escalada em rocha",
+                           "category":  "Turismo esportivo",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recZlbDL5AtcWZu9F",
+                           "name":  "Escalada indoor",
+                           "category":  "Turismo esportivo",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rechtcXdXNGoWgMxW",
+                           "name":  "Roteiro aventura esportiva",
+                           "category":  "Turismo esportivo",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recvBwPF9zgTpyATO",
+                           "name":  "Roteiro esporte e diversão",
+                           "category":  "Turismo esportivo",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recbzKd4uv3M6g65X",
+                           "name":  "Roteiro esporte e natureza",
+                           "category":  "Turismo esportivo",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recF2NrlmaMeen6Cc",
+                           "name":  "Roteiro futebol",
+                           "category":  "Turismo esportivo",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recS6AsvzUVaAZ9ng",
+                           "name":  "Casa das 7 Evas",
+                           "category":  "Turismo rural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec8w45iDzC1jEWCn",
+                           "name":  "Engenho Lagoa do Fumo",
+                           "category":  "Turismo rural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recL6Bq7J2r52AMqL",
+                           "name":  "Engenho Olho D’Água",
+                           "category":  "Turismo rural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rectZhPNfYvnGn8iR",
+                           "name":  "Fazenda Capiba",
+                           "category":  "Turismo rural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recmnv8yHNBn4rxBY",
+                           "name":  "Fazenda São João",
+                           "category":  "Turismo rural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recN1WTJKWaABk7b5",
+                           "name":  "Fazenda Terra Bonita",
+                           "category":  "Turismo rural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec8G5fKaNED4TESl",
+                           "name":  "Hotel Fazenda Vale Verde",
+                           "category":  "Turismo rural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recobZn18BNzDsLou",
+                           "name":  "Rancho Trevo",
+                           "category":  "Turismo rural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recJkAI4wakRr4BFM",
+                           "name":  "Roteiro dos Engenhos",
+                           "category":  "Turismo rural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec6zHQ4DtstlGBcQ",
+                           "name":  "Roteiro fazenda e lazer",
+                           "category":  "Turismo rural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec58keprqkIL8xs9",
+                           "name":  "Roteiro gastronomia rural",
+                           "category":  "Turismo rural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recrfApffpgMgYxOs",
+                           "name":  "Roteiro história açucareira",
+                           "category":  "Turismo rural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recjlzcHphkPMkduH",
+                           "name":  "Roteiro interior serrano",
+                           "category":  "Turismo rural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec02aVrPA7l48L89",
+                           "name":  "Villas da Serra",
+                           "category":  "Turismo rural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
                        }
                    ]
 }

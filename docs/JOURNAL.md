@@ -66,3 +66,13 @@
 - Datas publicas de eventos mantidas em eventDate.
 - Precos e links importados, sujeitos a revisao editorial.
 - Proximo passo: E02.3C.
+
+## E02.3C - Conclusao da importacao
+
+- 61 novas atividades em 5 categorias.
+- Acumulado: 182 atividades em 15 categorias.
+- Registros anteriores preservados integralmente.
+- Buggy e quadriciclo reunidos com subcategorias.
+- Importacao unica concluida.
+- Sincronizacao permanente dispensada.
+- Proximo passo: E02.5, validacao publica.
