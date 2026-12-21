@@ -178,7 +178,7 @@ Incorporar os cuidados ao desenvolvimento.
 - [x] E01.2 Criar estrutura e documentacao.
 - [x] E01.3 Inicializar frontend.
 - [x] E01.4 Configurar GitHub Actions e Pages.
-- [ ] E01.5 Realizar primeiro deploy.
+- [x] E01.5 Realizar primeiro deploy.
 
 ### E02 - Dados e Airtable
 
@@ -282,18 +282,24 @@ Data: 2026-12-21.
 
 - E01.4 concluida: GitHub Pages e workflow configurados.
 
+- E01.5 concluida: primeiro deploy aprovado.
+- E01 integralmente concluida.
+- GitHub Actions: success.
+- Website e assets: HTTP 200.
+- Workflow run: 50776980802.
+- URL: https://tennesseecps.github.io/adamo-em-natal/
+
 Ainda nao implementados:
 - Interface definitiva do frontend.
 - Backend.
 - Banco de dados.
 - Sincronizacao Airtable.
-- Primeiro deploy e validacao publica.
+
 - Configuracao do tunnel para esta aplicacao.
 
 ## 11. Proximo passo
 
-E01.5 - Verificar primeiro deploy pelo GitHub Actions
-e confirmar acesso publico ao frontend.
+E02 - Dados e integracao com Airtable.
 
-URL esperada:
-https://tennesseecps.github.io/adamo-em-natal/
+Apresentar as subetapas da E02 para discussao
+antes de iniciar a implementacao.

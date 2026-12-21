@@ -37,3 +37,13 @@
 - Publicacao automatica configurada na branch main.
 - Primeiro deploy acionado pelo push.
 - Proximo passo: E01.5.
+
+## 2026-12-21 | E01.5
+
+- Primeiro deploy concluido com sucesso.
+- GitHub Actions run 50776980802 aprovado.
+- Website, JavaScript e CSS retornaram HTTP 200.
+- Titulo HTML validado.
+- Nenhuma alteracao adicional de infraestrutura.
+- E01 integralmente concluida.
+- Proximo passo: E02 - Dados e Airtable.
