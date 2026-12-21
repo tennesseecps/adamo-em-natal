@@ -1,3 +1,6 @@
+import { AgendaProposal } from '../components/AgendaProposal'
+import { useAgenda } from '../lib/useAgenda'
+import type { AgendaItem } from '../lib/agenda'
 import { useEffect, useState } from 'react'
 import type { Activity, Catalog } from '../lib/catalog'
 import { normalizeSearch } from '../lib/catalog'
@@ -78,6 +81,7 @@ function RankingContent({
   catalog: Catalog
 }) {
   const { signOut, identify } = useAuth()
+  const { items: agendaItems } = useAgenda()
 
   const [result, setResult] = useState<RankingResult | null>(null)
   const [loading, setLoading] = useState(true)
@@ -298,6 +302,7 @@ function RankingContent({
                   activity={activity}
                   total={result.participant_count}
                   maximum={result.maximum_score}
+                  agendaItems={agendaItems}
                 />
               ))}
             </div>
@@ -313,11 +318,13 @@ function RankingRow({
   activity,
   total,
   maximum,
+  agendaItems,
 }: {
   item: RankingItem
   activity: Activity
   total: number
   maximum: number
+  agendaItems: AgendaItem[]
 }) {
   return (
     <Card className="space-y-3 p-4">
@@ -392,6 +399,7 @@ function RankingRow({
         <span>{item.voted_count}/{total} participantes votaram</span>
         <span>Favoritos: {item.favorite_count}</span>
       </div>
+      <AgendaProposal activity={activity} items={agendaItems} />
     </Card>
   )
 }

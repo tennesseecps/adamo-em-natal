@@ -1,3 +1,5 @@
+import { AgendaProposal } from '../components/AgendaProposal'
+import { useAgenda } from '../lib/useAgenda'
 import { ActivityComments } from '../components/ActivityComments'
 import { PreferenceControls } from '../components/PreferenceControls'
 import { useState } from 'react'
@@ -56,6 +58,7 @@ export function ActivityDetail({
   catalog: Catalog
   route: Route
 }) {
+  const { items: agendaItems } = useAgenda()
   const [shareStatus, setShareStatus] = useState('')
 
 
@@ -219,6 +222,7 @@ export function ActivityDetail({
 
       <Card className="p-5">
         <PreferenceControls activityId={activity.id} />
+                <AgendaProposal activity={activity} items={agendaItems} />
       </Card>
 
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">

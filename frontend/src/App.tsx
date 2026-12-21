@@ -1,3 +1,4 @@
+import { Agenda } from './pages/Agenda'
 import { Ranking } from './pages/Ranking'
 import { CollaborationProvider } from './components/CollaborationProvider'
 import { Favorites } from './pages/Favorites'
@@ -109,7 +110,7 @@ function AppContent() {
       </header>
 
       <main className="app-shell pb-28 pt-5 md:pb-12 md:pt-8">
-        {route.page === 'inicio' || route.page === 'explorar' || route.page === 'favoritos' || route.page === 'ranking' ? (
+        {route.page === 'inicio' || route.page === 'explorar' || route.page === 'favoritos' || route.page === 'ranking' || route.page === 'agenda' ? (
           error ? (
             <div className="space-y-4 text-center" role="alert">
               <EmptyState
@@ -131,6 +132,8 @@ function AppContent() {
             <Home catalog={catalog} />
           ) : route.page === 'ranking' ? (
             <Ranking catalog={catalog} />
+          ) : route.page === 'agenda' ? (
+            <Agenda catalog={catalog} />
           ) : route.page === 'favoritos' ? (
             <Favorites catalog={catalog} />
           ) : route.activityId ? (

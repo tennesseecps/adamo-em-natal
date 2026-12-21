@@ -520,3 +520,31 @@ Proxima jornada: E07.
 Ponto de retomada: discussao funcional E07.1.
 Backup SQLite permanece prioritario e pendente.
 Enriquecimento fotografico permanece suspenso.
+
+
+## 2026-12-21 - E07.0 e E07.1
+
+Inicio operacional: 11:10:23.
+E07.0: backup SQLite consistente.
+E07.1A: 11:10:59 a 11:14:13.
+E07.1B: 11:14:13 a 11:16:25.
+E07.1C: 11:16:25 a 11:18:08.
+E07.1D: validacao manual aprovada em oito cenarios.
+
+Entregas:
+- API de propostas autenticadas.
+- Agenda coletiva e atividades personalizadas.
+- Integracao com catalogo, detalhes e ranking.
+- Edicao e retirada de propostas pendentes.
+- Separacao entre planejamento e agenda oficial.
+- Controle de visibilidade do codigo de acesso.
+
+Aprendizados:
+- Preview local exige origem CORS explicitamente autorizada.
+- Testes isolados da API podem usar Uvicorn e urllib sem adicionar dependencias.
+- Backup SQLite deve utilizar a API nativa de backup, preservando consistencia em WAL.
+- Manter testes proporcionais ao projeto pessoal.
+
+Validacao: backend 8/8; frontend lint/build OK;
+aceitacao manual 8/8. Propostas de teste retiradas.
+Proximo passo: E07.2.

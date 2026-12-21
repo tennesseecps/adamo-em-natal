@@ -1,3 +1,5 @@
+import { AgendaProposal } from '../components/AgendaProposal'
+import { useAgenda } from '../lib/useAgenda'
 import { PreferenceControls } from '../components/PreferenceControls'
 import { useCollaboration } from '../lib/collaborationContext'
 import { useAuth } from '../lib/authContext'
@@ -39,6 +41,7 @@ export function Explore({
   catalog: Catalog
   route: Route
 }) {
+  const { items: agendaItems } = useAgenda()
   const filters: ExploreParams = route
   const { session } = useAuth()
   const { preferences, loading } = useCollaboration()
@@ -481,6 +484,7 @@ export function Explore({
                   Ver detalhes →
                 </a>
                 <PreferenceControls activityId={activity.id} />
+                <AgendaProposal activity={activity} items={agendaItems} />
               </div>
             </Card>
           ))}

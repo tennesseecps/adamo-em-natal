@@ -1,0 +1,83 @@
+import { authenticatedRequest } from './auth'
+
+export type Period =
+  'morning' | 'afternoon' | 'evening' | 'all_day'
+
+export type AgendaStatus =
+  'proposed' | 'confirmed' | 'not_selected' | 'cancelled'
+
+export const periods: { value: Period; label: string }[] = [
+  { value: 'morning', label: 'Manh\u00e3' },
+  { value: 'afternoon', label: 'Tarde' },
+  { value: 'evening', label: 'Noite' },
+  { value: 'all_day', label: 'Dia inteiro' },
+]
+
+export const tripDays = Array.from({ length: 11 }, (_, index) => {
+  const date = new Date(Date.UTC(2026, 11, 29 + index))
+
+  return {
+    value: date.toISOString().slice(0, 10),
+    label: date.toLocaleDateString('pt-BR', {
+      weekday: 'short',
+      day: '2-digit',
+      month: '2-digit',
+      timeZone: 'UTC',
+    }),
+  }
+})
+
+export interface AgendaInput {
+  activity_id: string | null
+  title: string
+  day: string
+  period: Period
+  start_time: string | null
+  location: string | null
+  notes: string | null
+}
+
+export interface AgendaItem extends AgendaInput {
+  id: number
+  status: AgendaStatus
+  proposed_by: number | null
+  author: string | null
+  created_at: string
+  end_time: string | null
+  estimated_cost_cents: number | null
+  reservation_status: string | null
+}
+
+export function loadAgenda(token: string, signal?: AbortSignal) {
+  return authenticatedRequest<AgendaItem[]>(
+    token, '/agenda', { signal },
+  )
+}
+
+export function saveProposal(
+  token: string,
+  input: AgendaInput,
+  id?: number,
+) {
+  return authenticatedRequest<AgendaItem>(
+    token,
+    id === undefined ? '/agenda' : `/agenda/${id}`,
+    {
+      method: id === undefined ? 'POST' : 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(input),
+    },
+  )
+}
+
+export function withdrawProposal(token: string, id: number) {
+  return authenticatedRequest<{ status: string }>(
+    token, `/agenda/${id}`, { method: 'DELETE' },
+  )
+}
+
+export const agendaChangedEvent = 'adamo-agenda-changed'
+
+export function notifyAgendaChanged() {
+  window.dispatchEvent(new Event(agendaChangedEvent))
+}

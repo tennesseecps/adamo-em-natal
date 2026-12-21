@@ -1,3 +1,4 @@
+from app.agenda import router as agenda_router
 from app.collaboration import router as collaboration_router
 from app.auth import router as auth_router
 import os
@@ -23,7 +24,9 @@ app.add_middleware(
         os.getenv(
             "CORS_ORIGIN",
             "https://tennesseecps.github.io"
-        )
+        ),
+        "http://127.0.0.1:4173",
+        "http://localhost:4173",
     ],
     allow_credentials=False,
     allow_methods=[
@@ -55,3 +58,5 @@ def health():
 app.include_router(auth_router)
 
 app.include_router(collaboration_router)
+
+app.include_router(agenda_router)

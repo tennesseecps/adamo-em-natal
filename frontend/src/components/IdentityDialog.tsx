@@ -30,6 +30,7 @@ function errorMessage(error: unknown) {
 export function IdentityDialog({ onClose, onLogin }: Props) {
   const dialog = useRef<HTMLDialogElement>(null)
   const [code, setCode] = useState('')
+  const [showCode, setShowCode] = useState(false)
   const [participants, setParticipants] = useState<Participant[]>([])
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
@@ -62,6 +63,7 @@ export function IdentityDialog({ onClose, onLogin }: Props) {
     try {
       const session = await login(code.trim(), participant.id)
       setCode('')
+      setShowCode(false)
       onLogin(session)
     } catch (err) {
       setError(errorMessage(err))
@@ -107,7 +109,7 @@ export function IdentityDialog({ onClose, onLogin }: Props) {
           <label className="block text-sm font-semibold">
             {'C\u00f3digo de acesso'}
             <input
-              type="password"
+              type={showCode ? 'text' : 'password'}
               value={code}
               onChange={event => setCode(event.target.value)}
               autoComplete="off"
@@ -118,6 +120,14 @@ export function IdentityDialog({ onClose, onLogin }: Props) {
               disabled={busy}
               className="mt-2 w-full rounded-xl border border-black/15 px-4 py-3"
             />
+            <button
+              type="button"
+              aria-pressed={showCode}
+              onClick={() => setShowCode(value => !value)}
+              className="mt-1 min-h-11 text-xs font-semibold text-petroleum underline"
+            >
+              {showCode ? 'Ocultar c\u00f3digo' : 'Mostrar c\u00f3digo'}
+            </button>
           </label>
 
           <Button
@@ -153,6 +163,7 @@ export function IdentityDialog({ onClose, onLogin }: Props) {
             onClick={() => {
               setParticipants([])
               setCode('')
+      setShowCode(false)
               setError('')
             }}
           >

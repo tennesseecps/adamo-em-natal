@@ -53,11 +53,17 @@ CREATE TABLE IF NOT EXISTS agenda (
     activity_id TEXT,
     title TEXT NOT NULL,
     day TEXT NOT NULL,
+    period TEXT NOT NULL
+        CHECK(period IN (
+            'morning', 'afternoon', 'evening', 'all_day'
+        )),
     start_time TEXT,
     end_time TEXT,
+    location TEXT,
     status TEXT NOT NULL DEFAULT 'proposed'
         CHECK(status IN (
-            'proposed', 'confirmed', 'cancelled'
+            'proposed', 'confirmed',
+            'not_selected', 'cancelled'
         )),
     proposed_by INTEGER
         REFERENCES participants(id),
@@ -76,11 +82,48 @@ def connect():
     conn.execute("PRAGMA foreign_keys = ON")
     return conn
 
+def migrate_agenda(conn):
+    conn.execute("BEGIN IMMEDIATE")
+    try:
+        columns = {
+            row["name"]
+            for row in conn.execute("PRAGMA table_info(agenda)")
+        }
+
+        if "period" not in columns:
+            count = conn.execute(
+                "SELECT COUNT(*) FROM agenda"
+            ).fetchone()[0]
+
+            if count:
+                raise RuntimeError(
+                    "Legacy agenda contains records; "
+                    "manual migration required"
+                )
+
+            conn.execute("DROP TABLE agenda")
+
+            agenda_schema = (
+                "CREATE TABLE IF NOT EXISTS agenda ("
+                + SCHEMA.split(
+                    "CREATE TABLE IF NOT EXISTS agenda (", 1
+                )[1].split(");", 1)[0]
+                + ");"
+            )
+
+            conn.execute(agenda_schema)
+
+        conn.commit()
+    except Exception:
+        conn.rollback()
+        raise
+
 def initialize():
     conn = connect()
     try:
         conn.execute("PRAGMA journal_mode = WAL")
         conn.executescript(SCHEMA)
+        migrate_agenda(conn)
         conn.commit()
     finally:
         conn.close()

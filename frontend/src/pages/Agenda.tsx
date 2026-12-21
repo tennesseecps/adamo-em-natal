@@ -1,0 +1,612 @@
+import { useEffect, useRef, useState } from 'react'
+import type { Catalog, Activity } from '../lib/catalog'
+import { normalizeSearch } from '../lib/catalog'
+import { useAuth } from '../lib/authContext'
+import { useAgenda } from '../lib/useAgenda'
+import type { AgendaItem, Period } from '../lib/agenda'
+import {
+  periods,
+  tripDays,
+  withdrawProposal,
+  notifyAgendaChanged,
+} from '../lib/agenda'
+import { loadRanking } from '../lib/ranking'
+import type { RankingItem } from '../lib/ranking'
+import { routeHref } from '../lib/navigation'
+import { AgendaProposalDialog } from '../components/AgendaProposal'
+import {
+  Button,
+  Card,
+  EmptyState,
+  SectionHeading,
+  Tag,
+} from '../components/ui'
+
+type Mode = 'planning' | 'official'
+
+type Editor =
+  | { type: 'new'; day?: string }
+  | { type: 'catalog'; activity: Activity; day?: string }
+  | { type: 'custom'; day?: string }
+  | { type: 'edit'; item: AgendaItem }
+
+const periodOrder: Period[] = [
+  'all_day', 'morning', 'afternoon', 'evening',
+]
+
+const fieldClass =
+  'min-h-11 w-full rounded-xl border border-black/15 bg-white px-3 py-2 text-sm'
+
+export function Agenda({ catalog }: { catalog: Catalog }) {
+  const { session, checking, identify } = useAuth()
+
+  return (
+    <div className="space-y-5">
+      <SectionHeading
+        title="Agenda da viagem"
+        subtitle={'29 de dezembro a 8 de janeiro'}
+      />
+
+      {checking ? (
+        <p role="status" className="text-sm text-muted">
+          Carregando...
+        </p>
+      ) : !session ? (
+        <Card className="space-y-4 p-6 text-center">
+          <p className="text-sm text-muted">
+            Identifique-se para consultar e organizar a agenda.
+          </p>
+          <Button onClick={identify}>Identificar-se</Button>
+        </Card>
+      ) : (
+        <AgendaContent
+          key={session.token}
+          catalog={catalog}
+          token={session.token}
+          participantId={session.participant.id}
+        />
+      )}
+    </div>
+  )
+}
+
+function AgendaContent({
+  catalog,
+  token,
+  participantId,
+}: {
+  catalog: Catalog
+  token: string
+  participantId: number
+}) {
+  const { items, error, loading, reload } = useAgenda()
+  const { signOut, identify } = useAuth()
+
+  const [mode, setMode] = useState<Mode>('planning')
+  const [editor, setEditor] = useState<Editor | null>(null)
+  const [ranking, setRanking] = useState<RankingItem[]>([])
+  const [rankingError, setRankingError] = useState(false)
+  const [revision, setRevision] = useState(0)
+  const [busyId, setBusyId] = useState<number | null>(null)
+  const [withdrawId, setWithdrawId] = useState<number | null>(null)
+  const [feedback, setFeedback] = useState('')
+  const [failure, setFailure] = useState('')
+
+  useEffect(() => {
+    const controller = new AbortController()
+
+    loadRanking(token, controller.signal)
+      .then(result => {
+        if (!controller.signal.aborted) {
+          setRanking(result.items)
+          setRankingError(false)
+        }
+      })
+      .catch(() => {
+        if (!controller.signal.aborted) setRankingError(true)
+      })
+
+    return () => controller.abort()
+  }, [token, revision])
+
+  const rankingMap = new Map(
+    ranking.map(item => [item.activity_id, item]),
+  )
+
+  const confirmed = items.filter(
+    item => item.status === 'confirmed',
+  )
+
+  const proposed = items.filter(
+    item => item.status === 'proposed',
+  )
+
+  const visible = mode === 'official'
+    ? confirmed
+    : items.filter(item =>
+        item.status === 'confirmed' ||
+        item.status === 'proposed',
+      )
+
+  function refresh() {
+    reload()
+    setRevision(value => value + 1)
+  }
+
+  function add(day?: string) {
+    setFeedback('')
+    setFailure('')
+    setEditor({ type: 'new', day })
+  }
+
+  async function withdraw(item: AgendaItem) {
+    setBusyId(item.id)
+    setFailure('')
+    setFeedback('')
+
+    try {
+      await withdrawProposal(token, item.id)
+      notifyAgendaChanged()
+      setFeedback('Proposta retirada.')
+      setWithdrawId(null)
+    } catch (err) {
+      if (err instanceof Error && err.message === 'API HTTP 401') {
+        await signOut()
+        identify()
+        return
+      }
+
+      setFailure('N\u00e3o foi poss\u00edvel retirar a proposta.')
+    } finally {
+      setBusyId(null)
+    }
+  }
+
+  return (
+    <div className="space-y-5">
+      <Card className="space-y-4 p-4">
+        <div
+          role="group"
+          aria-label="Visualizacao da agenda"
+          className="grid grid-cols-2 gap-1 rounded-xl bg-sand/70 p-1"
+        >
+          {([
+            { value: 'planning', label: 'Planejamento' },
+            { value: 'official', label: 'Agenda oficial' },
+          ] as const).map(option => (
+            <button
+              key={option.value}
+              type="button"
+              aria-pressed={mode === option.value}
+              onClick={() => setMode(option.value)}
+              className={`min-h-11 rounded-lg px-2 text-sm font-semibold ${
+                mode === option.value
+                  ? 'bg-petroleum text-white'
+                  : 'text-petroleum'
+              }`}
+            >
+              {option.label}
+            </button>
+          ))}
+        </div>
+
+        <div className="grid grid-cols-2 gap-3 text-center">
+          <div className="rounded-xl bg-sand/40 p-3">
+            <p className="text-xl font-bold text-petroleum">
+              {loading || error ? '-' : confirmed.length}
+            </p>
+            <p className="text-xs text-muted">Confirmadas</p>
+          </div>
+          <div className="rounded-xl bg-sand/40 p-3">
+            <p className="text-xl font-bold text-petroleum">
+              {loading || error ? '-' : proposed.length}
+            </p>
+            <p className="text-xs text-muted">Pendentes</p>
+          </div>
+        </div>
+
+        <p className="text-sm text-muted">
+          {mode === 'planning'
+            ? 'Veja as propostas do grupo e as atividades confirmadas.'
+            : 'Veja somente as atividades confirmadas.'}
+        </p>
+
+        <div className="flex flex-wrap gap-2">
+          <Button onClick={() => add()}>
+            + Adicionar atividade
+          </Button>
+          <Button variant="secondary" onClick={refresh}>
+            Atualizar
+          </Button>
+        </div>
+      </Card>
+
+      {feedback && (
+        <p role="status" className="text-sm text-emerald-700">
+          {feedback}
+        </p>
+      )}
+
+      {failure && (
+        <p role="alert" className="text-sm text-red-700">
+          {failure}
+        </p>
+      )}
+
+      {rankingError && (
+        <p className="text-xs text-muted">
+          {'Pontua\u00e7\u00e3o do ranking temporariamente indispon\u00edvel.'}
+        </p>
+      )}
+
+      {loading ? (
+        <p role="status" className="text-sm text-muted">
+          Carregando agenda...
+        </p>
+      ) : error ? (
+        <Card className="space-y-3 p-4">
+          <p role="alert" className="text-sm text-red-700">
+            {error}
+          </p>
+          <Button variant="secondary" onClick={refresh}>
+            Tentar novamente
+          </Button>
+        </Card>
+      ) : (
+        <>
+          {visible.length === 0 && (
+            <EmptyState
+              title={mode === 'official'
+                ? 'Nenhuma atividade confirmada'
+                : 'Nenhuma atividade planejada'}
+              description={mode === 'official'
+                ? 'As atividades confirmadas aparecer\u00e3o aqui.'
+                : 'Comece adicionando uma atividade ou propondo uma experi\u00eancia do cat\u00e1logo.'}
+            />
+          )}
+
+          <div className="flex flex-wrap gap-2">
+            {tripDays.map(day => (
+              <button
+                key={day.value}
+                type="button"
+                onClick={() =>
+                  document.getElementById(`day-${day.value}`)
+                    ?.scrollIntoView({ block: 'start' })
+                }
+                className="min-h-11 rounded-xl bg-sand px-3 text-xs font-semibold text-petroleum"
+              >
+                {day.value.slice(8, 10)}/{day.value.slice(5, 7)}
+              </button>
+            ))}
+          </div>
+
+          {tripDays.map(day => {
+            const dayItems = visible.filter(
+              item => item.day === day.value,
+            )
+
+            return (
+              <section
+                key={day.value}
+                id={`day-${day.value}`}
+                className="scroll-mt-4 space-y-3"
+              >
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <div>
+                    <h2 className="text-lg font-bold capitalize text-petroleum">
+                      {day.label}
+                    </h2>
+                    {day.value === '2026-12-29' && (
+                      <p className="text-xs text-muted">Chegada</p>
+                    )}
+                    {day.value === '2027-01-08' && (
+                      <p className="text-xs text-muted">Partida</p>
+                    )}
+                  </div>
+                  <Button variant="ghost" onClick={() => add(day.value)}>
+                    + Adicionar
+                  </Button>
+                </div>
+
+                {dayItems.length === 0 ? (
+                  <Card className="p-4">
+                    <p className="text-sm text-muted">
+                      Nenhuma atividade neste dia.
+                    </p>
+                  </Card>
+                ) : periodOrder.map(period => {
+                  const entries = dayItems.filter(
+                    item => item.period === period,
+                  )
+
+                  if (!entries.length) return null
+
+                  return (
+                    <div key={period} className="space-y-2">
+                      <h3 className="text-xs font-bold uppercase tracking-wide text-muted">
+                        {periods.find(value =>
+                          value.value === period,
+                        )?.label}
+                      </h3>
+
+                      {entries.map(item => {
+                        const score = item.activity_id
+                          ? rankingMap.get(item.activity_id)
+                          : undefined
+
+                        const editable =
+                          item.status === 'proposed' &&
+                          item.proposed_by === participantId
+
+                        return (
+                          <Card key={item.id} className="space-y-3 p-4">
+                            <div className="flex flex-wrap items-center gap-2">
+                              <span className={`rounded-full px-3 py-1 text-xs font-semibold ${
+                                item.status === 'confirmed'
+                                  ? 'bg-emerald-100 text-emerald-800'
+                                  : 'bg-amber-100 text-amber-800'
+                              }`}>
+                                {item.status === 'confirmed'
+                                  ? 'Confirmada'
+                                  : 'Pendente'}
+                              </span>
+                              {item.start_time && (
+                                <Tag>{item.start_time}</Tag>
+                              )}
+                              {!item.activity_id && (
+                                <Tag>Personalizada</Tag>
+                              )}
+                            </div>
+
+                            {item.activity_id ? (
+                              <a
+                                href={routeHref('explorar', {
+                                  activityId: item.activity_id,
+                                })}
+                                className="block break-words font-semibold text-petroleum hover:underline"
+                              >
+                                {item.title}
+                              </a>
+                            ) : (
+                              <h4 className="break-words font-semibold text-petroleum">
+                                {item.title}
+                              </h4>
+                            )}
+
+                            {item.location && (
+                              <p className="break-words text-sm text-muted">
+                                {item.location}
+                              </p>
+                            )}
+
+                            {item.notes && (
+                              <p className="whitespace-pre-wrap break-words text-sm text-muted">
+                                {item.notes}
+                              </p>
+                            )}
+
+                            <div className="flex flex-wrap gap-x-4 gap-y-1 text-xs text-muted">
+                              {item.author && (
+                                <span>Proposta por {item.author}</span>
+                              )}
+                              {score && (
+                                <span>
+                                  {score.voted_count > 0
+                                    ? `Ranking: ${score.score} pts`
+                                    : 'Ainda sem votos'}
+                                </span>
+                              )}
+                            </div>
+
+                            {editable && (
+                              withdrawId === item.id ? (
+                                <div className="space-y-2 rounded-xl bg-sand/50 p-3">
+                                  <p className="text-sm">
+                                    Retirar esta proposta?
+                                  </p>
+                                  <div className="flex flex-wrap gap-2">
+                                    <Button
+                                      disabled={busyId !== null}
+                                      onClick={() => void withdraw(item)}
+                                    >
+                                      {busyId === item.id
+                                        ? 'Retirando...'
+                                        : 'Sim, retirar'}
+                                    </Button>
+                                    <Button
+                                      variant="ghost"
+                                      disabled={busyId !== null}
+                                      onClick={() => setWithdrawId(null)}
+                                    >
+                                      Cancelar
+                                    </Button>
+                                  </div>
+                                </div>
+                              ) : (
+                                <div className="flex flex-wrap gap-2">
+                                  <Button
+                                    variant="secondary"
+                                    disabled={busyId !== null}
+                                    onClick={() => {
+                                      setFeedback('')
+                                      setFailure('')
+                                      setEditor({ type: 'edit', item })
+                                    }}
+                                  >
+                                    Editar
+                                  </Button>
+                                  <Button
+                                    variant="ghost"
+                                    disabled={busyId !== null}
+                                    onClick={() => setWithdrawId(item.id)}
+                                  >
+                                    Retirar
+                                  </Button>
+                                </div>
+                              )
+                            )}
+                          </Card>
+                        )
+                      })}
+                    </div>
+                  )
+                })}
+              </section>
+            )
+          })}
+        </>
+      )}
+
+      {editor?.type === 'new' && (
+        <ActivityPicker
+          catalog={catalog}
+          onClose={() => setEditor(null)}
+          onCustom={() => setEditor({
+            type: 'custom',
+            day: editor.day,
+          })}
+          onSelect={activity => setEditor({
+            type: 'catalog',
+            activity,
+            day: editor.day,
+          })}
+        />
+      )}
+
+      {editor && editor.type !== 'new' && (
+        <AgendaProposalDialog
+          key={editor.type === 'edit'
+            ? `edit-${editor.item.id}`
+            : editor.type}
+          activity={editor.type === 'catalog'
+            ? editor.activity
+            : undefined}
+          item={editor.type === 'edit'
+            ? editor.item
+            : undefined}
+          initialDay={editor.type !== 'edit'
+            ? editor.day
+            : undefined}
+          onClose={() => setEditor(null)}
+          onSaved={() => {
+            setMode('planning')
+            setFeedback('Proposta salva.')
+          }}
+        />
+      )}
+    </div>
+  )
+}
+
+function ActivityPicker({
+  catalog,
+  onClose,
+  onSelect,
+  onCustom,
+}: {
+  catalog: Catalog
+  onClose: () => void
+  onSelect: (activity: Activity) => void
+  onCustom: () => void
+}) {
+  const dialog = useRef<HTMLDialogElement>(null)
+  const [query, setQuery] = useState('')
+  const [category, setCategory] = useState('')
+
+  useEffect(() => {
+    const element = dialog.current
+    element?.showModal()
+    return () => element?.close()
+  }, [])
+
+  const search = normalizeSearch(query)
+
+  const matches = catalog.activities.filter(activity =>
+    (!category || activity.category === category) &&
+    (!search || normalizeSearch([
+      activity.name,
+      activity.category,
+      activity.location,
+    ].filter(Boolean).join(' ')).includes(search)),
+  )
+
+  return (
+    <dialog
+      ref={dialog}
+      aria-labelledby="agenda-picker-title"
+      onCancel={event => {
+        event.preventDefault()
+        onClose()
+      }}
+      className="fixed inset-0 m-auto max-h-[90dvh] w-[calc(100%-32px)] max-w-lg overflow-y-auto rounded-3xl border-0 bg-white p-5 shadow-2xl backdrop:bg-black/40"
+    >
+      <div className="space-y-4">
+        <div className="flex items-start justify-between gap-3">
+          <h2 id="agenda-picker-title" className="section-title">
+            Adicionar atividade
+          </h2>
+          <button
+            type="button"
+            aria-label="Fechar"
+            onClick={onClose}
+            className="min-h-11 min-w-11 text-2xl text-muted"
+          >
+            &times;
+          </button>
+        </div>
+
+        <Button onClick={onCustom} className="w-full">
+          + Criar atividade personalizada
+        </Button>
+
+        <p className="text-sm font-semibold text-petroleum">
+          Ou escolha uma atividade do cat&aacute;logo
+        </p>
+
+        <input
+          type="search"
+          aria-label="Buscar atividade"
+          placeholder="Buscar pelo nome ou local"
+          value={query}
+          onChange={event => setQuery(event.target.value)}
+          className={fieldClass}
+        />
+
+        <select
+          aria-label="Categoria"
+          value={category}
+          onChange={event => setCategory(event.target.value)}
+          className={fieldClass}
+        >
+          <option value="">Todas as categorias</option>
+          {catalog.categories.map(value => (
+            <option key={value} value={value}>{value}</option>
+          ))}
+        </select>
+
+        <p className="text-xs text-muted">
+          {matches.length} atividades encontradas
+        </p>
+
+        <div className="max-h-[40dvh] space-y-2 overflow-y-auto">
+          {matches.map(activity => (
+            <button
+              key={activity.id}
+              type="button"
+              onClick={() => onSelect(activity)}
+              className="block min-h-11 w-full rounded-xl border border-black/10 p-3 text-left hover:bg-sand"
+            >
+              <span className="block text-sm font-semibold text-petroleum">
+                {activity.name}
+              </span>
+              <span className="text-xs text-muted">
+                {activity.category}
+              </span>
+            </button>
+          ))}
+        </div>
+      </div>
+    </dialog>
+  )
+}

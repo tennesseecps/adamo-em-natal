@@ -1104,3 +1104,27 @@ Retomada:
 - Ler STATE antes de qualquer implementacao.
 - Consultar JOURNAL somente quando necessario.
 - Iniciar pela discussao funcional da E07.1.
+
+
+## Atualizacao E07.1 - 2026-12-21
+
+- E07.0 concluida: backup SQLite consistente, integrity_check OK.
+- Backup: E:\backups\adamo-em-natal\adamo-20261221-111023-304.sqlite3
+- SHA256: 798B551FB29847B20AF7DA450C3CF0A3C8D75F10935EC88554DE03214464FBB1
+- Restauracao do backup ainda nao testada.
+- E07.1A concluida: API autenticada da agenda, migracao SQLite, validacao de datas, periodos, duplicidades e autoria.
+- Backend publicado no container existente. Volume e tunnel preservados.
+- E07.1B concluida: propostas pelo ranking, catalogo e detalhes, com indicadores de planejamento.
+- E07.1C concluida: agenda coletiva de 11 dias, quatro periodos, planejamento e agenda oficial.
+- Inclusao de atividades personalizadas, edicao e retirada pelo autor.
+- E07.1D: validacao manual local aprovada, 8/8.
+- Backend: 8/8 testes isolados aprovados.
+- Frontend: lint e build aprovados.
+- Modal de identificacao: controle mostrar/ocultar codigo.
+- CORS: origens locais localhost:4173 e 127.0.0.1:4173 autorizadas explicitamente.
+- Frontend sem polling ou novas dependencias.
+- Publicacao do frontend encaminhada neste commit; confirmar deploy.
+- Proxima etapa: E07.2, incorporar as oito atividades previamente decididas.
+- E07.3: confirmacao administrativa e tratamento de alternativas.
+- E07.4: reservas, custos e observacoes.
+- Enriquecimento fotografico permanece suspenso.
