@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { Catalog } from '../lib/catalog'
-import { categoryIcons } from '../lib/catalog'
+import { ActivityMedia } from '../components/ActivityMedia'
+import { safeExternalUrl } from '../lib/urls'
 import type { Route } from '../lib/navigation'
 import { routeHref } from '../lib/navigation'
 import { Button, Card, EmptyState, Tag } from '../components/ui'
@@ -54,7 +55,7 @@ export function ActivityDetail({
   route: Route
 }) {
   const [shareStatus, setShareStatus] = useState('')
-  const [imageFailed, setImageFailed] = useState(false)
+
 
   const activity = catalog.activities.find(
     item => item.id === route.activityId,
@@ -86,9 +87,17 @@ export function ActivityDetail({
     )
   }
 
-  const imageUrl = (activity.images ?? [])
-    .map(safeWebUrl)
-    .find((url): url is string => Boolean(url))
+  const editorial = activity.editorial
+  const rating = editorial?.rating
+
+  const validRating = rating &&
+    Number.isFinite(rating.value) &&
+    Number.isFinite(rating.scale) &&
+    rating.scale > 0 &&
+    rating.value >= 0 &&
+    rating.value <= rating.scale &&
+    rating.source &&
+    safeExternalUrl(rating.sourceUrl)
 
   const links = [...new Set(
     (activity.links ?? [])
@@ -121,7 +130,9 @@ export function ActivityDetail({
     },
     {
       label: 'Avaliação',
-      value: 'A confirmar',
+      value: validRating && rating
+        ? `${rating.value.toLocaleString('pt-BR')}/${rating.scale}`
+        : 'A confirmar',
     },
   ]
 
@@ -176,26 +187,7 @@ export function ActivityDetail({
         </p>
       )}
 
-      <div className="overflow-hidden rounded-[24px] bg-sand">
-        {imageUrl && !imageFailed ? (
-          <img
-            src={imageUrl}
-            alt={activity.name}
-            onError={() => setImageFailed(true)}
-            className="aspect-video w-full object-cover"
-          />
-        ) : (
-          <div className="flex aspect-video flex-col items-center justify-center gap-3">
-            <span aria-hidden="true" className="text-6xl">
-              {categoryIcons[activity.category] ?? '✨'}
-            </span>
-
-            <span className="text-xs text-muted">
-              Fotografia em preparação
-            </span>
-          </div>
-        )}
-      </div>
+      <ActivityMedia activity={activity} />
 
       <header className="space-y-3">
         <div className="flex flex-wrap gap-2">
@@ -234,6 +226,35 @@ export function ActivityDetail({
         ))}
       </div>
 
+      {validRating && rating && (
+        <p className="text-xs leading-relaxed text-muted">
+          Avaliação de{' '}
+          <a
+            href={safeExternalUrl(rating.sourceUrl) ?? undefined}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="underline"
+          >
+            {rating.source}
+          </a>
+          {typeof rating.reviewCount === 'number' &&
+            ` · ${rating.reviewCount.toLocaleString('pt-BR')} avaliações`}
+          {' · Consulta: '}
+          {formatDate(rating.checkedAt)}
+        </p>
+      )}
+
+      {(editorial?.costBasis || editorial?.distanceOrigin) && (
+        <div className="space-y-1 text-xs text-muted">
+          {editorial.costBasis && (
+            <p>Referência de preço: {editorial.costBasis}</p>
+          )}
+          {editorial.distanceOrigin && (
+            <p>Origem da distância: {editorial.distanceOrigin}</p>
+          )}
+        </div>
+      )}
+
       <Card className="space-y-3 p-5 md:p-6">
         <h2 className="section-title">Sobre a experiência</h2>
 
@@ -242,8 +263,44 @@ export function ActivityDetail({
         </p>
       </Card>
 
+      {Boolean(editorial?.highlights?.length) && (
+        <Card className="space-y-3 p-5 md:p-6">
+          <h2 className="section-title">Destaques</h2>
+
+          <ul className="list-disc space-y-2 pl-5 text-sm leading-relaxed text-muted">
+            {editorial?.highlights?.map((item, index) => (
+              <li key={index}>{item}</li>
+            ))}
+          </ul>
+        </Card>
+      )}
+
       <Card className="space-y-4 p-5 md:p-6">
         <h2 className="section-title">Planeje sua visita</h2>
+
+        {editorial?.openingHours && (
+          <div className="space-y-1">
+            <h3 className="text-sm font-semibold text-petroleum">
+              Horários
+            </h3>
+            <p className="whitespace-pre-line text-sm text-muted">
+              {editorial.openingHours}
+            </p>
+          </div>
+        )}
+
+        {Boolean(editorial?.practicalTips?.length) && (
+          <div className="space-y-2">
+            <h3 className="text-sm font-semibold text-petroleum">
+              Dicas práticas
+            </h3>
+            <ul className="list-disc space-y-2 pl-5 text-sm text-muted">
+              {editorial?.practicalTips?.map((item, index) => (
+                <li key={index}>{item}</li>
+              ))}
+            </ul>
+          </div>
+        )}
 
         {activity.location ? (
           <div className="space-y-2">
@@ -317,9 +374,53 @@ export function ActivityDetail({
         </Card>
       )}
 
-      <p className="text-xs leading-relaxed text-muted">
-        Valores, datas e disponibilidade devem ser confirmados antes da visita.
-      </p>
+      {Boolean(editorial?.references?.length) && (
+        <Card className="space-y-3 p-5">
+          <h2 className="text-lg font-semibold text-petroleum">
+            Referências editoriais
+          </h2>
+
+          {editorial?.references?.map((reference, index) => {
+            const url = safeExternalUrl(reference.url)
+
+            if (!url) return null
+
+            return (
+              <div key={index} className="space-y-1">
+                <a
+                  href={url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="break-words text-sm text-petroleum underline"
+                >
+                  {reference.title}
+                </a>
+                <p className="text-xs text-muted">
+                  Consulta: {formatDate(reference.checkedAt)}
+                  {reference.fields?.length
+                    ? ` · ${reference.fields.join(', ')}`
+                    : ''}
+                </p>
+              </div>
+            )
+          })}
+        </Card>
+      )}
+
+      <div className="space-y-2 text-xs leading-relaxed text-muted">
+        <p>
+          {editorial?.level === 'detailed'
+            ? 'Informações detalhadas.'
+            : editorial?.level === 'basic'
+              ? 'Informações essenciais.'
+              : 'Informações em preparação.'}
+          {editorial?.updatedAt &&
+            ` Atualização: ${formatDate(editorial.updatedAt)}.`}
+        </p>
+        <p>
+          Valores, datas e disponibilidade devem ser confirmados antes da visita.
+        </p>
+      </div>
     </article>
   )
 }

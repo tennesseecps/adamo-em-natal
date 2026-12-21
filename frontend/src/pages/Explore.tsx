@@ -1,6 +1,7 @@
 import type { Catalog } from '../lib/catalog'
+import { ActivityMedia } from '../components/ActivityMedia'
 import {
-  categoryIcons,
+
   categoryOrder,
   normalizeSearch,
 } from '../lib/catalog'
@@ -390,16 +391,16 @@ export function Explore({
                   : 'flex min-w-0 items-start gap-4 p-4'
               }
             >
-              <div
-                aria-hidden="true"
+              <ActivityMedia
+                key={activity.id}
+                activity={activity}
+                compact
                 className={
                   filters.view === 'grid'
-                    ? 'flex aspect-[16/10] items-center justify-center rounded-xl bg-sand text-4xl'
-                    : 'flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-sand text-2xl'
+                    ? 'aspect-[16/10] w-full'
+                    : 'h-16 w-20 shrink-0'
                 }
-              >
-                {categoryIcons[activity.category] ?? '✨'}
-              </div>
+              />
 
               <div className="min-w-0 flex-1 space-y-2">
                 <h2 className="break-words font-semibold leading-snug text-petroleum">

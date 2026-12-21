@@ -1,4 +1,43 @@
+export interface PhotoCredit {
+  path: string
+  author: string
+  license: string
+  licenseUrl?: string
+  sourceUrl: string
+  alt?: string
+}
+
+export interface EditorialRating {
+  value: number
+  scale: number
+  source: string
+  sourceUrl: string
+  reviewCount?: number
+  checkedAt: string
+}
+
+export interface EditorialSource {
+  title: string
+  url: string
+  checkedAt: string
+  fields?: string[]
+}
+
+export interface EditorialMetadata {
+  level: 'basic' | 'detailed'
+  updatedAt: string
+  highlights?: string[]
+  photoCredits?: PhotoCredit[]
+  references?: EditorialSource[]
+  rating?: EditorialRating
+  openingHours?: string
+  practicalTips?: string[]
+  costBasis?: string
+  distanceOrigin?: string
+}
+
 export interface Activity {
+  editorial?: EditorialMetadata
   id: string
   name: string
   category: string

@@ -366,8 +366,36 @@ Ainda nao implementados:
 - Agenda, Mapa e Favoritos permanecem como telas provisorias.
 - Enriquecimento editorial reservado para E04.
 
+### E04 - Enriquecimento editorial
+
+- Estrategia C aprovada: cobertura basica das 182 atividades e aprofundamento de 30 a 40 prioritarias.
+- E04.1: modelo editorial e frontend preparados.
+- E04.2: pesquisa e enriquecimento basico em lotes de 15 a 25 atividades.
+- E04.3: fotografias autorizadas, creditos e atribuicoes.
+- E04.4: aprofundamento seletivo.
+- E04.5: validacao integrada.
+- Catalogo JSON permanece como fonte canonica.
+- Schema 1 preservado com metadados editoriais opcionais.
+- Nivel editorial: basic ou detailed; ausencia significa pendente.
+- Fontes devem registrar URL, data de consulta e campos sustentados.
+- Datas editoriais no formato YYYY-MM-DD.
+- Fotografias locais em frontend/public/images/activities/.
+- Caminhos no JSON relativos a public, sem barra inicial.
+- Fotografias em WebP, preferencialmente ate 960 px e 80 a 150 KB.
+- Cada fotografia exige autoria, licenca e fonte verificadas.
+- Creditos exibidos na pagina individual.
+- Avaliacoes exigem valor, escala, fonte, URL e data de consulta.
+- Precos devem indicar unidade ou base de cobranca.
+- Distancias devem indicar origem e metodologia quando relevante.
+- Campos desconhecidos permanecem ausentes ou nulos.
+- Nao inventar dados nem copiar descricoes de terceiros.
+- Preservar IDs, categorias e dados existentes.
+- Um commit por lote validado.
+- Sem novas dependencias ou infraestrutura editorial.
+
 ## 11. Proximo passo
 
-E04 - Enriquecimento editorial do catalogo.
-Definir estrategia de pesquisa, fontes, fotografias,
-descricoes e priorizacao das 182 atividades.
+E04.2 - Pesquisa e enriquecimento basico do primeiro lote.
+Priorizar praias e atividades de alta relevancia.
+Validar visualmente a apresentacao editorial com dados reais
+no primeiro lote publicado.

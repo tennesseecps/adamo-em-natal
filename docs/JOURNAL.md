@@ -156,3 +156,21 @@
 - E03 concluida.
 - MVP1 concluido.
 - Proximo passo: E04, enriquecimento editorial.
+
+## E04.1 - Preparacao editorial
+
+- Estrategia C aprovada pelo desenvolvedor.
+- Metadados editoriais opcionais adicionados ao modelo TypeScript.
+- Componente reutilizavel de fotografias com fallback.
+- Catalogo preparado para imagens locais e creditadas.
+- Paginas individuais preparadas para creditos, licencas e fontes.
+- Avaliacoes, destaques, horarios e dicas praticas suportados.
+- Referencias editoriais com data de consulta.
+- Primeira execucao interrompida por aviso de Fast Refresh.
+- Funcao safeExternalUrl movida para lib/urls.ts.
+- Lint sem avisos e sem erros.
+- Build aprovado.
+- Catalogo original preservado por SHA256.
+- Nenhuma informacao turistica adicionada nesta etapa.
+- Nenhuma dependencia adicional.
+- Proximo passo: E04.2, primeiro lote de pesquisa.
