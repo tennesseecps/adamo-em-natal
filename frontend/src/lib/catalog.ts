@@ -1,3 +1,6 @@
+import { loadEnrichment } from './enrichment'
+import type { ActivityEnrichment } from './enrichment'
+
 export interface PhotoCredit {
   path: string
   author: string
@@ -39,6 +42,7 @@ export interface EditorialMetadata {
 }
 
 export interface Activity {
+  enrichment?: ActivityEnrichment
   editorial?: EditorialMetadata
   id: string
   name: string
@@ -84,7 +88,18 @@ export async function loadCatalog(signal?: AbortSignal): Promise<Catalog> {
     throw new Error('Formato de catálogo inválido.')
   }
 
-  return data
+  const enrichment = await loadEnrichment(signal)
+
+  return {
+    ...data,
+    activities: data.activities.map(activity => {
+      const extra = enrichment.get(activity.id)
+
+      return extra && extra.name === activity.name
+        ? { ...activity, enrichment: extra }
+        : activity
+    }),
+  }
 }
 
 export const categoryIcons: Record<string, string> = {

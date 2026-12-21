@@ -690,3 +690,18 @@ Data: 2026-12-21 14:28:04.
 - Candidato SHA256: 37E8031B6DD0135288B4D9F9EF9A85B78838F4A6EB2D0A9A85D7259936A44903
 - Producao inalterada.
 - Proximo passo: E09.3B.
+
+### 2026-12-21 - E09.3B checkpoint
+
+- B.1: inspected existing frontend components at 14:42.
+- B.2: enrichment model and local loader validated at 14:43.
+- B.3: compact Explore cards implemented at 14:44.
+- B.4: production isolation passed.
+- B.4a: diagnosed Vite command-lock caused by existing dev process.
+- B.4b/B.4c: existing server reuse and controlled restart workflow.
+- User explicitly approved visual acceptance: 8/8.
+- B.5: final lint, build, isolation checks and checkpoint commit.
+- Candidate data remains local; no production data publication.
+- Lesson: check existing Vite instances before starting another.
+- Lesson: capture stdout and stderr during server startup.
+- Next: E09.3C.

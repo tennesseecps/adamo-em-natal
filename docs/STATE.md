@@ -1323,3 +1323,25 @@ A validacao estrutural nao substitui revisao factual
 nem garante direitos de reproducao de textos.
 
 Proxima etapa: E09.3B - cards compactos enriquecidos.
+
+### E09.3B - Compact enriched cards - CLOSED
+
+- Status: implemented and accepted on 2026-12-21.
+- User visual acceptance: 8/8.
+- Added typed enrichment model and runtime validation.
+- Development-only endpoint serves the approved local candidate.
+- Candidate remains outside the repository and production build.
+- Explore cards support editorial description, address, specialties,
+  duration, estimated individual budget and one practical notice.
+- Search includes enriched editorial fields.
+- Existing media, voting, favorites and agenda controls preserved.
+- Ranking and Favorites layouts unchanged.
+- Lint and production build passed.
+- No backend, database or production data changes.
+- Vite development startup initially blocked by an existing instance.
+  Controlled restart was proposed before visual acceptance.
+- Local candidate SHA256:
+  37E8031B6DD0135288B4D9F9EF9A85B78838F4A6EB2D0A9A85D7259936A44903
+
+Next step: E09.3C - enriched activity detail page.
+Publication remains deferred until E09.3E.

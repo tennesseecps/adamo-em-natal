@@ -6,6 +6,7 @@ import { useAuth } from '../lib/authContext'
 import { useState } from 'react'
 import type { Catalog } from '../lib/catalog'
 import { ActivityMedia } from '../components/ActivityMedia'
+import { ActivityEnrichmentSummary } from '../components/ActivityEnrichmentSummary'
 import {
 
   categoryOrder,
@@ -108,6 +109,9 @@ export function Explore({
       activity.subcategory,
       activity.location,
       activity.description,
+      activity.enrichment?.description,
+      activity.enrichment?.address,
+      ...(activity.enrichment?.specialties ?? []),
     ].filter(Boolean).join(' ')),
   }))
 
@@ -461,16 +465,22 @@ export function Explore({
                   )}
                 </div>
 
-                {activity.location && (
+                {(activity.enrichment?.address ?? activity.location) && (
                   <p className="break-words text-xs text-muted">
-                    {activity.location}
+                    {activity.enrichment?.address ?? activity.location}
                   </p>
                 )}
 
-                {activity.description && (
+                {(activity.enrichment?.description ?? activity.description) && (
                   <p className="line-clamp-2 text-sm leading-relaxed text-muted">
-                    {activity.description}
+                    {activity.enrichment?.description ?? activity.description}
                   </p>
+                )}
+
+                {activity.enrichment && (
+                  <ActivityEnrichmentSummary
+                    enrichment={activity.enrichment}
+                  />
                 )}
 
                 <a
