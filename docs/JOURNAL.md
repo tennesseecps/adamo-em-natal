@@ -815,3 +815,21 @@ Engineering lessons:
   normalization can affect raw file hashes.
 - Preserve technical acceptance and factual verification
   as separate validation dimensions.
+
+## 2026-12-21 18:53:24 - D01 custom domain release
+
+- User selected natal.tennesseelabs.com.br.
+- E10.1C temporarily suspended.
+- DNS configured and resolved successfully.
+- Backend CORS expanded without removing old origin.
+- Database backup completed with integrity check.
+- API container rebuilt; volume and tunnel preserved.
+- HTTP 403 diagnosed as Cloudflare error 1010.
+- Public CORS verified with browser user-agent.
+- No security rules changed.
+- Vite root base configured.
+- Frontend lint: zero errors and warnings.
+- Frontend build: 53 modules.
+- GitHub Pages custom domain DNS check successful.
+- Frontend deployment initiated by this release.
+- Public acceptance pending.

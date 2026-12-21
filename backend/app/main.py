@@ -25,6 +25,7 @@ app.add_middleware(
             "CORS_ORIGIN",
             "https://tennesseecps.github.io"
         ),
+        "https://natal.tennesseelabs.com.br",
         "http://127.0.0.1:4173",
         "http://localhost:4173",
     ],

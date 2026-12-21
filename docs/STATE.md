@@ -1471,3 +1471,40 @@ Enrich the eight existing sunset activities, focusing on
 viewing experience, access, arrival times, infrastructure,
 prices, reservations, contacts and practical restrictions.
 No photo enrichment.
+
+## D01 - Custom domain transition
+
+Updated: 2026-12-21 18:53:24
+
+Status: release in progress.
+
+- E10.1C temporarily suspended.
+- Frontend domain: https://natal.tennesseelabs.com.br
+- Cloudflare CNAME: natal -> tennesseecps.github.io.
+- DNS only; TTL Auto.
+- GitHub Pages custom domain configured by user.
+- GitHub Pages DNS check successful.
+- Vite base changed from /adamo-em-natal/ to /.
+- Backend accepts old and new frontend origins.
+- Backend API domain unchanged.
+- Backend deployed and local/public health verified.
+- CORS GET and OPTIONS passed for both origins.
+- Cloudflare blocks Python default client signature
+  with HTTP 403 / error 1010.
+- Browser user-agent diagnostic succeeded.
+- Cloudflare security rules unchanged.
+- SQLite volume and existing tunnel preserved.
+- Frontend lint and build passed.
+- Public frontend acceptance and HTTPS pending.
+
+Database backup:
+E:\backups\adamo-em-natal\adamo-20261221-185046-870.sqlite3
+
+Backup SHA256:
+72288CF06BD4A932FD048EDAC5E81A3DFB6E73F7BDD7E0C6BFBB9250D2FCD5D5
+
+Backup integrity verified; restoration not tested.
+
+Next:
+Verify deployment, HTTPS, public datasets and collaborative
+functions at the new origin. Close D01 and resume E10.1C.
