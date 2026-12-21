@@ -291,3 +291,95 @@ def remove_comment(
             raise HTTPException(404, "Comment not found")
 
     return {"status": "ok"}
+
+def build_ranking(conn, activity_ids):
+    total = conn.execute(
+        "SELECT COUNT(*) FROM participants WHERE active = 1"
+    ).fetchone()[0]
+
+    vote_rows = conn.execute("""
+        SELECT v.activity_id, v.value, COUNT(*) AS quantity
+        FROM votes v
+        JOIN participants p ON p.id = v.participant_id
+        WHERE p.active = 1
+        GROUP BY v.activity_id, v.value
+    """).fetchall()
+
+    favorite_rows = conn.execute("""
+        SELECT f.activity_id, COUNT(*) AS quantity
+        FROM favorites f
+        JOIN participants p ON p.id = f.participant_id
+        WHERE p.active = 1
+        GROUP BY f.activity_id
+    """).fetchall()
+
+    items = {
+        activity_id: {
+            "activity_id": activity_id,
+            "score": 0,
+            "distribution": {
+                "0": 0,
+                "1": 0,
+                "2": 0,
+                "3": 0,
+            },
+            "voted_count": 0,
+            "pending_count": total,
+            "favorite_count": 0,
+            "rank": None,
+        }
+        for activity_id in activity_ids
+    }
+
+    for row in vote_rows:
+        activity_id, value, quantity = row
+
+        if activity_id not in items:
+            continue
+
+        item = items[activity_id]
+        item["distribution"][str(value)] = quantity
+        item["score"] += value * quantity
+        item["voted_count"] += quantity
+        item["pending_count"] -= quantity
+
+    for row in favorite_rows:
+        activity_id, quantity = row
+
+        if activity_id in items:
+            items[activity_id]["favorite_count"] = quantity
+
+    ordered = sorted(
+        items.values(),
+        key=lambda item: (
+            item["voted_count"] == 0,
+            -item["score"],
+            item["activity_id"],
+        ),
+    )
+
+    previous_score = None
+    current_rank = None
+
+    for position, item in enumerate(ordered, start=1):
+        if item["voted_count"] == 0:
+            continue
+
+        if item["score"] != previous_score:
+            current_rank = position
+            previous_score = item["score"]
+
+        item["rank"] = current_rank
+
+    return {
+        "participant_count": total,
+        "maximum_score": total * 3,
+        "activity_count": len(ordered),
+        "items": ordered,
+    }
+
+
+@router.get("/ranking")
+def collective_ranking(user=Depends(current_user)):
+    with database() as conn:
+        return build_ranking(conn, ACTIVITY_IDS)

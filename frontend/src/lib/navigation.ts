@@ -1,4 +1,4 @@
-export type Page = 'inicio' | 'explorar' | 'agenda' | 'mapa' | 'favoritos'
+export type Page = 'inicio' | 'explorar' | 'agenda' | 'mapa' | 'favoritos' | 'ranking'
 export type SortOrder = 'original' | 'name-asc' | 'name-desc' | 'category'
 export type ViewMode = 'list' | 'grid'
 
@@ -21,6 +21,7 @@ const pages: Page[] = [
   'agenda',
   'mapa',
   'favoritos',
+  'ranking',
 ]
 
 const sortOrders: SortOrder[] = [

@@ -244,9 +244,9 @@ Incorporar os cuidados ao desenvolvimento.
 ### E06 - Colaboracao
 
 - [x] Identificacao dos participantes.
-- [ ] Votos e preferencias. Implementado; validacao visual pendente.
-- [ ] Favoritos. Implementado; validacao visual pendente.
-- [ ] Comentarios por experiencia. Implementado; validacao visual pendente.
+- [x] Votos e preferencias.
+- [x] Favoritos.
+- [x] Comentarios por experiencia.
 - [ ] Ranking de interesses comuns.
 
 ### E07 - Programacao da viagem
@@ -831,10 +831,10 @@ Tempos:
 
 Data: 2026-12-21.
 
-Status: IMPLEMENTADO.
+Status: CONCLUIDO E APROVADO.
 Backend publicado e testado.
-Frontend com lint e build aprovados.
-Validacao visual em producao pendente.
+Frontend publicado no commit 70a2bce.
+Oito verificacoes visuais aprovadas pelo usuario.
 
 Backend:
 - Modulo app/collaboration.py.
@@ -883,21 +883,78 @@ Tempos:
 - E06.1A: 2min02s; estimativa 10-15min.
 - E06.1B: 1min47s; estimativa 10-15min.
 - E06.1C: 47s; estimativa 5-10min.
-- E06.1D: em andamento; estimativa 5-10min.
+- E06.1D: concluida; estimativa 5-10min.
+- Tempo total aproximado: 11min20s.
 - Estimativa total: 30-50min.
+
+### E06.2 - Ranking coletivo
+
+Data: 2026-12-21.
+
+Status: IMPLEMENTADO.
+Backend publicado e testado.
+Frontend com lint e build aprovados.
+Validacao visual em producao pendente.
+
+Criterio aprovado:
+- Soma dos pontos como classificacao principal.
+- Quatro niveis de interesse, de 0 a 3.
+- Pontuacao maxima atual: 12.
+- Empates compartilham a mesma posicao.
+- Atividades sem votos nao recebem posicao.
+- Voto zero distinto de ausencia de voto.
+- Participantes inativos excluidos.
+- Favoritos nao interferem na classificacao.
+
+Backend:
+- GET /collaboration/ranking.
+- Endpoint exige sessao autenticada.
+- Agregacao das 182 atividades.
+- Distribuicao dos votos por nivel.
+- Contagem de participantes que votaram.
+- Contagem de participantes pendentes.
+- Contagem de favoritos.
+- Testes de agregacao: 11/11 aprovados.
+- Banco real consultado somente para leitura.
+- Acesso anonimo bloqueado com HTTP 401.
+- Health local e publico aprovados.
+- Nenhuma migracao de banco necessaria.
+
+Frontend:
+- Cliente lib/ranking.ts.
+- Pagina pages/Ranking.tsx.
+- Sexto item na navegacao principal.
+- Indicadores gerais de participacao.
+- Pontuacao e distribuicao por atividade.
+- Busca por nome e filtro por categoria.
+- Opcao de incluir atividades sem votos.
+- Posicao global preservada nos filtros.
+- Links para detalhes das experiencias.
+- Atualizacao ao abrir a pagina ou manualmente.
+- Distribuicao agregada sem autoria individual.
+- Lint: zero erros e avisos.
+- Build aprovado.
+
+Tempos:
+- E06.2A: 27s; estimativa 5-10min.
+- E06.2B: 1min33s; estimativa 10-15min.
+- E06.2C: em andamento; estimativa 5-10min.
+- Estimativa total: 20-35min.
 
 ## 11. Proximo passo
 
-1. Confirmar deploy e validar votos, favoritos
-   e comentarios no navegador.
-2. E06.2 - Ranking coletivo.
-3. E07 - Agenda semicolaborativa, atividades
-   previamente decididas, reservas e custos.
+1. Confirmar deploy e validar ranking no navegador.
+2. E07.1 - Agenda semicolaborativa.
+3. E07.2 - Importacao das oito atividades decididas.
+4. E07.3 - Confirmacao administrativa.
+5. E07.4 - Reservas, custos e observacoes.
 
-Prioridade: disponibilizar votacao rapidamente.
+Votacao, favoritos e comentarios disponiveis.
 E04 fotografica permanece suspensa.
 Preservar as 182 atividades, 15 categorias e
 14 fotografias existentes.
+
+Backup SQLite permanece pendente.
 
 Prazo:
 - Chegada: 29/12/2026.

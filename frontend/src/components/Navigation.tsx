@@ -13,6 +13,11 @@ const items: { page: Page; label: string; path: string }[] = [
     path: 'M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z M16 8l-3 5-5 3 3-5z',
   },
   {
+    page: 'ranking',
+    label: 'Ranking',
+    path: 'M4 21h16 M5 21V11h4v10 M10 21V3h4v18 M15 21v-7h4v7',
+  },
+  {
     page: 'agenda',
     label: 'Agenda',
     path: 'M4 5h16v16H4z M8 2v6 M16 2v6 M4 10h16',
@@ -41,7 +46,7 @@ export function Navigation({ active }: { active: Page }) {
             key={item.page}
             href={routeHref(item.page)}
             aria-current={active === item.page ? 'page' : undefined}
-            className={`flex min-h-16 flex-1 flex-col items-center justify-center gap-1 px-1 text-[11px] font-medium transition-colors md:min-h-11 md:flex-row md:gap-2 md:rounded-xl md:px-3 md:text-sm ${
+            className={`flex min-h-16 flex-1 flex-col items-center justify-center gap-1 px-0.5 text-[10px] font-medium transition-colors md:min-h-11 md:flex-row md:gap-2 md:rounded-xl md:px-3 md:text-sm ${
               active === item.page
                 ? 'text-petroleum md:bg-sand'
                 : 'text-muted hover:text-petroleum'

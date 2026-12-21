@@ -449,3 +449,33 @@ Data: 2026-12-21.
 - Lint e build aprovados.
 - Publicacao e verificacao visual em andamento.
 - Proxima entrega: E06.2.
+
+
+## E06.1 - Confirmacao final
+
+Data: 2026-12-21.
+
+- Commit 70a2bce publicado.
+- Oito verificacoes visuais aprovadas.
+- Votos, favoritos e comentarios operacionais.
+- E06.1 concluida.
+- Tempo total aproximado: 11min20s.
+- Estimativa original: 30-50min.
+
+## E06.2 - Ranking coletivo
+
+Data: 2026-12-21.
+
+- Inicio: 10:48:01.
+- Soma dos pontos aprovada pelo usuario.
+- Endpoint autenticado implementado.
+- Agregacao e classificacao das 182 atividades.
+- Empates e ausencia de voto tratados.
+- Testes de agregacao: 11/11 aprovados.
+- Dados reais preservados.
+- Pagina de ranking implementada.
+- Indicadores, distribuicao e filtros.
+- Navegacao principal atualizada.
+- Lint e build aprovados.
+- Publicacao e validacao visual em andamento.
+- Proxima entrega: E07.1.
