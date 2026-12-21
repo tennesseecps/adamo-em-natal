@@ -12,6 +12,7 @@ export interface ExploreParams {
 
 export interface Route extends ExploreParams {
   page: Page
+  activityId: string
 }
 
 const pages: Page[] = [
@@ -37,6 +38,7 @@ export function readRoute(): Route {
 
   return {
     page: pages.includes(path as Page) ? path as Page : 'inicio',
+    activityId: params.get('atividade') ?? '',
     category: params.get('categoria') ?? '',
     subcategory: params.get('subcategoria') ?? '',
     query: params.get('q') ?? '',
@@ -47,9 +49,13 @@ export function readRoute(): Route {
 
 export function routeHref(
   page: Page,
-  params?: Partial<ExploreParams>,
+  params?: Partial<ExploreParams> & { activityId?: string },
 ) {
   const search = new URLSearchParams()
+
+  if (params?.activityId) {
+    search.set('atividade', params.activityId)
+  }
 
   if (params?.category) {
     search.set('categoria', params.category)

@@ -1,4 +1,3 @@
-import { useEffect, useMemo, useState } from 'react'
 import type { Catalog } from '../lib/catalog'
 import {
   categoryIcons,
@@ -35,28 +34,45 @@ export function Explore({
   catalog: Catalog
   route: Route
 }) {
-  const [filters, setFilters] = useState<ExploreParams>(() => ({
-    category: route.category,
-    subcategory: route.subcategory,
-    query: route.query,
-    sort: route.sort,
-    view: route.view,
-  }))
-
-  useEffect(() => {
-    setFilters({
-      category: route.category,
-      subcategory: route.subcategory,
-      query: route.query,
-      sort: route.sort,
-      view: route.view,
-    })
-  }, [route])
+  const filters: ExploreParams = route
 
   function updateFilters(patch: Partial<ExploreParams>) {
-    const next = { ...filters, ...patch }
+    const next = {
+      ...filters,
+      category: effectiveCategory,
+      subcategory: effectiveSubcategory,
+      ...patch,
+    }
 
-    setFilters(next)
+    const terms = normalizeSearch(next.query)
+      .split(/\s+/)
+      .filter(Boolean)
+
+    const matches = searchIndex
+      .filter(({ text }) =>
+        terms.every(term => text.includes(term)),
+      )
+      .map(({ activity }) => activity)
+
+    if (
+      next.category &&
+      !matches.some(activity => activity.category === next.category)
+    ) {
+      next.category = ''
+      next.subcategory = ''
+    }
+
+    if (
+      next.subcategory &&
+      !matches.some(activity =>
+        (!next.category || activity.category === next.category) &&
+        activity.subcategory === next.subcategory,
+      )
+    ) {
+      next.subcategory = ''
+    }
+
+    // Route is the single source of truth.
 
     // Keep the URL synchronized without reloading the page,
     // moving the scroll position or creating a history entry
@@ -66,67 +82,92 @@ export function Explore({
       '',
       routeHref('explorar', next),
     )
+
+    window.dispatchEvent(new Event('catalog-route-change'))
   }
 
-  const categories = useMemo(() => [
-    ...categoryOrder.filter(c => catalog.categories.includes(c)),
-    ...catalog.categories.filter(c => !categoryOrder.includes(c)),
-  ], [catalog])
+  const searchIndex = catalog.activities.map(activity => ({
+    activity,
+    text: normalizeSearch([
+      activity.name,
+      activity.category,
+      activity.subcategory,
+      activity.location,
+      activity.description,
+    ].filter(Boolean).join(' ')),
+  }))
 
-  const subcategories = useMemo(() => {
-    const values = catalog.activities
-      .filter(activity =>
-        !filters.category || activity.category === filters.category,
-      )
-      .map(activity => activity.subcategory)
-      .filter((value): value is string => Boolean(value))
+  const terms = normalizeSearch(filters.query)
+    .split(/\s+/)
+    .filter(Boolean)
 
-    return [...new Set(values)].sort(collator.compare)
-  }, [catalog, filters.category])
+  const searchMatches = searchIndex
+    .filter(({ text }) =>
+      terms.every(term => text.includes(term)),
+    )
+    .map(({ activity }) => activity)
 
-  const searchIndex = useMemo(() =>
-    catalog.activities.map(activity => ({
-      activity,
-      text: normalizeSearch([
-        activity.name,
-        activity.category,
+  const categoryCounts = new Map<string, number>()
+
+  for (const activity of searchMatches) {
+    categoryCounts.set(
+      activity.category,
+      (categoryCounts.get(activity.category) ?? 0) + 1,
+    )
+  }
+
+  const categories = [
+    ...categoryOrder.filter(c => categoryCounts.has(c)),
+    ...catalog.categories.filter(c =>
+      !categoryOrder.includes(c) && categoryCounts.has(c),
+    ),
+  ]
+
+  const effectiveCategory = categories.includes(filters.category)
+    ? filters.category
+    : ''
+
+  const categoryMatches = searchMatches.filter(activity =>
+    !effectiveCategory || activity.category === effectiveCategory,
+  )
+
+  const subcategoryCounts = new Map<string, number>()
+
+  for (const activity of categoryMatches) {
+    if (activity.subcategory) {
+      subcategoryCounts.set(
         activity.subcategory,
-        activity.location,
-        activity.description,
-      ].filter(Boolean).join(' ')),
-    })),
-  [catalog])
-
-  const activities = useMemo(() => {
-    const terms = normalizeSearch(filters.query)
-      .split(/\s+/)
-      .filter(Boolean)
-
-    const result = searchIndex
-      .filter(({ activity, text }) =>
-        (!filters.category || activity.category === filters.category) &&
-        (!filters.subcategory || activity.subcategory === filters.subcategory) &&
-        terms.every(term => text.includes(term)),
-      )
-      .map(({ activity }) => activity)
-
-    if (filters.sort === 'name-asc') {
-      result.sort((a, b) => collator.compare(a.name, b.name))
-    }
-
-    if (filters.sort === 'name-desc') {
-      result.sort((a, b) => collator.compare(b.name, a.name))
-    }
-
-    if (filters.sort === 'category') {
-      result.sort((a, b) =>
-        collator.compare(a.category, b.category) ||
-        collator.compare(a.name, b.name),
+        (subcategoryCounts.get(activity.subcategory) ?? 0) + 1,
       )
     }
+  }
 
-    return result
-  }, [searchIndex, filters])
+  const subcategories = [...subcategoryCounts.keys()]
+    .sort(collator.compare)
+
+  const effectiveSubcategory = subcategories.includes(filters.subcategory)
+    ? filters.subcategory
+    : ''
+
+  const activities = categoryMatches.filter(activity =>
+    !effectiveSubcategory ||
+    activity.subcategory === effectiveSubcategory,
+  )
+
+  if (filters.sort === 'name-asc') {
+    activities.sort((a, b) => collator.compare(a.name, b.name))
+  }
+
+  if (filters.sort === 'name-desc') {
+    activities.sort((a, b) => collator.compare(b.name, a.name))
+  }
+
+  if (filters.sort === 'category') {
+    activities.sort((a, b) =>
+      collator.compare(a.category, b.category) ||
+      collator.compare(a.name, b.name),
+    )
+  }
 
   const activeFilters = Boolean(
     filters.query ||
@@ -195,17 +236,17 @@ export function Explore({
             </span>
 
             <select
-              value={filters.category}
+              value={effectiveCategory}
               onChange={event => updateFilters({
                 category: event.target.value,
                 subcategory: '',
               })}
               className={fieldClass}
             >
-              <option value="">Todas as categorias</option>
+              <option value="">Todas ({searchMatches.length})</option>
               {categories.map(category => (
                 <option key={category} value={category}>
-                  {category}
+                  {category} ({categoryCounts.get(category) ?? 0})
                 </option>
               ))}
             </select>
@@ -217,7 +258,7 @@ export function Explore({
             </span>
 
             <select
-              value={filters.subcategory}
+              value={effectiveSubcategory}
               disabled={subcategories.length === 0}
               onChange={event =>
                 updateFilters({ subcategory: event.target.value })
@@ -232,7 +273,7 @@ export function Explore({
 
               {subcategories.map(subcategory => (
                 <option key={subcategory} value={subcategory}>
-                  {subcategory}
+                  {subcategory} ({subcategoryCounts.get(subcategory) ?? 0})
                 </option>
               ))}
             </select>
@@ -260,8 +301,8 @@ export function Explore({
 
         {activeFilters && (
           <div className="flex flex-wrap items-center gap-2">
-            {filters.category && <Tag>{filters.category}</Tag>}
-            {filters.subcategory && <Tag>{filters.subcategory}</Tag>}
+            {effectiveCategory && <Tag>{effectiveCategory}</Tag>}
+            {effectiveSubcategory && <Tag>{effectiveSubcategory}</Tag>}
             {filters.query && <Tag>Busca: {filters.query}</Tag>}
 
             <Button variant="ghost" onClick={clearFilters}>
@@ -362,7 +403,15 @@ export function Explore({
 
               <div className="min-w-0 flex-1 space-y-2">
                 <h2 className="break-words font-semibold leading-snug text-petroleum">
-                  {activity.name}
+                  <a
+                    href={routeHref('explorar', {
+                      ...filters,
+                      activityId: activity.id,
+                    })}
+                    className="hover:underline"
+                  >
+                    {activity.name}
+                  </a>
                 </h2>
 
                 <div className="flex flex-wrap gap-1">
@@ -383,6 +432,17 @@ export function Explore({
                     {activity.description}
                   </p>
                 )}
+
+                <a
+                  href={routeHref('explorar', {
+                    ...filters,
+                    activityId: activity.id,
+                  })}
+                  aria-label={`Ver detalhes de ${activity.name}`}
+                  className="inline-flex min-h-11 items-center text-xs font-semibold text-petroleum hover:underline"
+                >
+                  Ver detalhes →
+                </a>
               </div>
             </Card>
           ))}

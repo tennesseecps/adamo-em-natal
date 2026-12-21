@@ -123,3 +123,20 @@
 - Lint e build aprovados.
 - Catalogo preservado por SHA256.
 - Proximo passo: validacao funcional e E03.4.
+
+## E03.4 - Paginas individuais e busca facetada
+
+- Validacao funcional da E03.3 aprovada pelo desenvolvedor.
+- Paginas individuais por identificador de atividade.
+- Links compartilhaveis e retorno com filtros preservados.
+- Busca facetada solicitada pelo desenvolvedor.
+- Categorias e subcategorias limitadas aos resultados aplicaveis.
+- Contagens dinamicas e tratamento de filtros incompativeis.
+- Estrutura editorial preparada para E04.
+- Eliminada duplicacao de estado entre filtros e rota.
+- Primeira execucao interrompida por erro de sintaxe e avisos de memoizacao.
+- Assinatura de routeHref corrigida.
+- Memoizacao manual removida em favor de calculo direto.
+- Lint e build aprovados.
+- Catalogo preservado por SHA256.
+- Proximo passo: validacao funcional e E03.5.

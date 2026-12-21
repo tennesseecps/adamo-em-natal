@@ -327,8 +327,8 @@ Ainda nao implementados:
 - Tipografia nativa, sem fontes externas.
 - Componentes: Button, Card, Tag, SectionHeading e EmptyState.
 - E03.2: navegacao e pagina inicial implementadas e aprovadas visualmente.
-- E03.3: catalogo, pesquisa e filtros implementados; validacao funcional pendente.
-- E03.4: detalhes das atividades.
+- E03.3: catalogo, pesquisa e filtros implementados e aprovados funcionalmente.
+- E03.4: paginas individuais e busca facetada implementadas; validacao funcional pendente.
 - E03.5: responsividade, testes e publicacao.
 
 - Navegacao por hash, sem biblioteca externa.
@@ -345,7 +345,19 @@ Ainda nao implementados:
 - Parametros de pesquisa e visualizacao preservados na URL.
 - Filtros dependentes de enriquecimento editorial adiados para E04.
 
+- E03.4: paginas individuais por identificador na URL.
+- Compartilhamento nativo ou copia de link.
+- Retorno ao catalogo preservando filtros e visualizacao.
+- Busca facetada com categorias e subcategorias dinamicas.
+- Contagens calculadas sobre os resultados reais.
+- Remocao de filtros incompativeis durante a pesquisa.
+- Campos editoriais ausentes apresentados como pendentes.
+- Rota como fonte unica do estado dos filtros.
+- Calculo direto dos filtros, sem memoizacao manual.
+- Lint sem avisos e sem erros.
+
 ## 11. Proximo passo
 
-Validar funcionalmente E03.3 apos o deploy.
-Em seguida, E03.4 - Paginas individuais das atividades.
+Validar funcionalmente E03.4 apos o deploy.
+Em seguida, E03.5 - Testes integrados, responsividade
+e encerramento do frontend inicial.

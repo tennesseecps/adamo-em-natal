@@ -6,6 +6,7 @@ import { Navigation } from './components/Navigation'
 import { Button, EmptyState } from './components/ui'
 import { Home } from './pages/Home'
 import { Explore } from './pages/Explore'
+import { ActivityDetail } from './pages/ActivityDetail'
 
 const placeholders = {
   agenda: {
@@ -34,10 +35,16 @@ export default function App() {
       window.scrollTo(0, 0)
     }
 
+    function handleCatalogRouteChange() {
+      setRoute(readRoute())
+    }
+
     window.addEventListener('hashchange', handleHashChange)
+    window.addEventListener('catalog-route-change', handleCatalogRouteChange)
 
     return () => {
       window.removeEventListener('hashchange', handleHashChange)
+      window.removeEventListener('catalog-route-change', handleCatalogRouteChange)
     }
   }, [])
 
@@ -92,6 +99,12 @@ export default function App() {
             </p>
           ) : route.page === 'inicio' ? (
             <Home catalog={catalog} />
+          ) : route.activityId ? (
+            <ActivityDetail
+              key={route.activityId}
+              catalog={catalog}
+              route={route}
+            />
           ) : (
             <Explore catalog={catalog} route={route} />
           )
