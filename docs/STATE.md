@@ -1519,3 +1519,31 @@ Current active stage: E10.1C.
 
 Resume sunset enrichment for the eight existing activities.
 No photo enrichment.
+
+## E11 - Redesign da pagina inicial
+
+Atualizado: 2026-12-21 20:04:50
+
+Status: implementacao concluida e aceita localmente.
+Publicacao encaminhada; verificacao em producao pendente.
+
+- Abertura editorial com mosaico de quatro imagens.
+- Morro do Careca com caes, coco, natureza e camaroes.
+- Frase: Que a felicidade nos encontre distraidos.
+- Periodo: 29/12/2026 a 08/01/2027.
+- Contadores e botao promocional removidos.
+- Busca, categorias e navegacao preservadas.
+- Imagens WebP locais e arquivo de creditos.
+- Direitos de uso confirmados pelo responsavel.
+- Verificacao documental independente nao realizada.
+- Aceitacao visual confirmada pelo usuario.
+- Build oficial e integridade dos recursos aprovados.
+- Catalogo, backend, SQLite e tunnel preservados.
+- Nenhuma nova dependencia.
+
+Proximo passo imediato:
+Confirmar deploy e abertura em producao.
+
+Depois:
+Retomar E10.1C.1, enriquecimento das oito atividades
+de por do sol, sem fotografias.

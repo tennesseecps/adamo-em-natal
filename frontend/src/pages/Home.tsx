@@ -3,7 +3,7 @@ import type { FormEvent } from 'react'
 import type { Catalog } from '../lib/catalog'
 import { categoryIcons, categoryOrder } from '../lib/catalog'
 import { routeHref } from '../lib/navigation'
-import { Card, SectionHeading } from '../components/ui'
+import { SectionHeading } from '../components/ui'
 
 export function Home({ catalog }: { catalog: Catalog }) {
   const [query, setQuery] = useState('')
@@ -26,53 +26,61 @@ export function Home({ catalog }: { catalog: Catalog }) {
 
   return (
     <div className="space-y-9">
-      <section className="relative isolate overflow-hidden rounded-[28px] bg-petroleum px-6 py-10 text-white md:px-12 md:py-16">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -right-16 -top-20 h-72 w-72 rounded-full border-[40px] border-white/5"
-        />
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute -bottom-24 right-16 h-56 w-56 rounded-full bg-turquoise/20"
-        />
-        <div className="relative max-w-xl">
-          <p className="text-xs font-semibold uppercase tracking-[0.2em] text-sand">
-            Verão 2026 / 2027
+      <section className="overflow-hidden rounded-[28px] bg-petroleum text-white">
+        <div className="grid h-[300px] grid-cols-[3fr_2fr] gap-1 bg-petroleum sm:h-[380px] lg:h-[460px]">
+          <div className="relative min-h-0 overflow-hidden">
+            <img
+              src={`${import.meta.env.BASE_URL}images/home/morro-caes.webp`}
+              alt="Três cães caminhando na praia, com o Morro do Careca ao fundo"
+              className="h-full w-full object-cover object-[50%_65%]"
+              fetchPriority="high"
+            />
+          </div>
+
+          <div className="grid min-h-0 grid-rows-3 gap-1">
+            <div className="min-h-0 overflow-hidden">
+              <img
+                src={`${import.meta.env.BASE_URL}images/home/coco.webp`}
+                alt="Água de coco à beira-mar"
+                className="h-full w-full object-cover object-center"
+              />
+            </div>
+
+            <div className="min-h-0 overflow-hidden">
+              <img
+                src={`${import.meta.env.BASE_URL}images/home/natureza.webp`}
+                alt="Água cristalina cercada de vegetação tropical"
+                className="h-full w-full object-cover object-center"
+              />
+            </div>
+
+            <div className="min-h-0 overflow-hidden">
+              <img
+                src={`${import.meta.env.BASE_URL}images/home/camaroes.webp`}
+                alt="Camarões empanados com molhos"
+                className="h-full w-full object-cover object-center"
+              />
+            </div>
+          </div>
+        </div>
+
+        <div className="px-6 py-7 md:px-10 md:py-9">
+          <p className="text-[10px] font-semibold uppercase tracking-[0.2em] text-sand md:text-xs">
+            Adamo em Natal · Verão 2026/2027
           </p>
-          <h1 className="mt-4 text-4xl font-bold leading-tight tracking-tight md:text-6xl">
-            Nove dias.<br />Inúmeras descobertas.
-          </h1>
-          <p className="mt-4 text-sm leading-relaxed text-white/85 md:text-lg">
-            Um guia para explorar Natal e o Rio Grande do Norte.
-          </p>
-          <p className="mt-3 text-sm text-sand">
-            30 de dezembro a 7 de janeiro
-          </p>
-          <a
-            href={routeHref('explorar')}
-            className="mt-7 inline-flex min-h-12 items-center rounded-xl bg-sand px-5 py-3 text-sm font-bold text-petroleum hover:bg-white"
+
+          <h1
+            className="mt-4 max-w-3xl text-[32px] font-normal leading-[1.15] md:text-5xl"
+            style={{ fontFamily: 'Georgia, serif' }}
           >
-            Explorar experiências
-          </a>
+            Que a felicidade nos encontre distraídos.
+          </h1>
+
+          <p className="mt-4 text-sm text-sand">
+            29 de dezembro — 8 de janeiro
+          </p>
         </div>
       </section>
-
-      <div className="grid grid-cols-3 gap-2 md:gap-4">
-        {[
-          { value: catalog.activities.length, label: 'Experiências' },
-          { value: catalog.categories.length, label: 'Categorias' },
-          { value: 9, label: 'Dias de viagem' },
-        ].map(item => (
-          <Card key={item.label} className="p-3 text-center md:p-5">
-            <p className="text-2xl font-bold text-petroleum md:text-3xl">
-              {item.value}
-            </p>
-            <p className="mt-1 text-xs text-muted md:text-sm">
-              {item.label}
-            </p>
-          </Card>
-        ))}
-      </div>
 
       <form
         onSubmit={search}

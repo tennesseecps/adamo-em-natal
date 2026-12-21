@@ -857,3 +857,18 @@ Engineering lessons:
 - Verify public JSON content rather than raw file hashes.
 - Keep frontend domain changes independent of backend
   infrastructure and persistent data.
+
+## 2026-12-21 20:04:50 - E11 - Redesign da abertura
+
+- Mosaico editorial implementado com quatro imagens.
+- Contadores e botao promocional removidos.
+- Busca e categorias preservadas.
+- Preview local corrigido e recursos HTTP 200.
+- Aceitacao visual confirmada pelo usuario.
+- Build oficial aprovado; integridade 5/5.
+- Direitos de uso declarados pelo responsavel.
+- E11.2C.2: 1,31 segundos.
+- E11.2D.1: 2,73 segundos.
+- E11.3A: 1,31 segundos.
+- Publicacao encaminhada neste commit.
+- Confirmacao em producao ainda pendente.
