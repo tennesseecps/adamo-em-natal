@@ -76,3 +76,13 @@
 - Importacao unica concluida.
 - Sincronizacao permanente dispensada.
 - Proximo passo: E02.5, validacao publica.
+
+## E02.5 - Conclusao da E02
+
+- Catalogo publico acessivel via HTTPS.
+- 182 atividades em 15 categorias.
+- 182 identificadores unicos.
+- Conteudo publicado identico ao catalogo local.
+- Importacao unica concluida.
+- Sincronizacao permanente dispensada.
+- Proximo passo: E03, frontend mobile-first.

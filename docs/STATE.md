@@ -313,9 +313,15 @@ Ainda nao implementados:
 
 - E02.3: importacao integral concluida.
 - E02.4: sincronizacao permanente dispensada.
-- E02.5: validacao local concluida; publicacao pendente de verificacao.
+- E02.5: catalogo publico validado; 182 atividades em 15 categorias.
+
+- E02: concluida.
+- Catalogo publico identico ao arquivo local.
+- Nenhuma dependencia do Airtable em runtime.
 
 ## 11. Proximo passo
 
-E02.5 - Verificar publicacao do catalogo completo
-no GitHub Pages e concluir a E02.
+E03 - Frontend mobile-first.
+
+Apresentar as subetapas da E03 e discutir
+a identidade visual e a navegacao da aplicacao.
