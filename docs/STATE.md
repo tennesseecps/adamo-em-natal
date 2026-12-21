@@ -394,7 +394,7 @@ Ainda nao implementados:
 - Sem novas dependencias ou infraestrutura editorial.
 
 - E04.2A: enriquecimento textual de 14 praias e 3 trilhas.
-- Cobertura editorial textual acumulada: 35/182.
+- Cobertura editorial textual acumulada: 51/182.
 - Fotografias pendentes para E04.3.
 - Precos, avaliacoes, coordenadas e duracoes ainda nao confirmados.
 - Trilhas: percursos e dificuldades requerem confirmacao local.
@@ -409,6 +409,13 @@ Ainda nao implementados:
 - Horarios, precos e disponibilidade para as datas da viagem ainda nao confirmados.
 - Compatibilidade do ConvertFrom-Json com Windows PowerShell 5.1 preservada.
 
+- E04.2C: enriquecimento de 16 atividades aquaticas.
+- Quatro roteiros identificados como propostas autorais, nao pacotes comerciais.
+- Referencias de operadores e fontes ambientais oficiais.
+- Restricoes de mare, vento, navegacao e conservacao consideradas.
+- Algumas modalidades possuem apenas uma fonte especifica; confirmacao complementar pendente.
+- Disponibilidade, precos e requisitos individuais devem ser confirmados antes da contratacao.
+
 ## 11. Proximo passo
 
-E04.2C - Atividades aquaticas: 16 atividades.
+E04.2D - Buggy, quadriciclo, barco e catamara: 25 atividades.

@@ -1757,8 +1757,8 @@
                            "name":  "Aula de kitesurf em Maracajaú",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Introdução ao esporte que utiliza uma pipa de tração para impulsionar uma prancha sobre a água. Maracajaú possui escolas e prestadores que anunciam aulas para diferentes níveis de experiência. O aprendizado inicial envolve controle do equipamento e procedimentos de segurança, com progressão condicionada ao desempenho do aluno e às condições ambientais.",
+                           "location":  "Maracajaú, Maxaranguape, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1773,15 +1773,46 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Esporte de vento",
+                                                                "Aulas para iniciantes",
+                                                                "Aprendizado progressivo"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Contrate instrutor qualificado.",
+                                                                   "Confirme vento, maré e equipamentos de segurança.",
+                                                                   "Não espere velejar de forma independente na primeira aula."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Maracajaú Turismo - Aulas de kitesurf",
+                                                                    "url":  "https://www.maracajauturismo.com/aulas-de-kitesurf",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Kitesurf Oásis Maracajaú",
+                                                                    "url":  "https://www.kitesurf-oasis-maracajau.com/pt",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "LKB Sports - Condições de velejo em Maracajaú",
+                                                                    "url":  "https://lkbsports.com/maracajau/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recSIAp8JZwWVtZlk",
                            "name":  "Aula de surfe em Ponta Negra",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Experiência de iniciação ao surfe em uma das praias mais conhecidas de Natal. Escolas locais oferecem acompanhamento individual e equipamentos adaptados ao aprendizado. A atividade trabalha equilíbrio, remada e posicionamento na prancha, com entrada no mar condicionada às condições das ondas e à avaliação do instrutor.",
+                           "location":  "Praia de Ponta Negra, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1796,15 +1827,41 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Iniciação ao surfe",
+                                                                "Instrutor local",
+                                                                "Praia urbana"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme se a aula ocorrerá efetivamente em Ponta Negra.",
+                                                                   "Informe sua experiência de natação ao instrutor.",
+                                                                   "Verifique as condições do mar."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Natal Surf School - Aulas e pacotes",
+                                                                    "url":  "https://natalsurfschool.com/pacotes",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Escola de Surf Nose Rider",
+                                                                    "url":  "https://rodrigomachadorn.wixsite.com/escola-de-surf-nose",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "reck8dj4T4YgfL7oG",
                            "name":  "Aula de wingfoil em Pirangi",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Modalidade que combina uma asa sustentada pelas mãos com uma prancha equipada com hidrofólio. Uma escola local anuncia cursos em Pirangi do Norte, incluindo equipamentos e instrução para iniciantes. A experiência é uma oportunidade de conhecer um esporte náutico diferente, embora dominar a sustentação sobre o hidrofólio possa exigir várias sessões.",
+                           "location":  "Pirangi do Norte, Parnamirim, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1819,15 +1876,36 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Esporte de vento",
+                                                                "Hidrofólio",
+                                                                "Equipamentos de aprendizagem"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme os pré-requisitos da aula.",
+                                                                   "Utilize capacete e equipamentos de proteção indicados pelo instrutor.",
+                                                                   "A realização depende das condições ambientais."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "No Limit Sports - Aulas de wingfoil",
+                                                                    "url":  "https://www.kiteshop-brasil.com/aulas-wingfoil",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec6PC9egY5GDuRIN",
                            "name":  "Caiaque na Redinha",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Passeio de remo que permite conhecer a paisagem costeira da Redinha a partir da água. Há divulgação comercial de percursos entre a Redinha e a região do Forte dos Reis Magos. A proximidade da desembocadura do Potengi exige atenção às correntes, ao tráfego de embarcações e às condições de navegação.",
+                           "location":  "Praia da Redinha, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1842,15 +1920,36 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Remo",
+                                                                "Paisagem do Potengi",
+                                                                "Vista do Forte dos Reis Magos"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Realize a atividade com acompanhamento local.",
+                                                                   "Use colete salva-vidas.",
+                                                                   "Confirme se o percurso anunciado continua disponível."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Natal Aventuras - Caiaque na Praia da Redinha",
+                                                                    "url":  "https://natalaventuras.com.br/album/album-2",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recNKRVotuXjr9nAg",
                            "name":  "Caiaque ou pedalinho na Arituba",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Atividade recreativa em lagoa de água doce, com possibilidade de escolher entre embarcação movida a remo ou pedal. Arituba reúne estabelecimentos turísticos e serviços de lazer que permitem combinar a experiência aquática com descanso e alimentação. A disponibilidade dos equipamentos depende do empreendimento escolhido.",
+                           "location":  "Lagoa de Arituba, Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1865,15 +1964,35 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Água doce",
+                                                                "Remo recreativo",
+                                                                "Lazer em lagoa"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o aluguel dos equipamentos e os limites da área de circulação.",
+                                                                   "Utilize colete salva-vidas."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "RNatural - Lagoas próximas a Natal",
+                                                                    "url":  "https://www.rnatural.com.br/2024/08/12-lagoas-para-voce-conhecer-no-rio.html",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recQZwJsP5wtrN2k9",
                            "name":  "Canoa havaiana em Ponta Negra",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Remada coletiva em canoa equipada com um flutuador lateral, modalidade também conhecida como va\u0027a. Um clube local oferece aulas e passeios na região de Ponta Negra, inclusive em horários próximos ao nascer e ao pôr do sol. A experiência combina atividade física, coordenação entre participantes e contemplação da paisagem marítima.",
+                           "location":  "Praia de Ponta Negra, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1888,15 +2007,36 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Remada coletiva",
+                                                                "Vista da orla",
+                                                                "Passeios ao amanhecer"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme vagas e horário de encontro.",
+                                                                   "Informe sua experiência aquática.",
+                                                                   "Siga as orientações do responsável pela embarcação."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Paddle News - Clube Surf Sail",
+                                                                    "url":  "https://paddlenews.com.br/remando-pelo-brasil/remando-pelo-brasil-surf-sail/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recCC1NoRCk027Dmg",
                            "name":  "Mergulho com cilindro em Maracajaú",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Experiência introdutória de mergulho autônomo acompanhado por instrutor, utilizando equipamento que permite respirar debaixo d\u0027água. Operadores locais anunciam batismos de mergulho associados aos passeios embarcados. A atividade permite observar o ambiente recifal abaixo da superfície, respeitando os limites individuais e as normas da unidade de conservação.",
+                           "location":  "Parrachos de Maracajaú, Maxaranguape, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1911,15 +2051,52 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Batismo de mergulho",
+                                                                "Instrutor",
+                                                                "Observação subaquática"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme requisitos médicos e de idade.",
+                                                                   "Informe condições de saúde e medicamentos ao operador.",
+                                                                   "Respeite o intervalo recomendado entre mergulho e voo.",
+                                                                   "Não toque nos corais."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Parrachos Praia Clube - Mergulho com cilindro",
+                                                                    "url":  "https://reservasrn.parrachos.com.br/passeio/cilindro-em-maracajau",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Parrachos Náutica - Mergulho em Maracajaú",
+                                                                    "url":  "https://www.parrachosnautica.com.br/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Angelina Mergulho - Passeios em Maracajaú",
+                                                                    "url":  "https://www.angelinamergulho.com.br/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Idema - Monitoramento e regras de visitação da APARC",
+                                                                    "url":  "https://www.idema.rn.gov.br/materia/idema-realiza-monitoramento-piloto-da-visitacao-turistica-na-area-de-protecao-ambiental-dos-recifes-de-corais/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rectM34MURd2qzPNh",
                            "name":  "Roteiro aventura subaquática",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de roteiro autoral para dedicar um dia à exploração dos ambientes recifais potiguares. A sugestão é escolher um dos destinos de mergulho conforme maré, condições ambientais e interesse do grupo. Em Maracajaú, o snorkel pode ser combinado com um batismo de mergulho com cilindro, quando disponível e adequado ao participante.",
+                           "location":  "Maracajaú, Perobas ou Pirangi, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1934,15 +2111,46 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Roteiro personalizável",
+                                                                "Snorkel",
+                                                                "Mergulho com cilindro opcional"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Não é um pacote comercial confirmado.",
+                                                                   "Escolha um destino principal.",
+                                                                   "Confirme as regras ambientais e as condições de saúde exigidas."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Viaje na Viagem - Comparação dos parrachos",
+                                                                    "url":  "https://www.viajenaviagem.com/destino/natal/parrachos/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Parrachos Praia Clube - Mergulho com cilindro",
+                                                                    "url":  "https://reservasrn.parrachos.com.br/passeio/cilindro-em-maracajau",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Idema - Monitoramento e regras de visitação da APARC",
+                                                                    "url":  "https://www.idema.rn.gov.br/materia/idema-realiza-monitoramento-piloto-da-visitacao-turistica-na-area-de-protecao-ambiental-dos-recifes-de-corais/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec7fhuFPq2kbStLT",
                            "name":  "Roteiro esportes de praia",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de programação que combina atividades esportivas na região metropolitana de Natal. Uma aula de surfe, uma remada ou uma experiência de iniciação ao wingfoil podem servir como atividade principal, complementada por descanso e lazer na praia. A composição do roteiro deve considerar o esforço físico e as condições do mar.",
+                           "location":  "Ponta Negra e Pirangi do Norte, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1957,15 +2165,46 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Roteiro personalizável",
+                                                                "Esportes náuticos",
+                                                                "Aprendizagem"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Não é um pacote comercial confirmado.",
+                                                                   "Evite concentrar atividades extenuantes no mesmo período.",
+                                                                   "Confirme separadamente cada aula."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Natal Surf School - Aulas e pacotes",
+                                                                    "url":  "https://natalsurfschool.com/pacotes",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "No Limit Sports - Aulas de wingfoil",
+                                                                    "url":  "https://www.kiteshop-brasil.com/aulas-wingfoil",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Paddle News - Clube Surf Sail",
+                                                                    "url":  "https://paddlenews.com.br/remando-pelo-brasil/remando-pelo-brasil-surf-sail/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "reckeWpmO9ZmDU4Q4",
                            "name":  "Roteiro litoral sul",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de passeio que combina experiências aquáticas do litoral sul, tendo Pirangi e Arituba como possíveis paradas. O mergulho nos recifes de Pirangi pode ser a atividade principal, seguido de lazer em lagoa de água doce. A ordem das visitas deve ser definida conforme a maré e o tempo disponível.",
+                           "location":  "Parnamirim e Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1980,15 +2219,46 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Praia e lagoa",
+                                                                "Snorkel opcional",
+                                                                "Remo recreativo"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Não é um pacote comercial confirmado.",
+                                                                   "Organize o roteiro a partir do horário do passeio embarcado.",
+                                                                   "Reserve tempo para deslocamentos e alimentação."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Marina Badauê - Mergulho nos Parrachos de Pirangi",
+                                                                    "url":  "https://marinabadaue.com.br/passeio/barco-mergulho-nos-parrachos-de-pirangi",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "ABIH-RN - Marina Badauê",
+                                                                    "url":  "https://abihrn.com.br/marina-badaue/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "RNatural - Lagoas próximas a Natal",
+                                                                    "url":  "https://www.rnatural.com.br/2024/08/12-lagoas-para-voce-conhecer-no-rio.html",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recMYvZruz4LsaasK",
                            "name":  "Roteiro nascer do sol",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de começar o dia com uma atividade de contemplação e remo na orla de Natal. Uma possibilidade é participar de uma saída de canoa havaiana ao amanhecer, modalidade anunciada por clube de Ponta Negra. O passeio pode ser complementado por caminhada na orla e café da manhã após a remada.",
+                           "location":  "Praia de Ponta Negra, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2003,15 +2273,36 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Amanhecer",
+                                                                "Canoa havaiana",
+                                                                "Contemplação da orla"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Não é um pacote comercial confirmado.",
+                                                                   "Agende a remada previamente.",
+                                                                   "Confirme as condições de navegação e o horário de encontro."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Paddle News - Clube Surf Sail",
+                                                                    "url":  "https://paddlenews.com.br/remando-pelo-brasil/remando-pelo-brasil-surf-sail/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec6wWBl9OdHS0QGx",
                            "name":  "Snorkel em Maracajaú",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Passeio embarcado para observar peixes e ambientes recifais utilizando máscara e tubo respirador. Diferentemente do mergulho com cilindro, a experiência ocorre predominantemente na superfície. Operadores locais anunciam transporte até os parrachos e disponibilização de equipamentos, com horários ajustados à maré e sujeitos às condições de navegação.",
+                           "location":  "Parrachos de Maracajaú, Maxaranguape, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2026,15 +2317,51 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Mergulho de superfície",
+                                                                "Recifes",
+                                                                "Passeio embarcado"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Reserve conforme a maré.",
+                                                                   "Use equipamento de flutuação adequado.",
+                                                                   "Não alimente animais nem toque nos corais."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Parrachos Praia Clube - Catamarã e mergulho livre",
+                                                                    "url":  "https://reservasrn.parrachos.com.br/passeio/catamara-mergulho-livre-em-maracajau",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Parrachos Náutica - Mergulho em Maracajaú",
+                                                                    "url":  "https://www.parrachosnautica.com.br/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Idema - Monitoramento e regras de visitação da APARC",
+                                                                    "url":  "https://www.idema.rn.gov.br/materia/idema-realiza-monitoramento-piloto-da-visitacao-turistica-na-area-de-protecao-ambiental-dos-recifes-de-corais/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Capitania dos Portos do RN - Portaria 1/2026",
+                                                                    "url":  "https://www.marinha.mil.br/cprn/sites/www.marinha.mil.br.cprn/files/upload/Portaria%201-2026-CPRN-MB%20-%20Disp%C3%B5e%20sobre%20as%20regras%20de%20dota%C3%A7%C3%A3o%20para%20embarca%C3%A7%C3%B5es%20de%20mar%20aberto%2C%20empregadas%20em%20turismo.pdf",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recD52rSviDbGIwGB",
                            "name":  "Snorkel em Perobas",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Passeio de lancha para áreas recifais do litoral norte, com observação da vida marinha por meio de máscara e snorkel. A Praia de Perobas funciona como ponto de embarque de diferentes operadores que visitam os parrachos da região de Rio do Fogo. A profundidade e a visibilidade variam com as condições ambientais.",
+                           "location":  "Perobas, Touros, e Parrachos de Rio do Fogo, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2049,15 +2376,51 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Piscinas naturais",
+                                                                "Passeio de lancha",
+                                                                "Observação marinha"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o ponto de embarque.",
+                                                                   "Consulte maré e disponibilidade.",
+                                                                   "Verifique as regras da área protegida e utilize colete adequado."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Luck Receptivo - Perobas e Parrachos de Rio do Fogo",
+                                                                    "url":  "https://luckreceptivo.com.br/passeio/touros/passeio-em-perobas-com-parrachos-de-rio-do-fogo",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Azure Receptivo - Parrachos de Rio do Fogo",
+                                                                    "url":  "https://azurereceptivo.com.br/parrachos-rio-do-fogo",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Idema - Monitoramento e regras de visitação da APARC",
+                                                                    "url":  "https://www.idema.rn.gov.br/materia/idema-realiza-monitoramento-piloto-da-visitacao-turistica-na-area-de-protecao-ambiental-dos-recifes-de-corais/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Capitania dos Portos do RN - Portaria 1/2026",
+                                                                    "url":  "https://www.marinha.mil.br/cprn/sites/www.marinha.mil.br.cprn/files/upload/Portaria%201-2026-CPRN-MB%20-%20Disp%C3%B5e%20sobre%20as%20regras%20de%20dota%C3%A7%C3%A3o%20para%20embarca%C3%A7%C3%B5es%20de%20mar%20aberto%2C%20empregadas%20em%20turismo.pdf",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recPq1FAUQc4LmlF8",
                            "name":  "Snorkel em Pirangi",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Passeio de barco até as piscinas naturais de Pirangi, com parada para observação da vida marinha utilizando máscara e snorkel. O embarque anunciado pela Marina Badauê ocorre nas proximidades do Cajueiro de Pirangi. A experiência pode ser combinada com outras atrações do litoral sul e depende das condições da maré.",
+                           "location":  "Embarque em Pirangi do Norte, Parnamirim, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2072,15 +2435,51 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Recifes próximos à costa",
+                                                                "Passeio de barco",
+                                                                "Proximidade do Cajueiro"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o horário definido pela maré.",
+                                                                   "Use equipamento de segurança adequado.",
+                                                                   "Evite pisar nos organismos recifais."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Marina Badauê - Mergulho nos Parrachos de Pirangi",
+                                                                    "url":  "https://marinabadaue.com.br/passeio/barco-mergulho-nos-parrachos-de-pirangi",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "ABIH-RN - Marina Badauê",
+                                                                    "url":  "https://abihrn.com.br/marina-badaue/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Viaje na Viagem - Comparação dos parrachos",
+                                                                    "url":  "https://www.viajenaviagem.com/destino/natal/parrachos/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Capitania dos Portos do RN - Portaria 1/2026",
+                                                                    "url":  "https://www.marinha.mil.br/cprn/sites/www.marinha.mil.br.cprn/files/upload/Portaria%201-2026-CPRN-MB%20-%20Disp%C3%B5e%20sobre%20as%20regras%20de%20dota%C3%A7%C3%A3o%20para%20embarca%C3%A7%C3%B5es%20de%20mar%20aberto%2C%20empregadas%20em%20turismo.pdf",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recDn8mUJ0gUum8Of",
                            "name":  "Stand-up paddle em Pitangui",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Atividade de equilíbrio e remada sobre uma prancha em ambiente de água doce. A Lagoa de Pitangui possui empreendimentos turísticos que anunciam stand-up paddle entre suas opções recreativas. O ambiente lacustre oferece uma alternativa à prática no mar, embora vento, profundidade e condições locais continuem relevantes para a segurança.",
+                           "location":  "Lagoa de Pitangui, Extremoz, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2095,15 +2494,41 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Remada em lagoa",
+                                                                "Equilíbrio",
+                                                                "Estrutura turística"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme se o equipamento está incluído no ingresso.",
+                                                                   "Use colete e siga as orientações locais.",
+                                                                   "Verifique os limites da área permitida."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Revista Deguste - Pitangui Lagoa Park",
+                                                                    "url":  "https://revistadeguste.com/noticia/pitangui-lagoa-park-natureza-com-sabor-e-emocao/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "RN Turismo - Estrutura do Pitangui Lagoa Park",
+                                                                    "url":  "https://rnturismo.com.br/pitagui-lagoa-park-com-sistema-de-day-use-para-turistas-e-natalenses/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recWOBH5QvgPIs9x4",
                            "name":  "Stand-up paddle em Ponta Negra",
                            "category":  "Atividades aquáticas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Modalidade de remo sobre uma prancha que permite observar a orla a partir do mar. Há registro em guia turístico de aulas e aluguel de equipamentos nas proximidades do Morro do Careca. A prática em ambiente marítimo exige avaliação das ondas, correntes e vento, especialmente no caso de participantes iniciantes.",
+                           "location":  "Praia de Ponta Negra, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2118,7 +2543,28 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Remada no mar",
+                                                                "Vista da orla",
+                                                                "Equilíbrio"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme se o prestador continua em atividade.",
+                                                                   "Prefira acompanhamento de instrutor.",
+                                                                   "Use equipamento de segurança e não pratique em condições desfavoráveis."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Natal Online - Get Up Stand Up",
+                                                                    "url":  "https://natalonline.com/litoral-sul/pirangi/estabelecimentos/get-up-stand-up",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recHgPKtwvfb7VtXI",

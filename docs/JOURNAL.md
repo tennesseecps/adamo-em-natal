@@ -206,3 +206,20 @@
 - SHA256 atual: D63E43CC33212BDA6404A818D01EE8D0B04099293CEC5BD5D3FF36E14FCE2FFD
 - Cobertura editorial textual acumulada: 35/182.
 - Proximo passo: E04.2C.
+
+## E04.2C - Atividades aquaticas
+
+- Pesquisa editorial realizada em 2026-12-21.
+- 16 atividades aquaticas enriquecidas.
+- Descricoes, localizacoes, destaques e dicas praticas.
+- Quatro roteiros autorais diferenciados de ofertas comerciais.
+- Referencias de operadores, imprensa especializada, Idema e Marinha.
+- Atividades com fonte unica: 6.
+- Disponibilidade e condicoes operacionais ainda nao confirmadas.
+- 166 atividades fora do lote preservadas.
+- Fotografias reservadas para E04.3.
+- Lint e build aprovados.
+- SHA256 anterior: D63E43CC33212BDA6404A818D01EE8D0B04099293CEC5BD5D3FF36E14FCE2FFD
+- SHA256 atual: C9DC7E6E311234B13F248807BAE7B37AFB1DE321767691C1882F24A6725A2C8F
+- Cobertura editorial textual acumulada: 51/182.
+- Proximo passo: E04.2D.
