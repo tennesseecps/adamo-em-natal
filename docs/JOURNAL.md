@@ -96,3 +96,17 @@
 - Nenhuma dependencia adicional.
 - Lint e build aprovados.
 - Proximo passo: E03.2.
+
+## E03.2 - Navegacao e pagina inicial
+
+- Estrutura de navegacao aprovada e implementada.
+- Cinco areas com rotas por hash.
+- Layout mobile-first e navegacao desktop.
+- Pagina inicial com categorias e contagens dinamicas.
+- Pesquisa e listagem inicial de atividades.
+- Agenda, Mapa e Favoritos provisorios.
+- Corrigida colisao com variavel automatica HOME.
+- Arquivos da execucao parcial preservados.
+- Lint e build aprovados.
+- Catalogo original preservado e validado por SHA256.
+- Proximo passo: validacao visual e E03.3.

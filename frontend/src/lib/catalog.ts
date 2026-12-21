@@ -1,0 +1,91 @@
+export interface Activity {
+  id: string
+  name: string
+  category: string
+  subcategory: string | null
+  description: string | null
+  location: string | null
+  coordinates: unknown
+  distanceKm: number | null
+  durationMinutes: number | null
+  estimatedCost: number | null
+  images: string[]
+  links: string[]
+  rating: unknown
+  sources: string[]
+  notes: string | null
+  eventDate?: string | null
+}
+
+export interface Catalog {
+  schemaVersion: number
+  categories: string[]
+  activities: Activity[]
+}
+
+export async function loadCatalog(signal?: AbortSignal): Promise<Catalog> {
+  const response = await fetch(
+    `${import.meta.env.BASE_URL}data/catalog.json`,
+    { signal },
+  )
+
+  if (!response.ok) {
+    throw new Error(`Não foi possível carregar o catálogo (${response.status}).`)
+  }
+
+  const data: Catalog = await response.json()
+
+  if (
+    data.schemaVersion !== 1 ||
+    !Array.isArray(data.activities) ||
+    !Array.isArray(data.categories)
+  ) {
+    throw new Error('Formato de catálogo inválido.')
+  }
+
+  return data
+}
+
+export const categoryIcons: Record<string, string> = {
+  'Praia': '🏖️',
+  'Lagoa': '🌊',
+  'Trilha': '🥾',
+  'Pôr do sol': '🌅',
+  'Atividades aquáticas': '🤿',
+  'Gastronomia': '🍤',
+  'Comprinhas': '🛍️',
+  'Histórico e cultural': '🏛️',
+  'Programação cultural': '🎵',
+  'Noite de dança': '💃',
+  'Buggy e quadriciclo': '🚙',
+  'Barco ou catamarã': '⛵',
+  'Turismo científico': '🔭',
+  'Turismo esportivo': '⚽',
+  'Turismo rural': '🌿',
+}
+
+export const categoryOrder = [
+  'Praia',
+  'Lagoa',
+  'Gastronomia',
+  'Buggy e quadriciclo',
+  'Atividades aquáticas',
+  'Pôr do sol',
+  'Barco ou catamarã',
+  'Histórico e cultural',
+  'Programação cultural',
+  'Noite de dança',
+  'Comprinhas',
+  'Trilha',
+  'Turismo científico',
+  'Turismo esportivo',
+  'Turismo rural',
+]
+
+export function normalizeSearch(value: string) {
+  return value
+    .normalize('NFD')
+    .replace(/[\u0300-\u036f]/g, '')
+    .toLocaleLowerCase('pt-BR')
+    .trim()
+}

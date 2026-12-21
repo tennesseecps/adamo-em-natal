@@ -1,30 +1,120 @@
+import { useEffect, useState } from 'react'
+import type { Catalog } from './lib/catalog'
+import { loadCatalog } from './lib/catalog'
+import { readRoute, routeHref } from './lib/navigation'
+import { Navigation } from './components/Navigation'
+import { Button, EmptyState } from './components/ui'
+import { Home } from './pages/Home'
+import { Explore } from './pages/Explore'
+
+const placeholders = {
+  agenda: {
+    title: 'Agenda da viagem',
+    description: 'A programação compartilhada dos nove dias será disponibilizada aqui.',
+  },
+  mapa: {
+    title: 'Mapa de experiências',
+    description: 'Explore a localização dos passeios quando o mapa estiver disponível.',
+  },
+  favoritos: {
+    title: 'Seus favoritos',
+    description: 'A seleção de experiências e a votação serão incorporadas nas próximas etapas.',
+  },
+}
+
 export default function App() {
+  const [route, setRoute] = useState(readRoute)
+  const [catalog, setCatalog] = useState<Catalog | null>(null)
+  const [error, setError] = useState('')
+  const [attempt, setAttempt] = useState(0)
+
+  useEffect(() => {
+    function handleHashChange() {
+      setRoute(readRoute())
+      window.scrollTo(0, 0)
+    }
+
+    window.addEventListener('hashchange', handleHashChange)
+
+    return () => {
+      window.removeEventListener('hashchange', handleHashChange)
+    }
+  }, [])
+
+  useEffect(() => {
+    const controller = new AbortController()
+
+    loadCatalog(controller.signal)
+      .then(setCatalog)
+      .catch((err: unknown) => {
+        if (!controller.signal.aborted) {
+          setError(err instanceof Error ? err.message : 'Erro ao carregar catálogo.')
+        }
+      })
+
+    return () => controller.abort()
+  }, [attempt])
+
   return (
-    <main className="min-h-screen flex items-center justify-center p-6">
-      <section className="w-full max-w-lg rounded-3xl bg-white p-8 shadow-sm">
-        <p className="text-sm tracking-widest text-teal-700">
-          VERAO 2026 / 2027
-        </p>
-        <h1 className="mt-4 text-4xl font-bold">
-          Adamo em Natal
-        </h1>
-        <p className="mt-4 text-lg text-slate-600">
-          Nove dias para descobrir o Rio Grande do Norte.
-        </p>
-        <div className="mt-8 grid grid-cols-2 gap-4">
-          <div className="rounded-xl bg-teal-50 p-4">
-            <strong className="text-3xl">182</strong>
-            <p>Experiencias</p>
-          </div>
-          <div className="rounded-xl bg-teal-50 p-4">
-            <strong className="text-3xl">15</strong>
-            <p>Categorias</p>
-          </div>
+    <div className="min-h-screen">
+      <header className="border-b border-black/5 bg-ivory">
+        <div className="app-shell flex min-h-20 items-center justify-between gap-4 py-3">
+          <a href={routeHref('inicio')} className="shrink-0">
+            <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-muted">
+              Nosso guia de viagem
+            </p>
+            <p className="mt-1 text-xl font-bold tracking-tight text-petroleum">
+              Adamo em Natal
+            </p>
+          </a>
+          <Navigation active={route.page} />
         </div>
-        <p className="mt-8 text-sm text-slate-500">
-          Guia em desenvolvimento.
-        </p>
-      </section>
-    </main>
+      </header>
+
+      <main className="app-shell pb-28 pt-5 md:pb-12 md:pt-8">
+        {route.page === 'inicio' || route.page === 'explorar' ? (
+          error ? (
+            <div className="space-y-4 text-center" role="alert">
+              <EmptyState
+                title="Catálogo indisponível"
+                description={error}
+              />
+              <Button onClick={() => {
+                setError('')
+                setAttempt(value => value + 1)
+              }}>
+                Tentar novamente
+              </Button>
+            </div>
+          ) : !catalog ? (
+            <p role="status" className="py-12 text-center text-muted">
+              Carregando experiências...
+            </p>
+          ) : route.page === 'inicio' ? (
+            <Home catalog={catalog} />
+          ) : (
+            <Explore catalog={catalog} route={route} />
+          )
+        ) : (
+          <div className="space-y-5">
+            <h1 className="section-title">{placeholders[route.page].title}</h1>
+            <EmptyState
+              title="Em desenvolvimento"
+              description={placeholders[route.page].description}
+            />
+            <a
+              href={routeHref('explorar')}
+              className="inline-flex min-h-11 items-center font-semibold text-petroleum"
+            >
+              Explorar experiências →
+            </a>
+          </div>
+        )}
+      </main>
+
+      <footer className="app-shell pb-28 text-center text-xs text-muted md:pb-8">
+        Adamo em Natal · Verão 2026 / 2027
+      </footer>
+    </div>
   )
 }

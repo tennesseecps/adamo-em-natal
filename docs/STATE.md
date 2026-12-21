@@ -326,12 +326,19 @@ Ainda nao implementados:
 - Paleta: petroleo, turquesa, areia, marfim e coral.
 - Tipografia nativa, sem fontes externas.
 - Componentes: Button, Card, Tag, SectionHeading e EmptyState.
-- E03.2: navegacao e pagina inicial.
+- E03.2: navegacao e pagina inicial implementadas; validacao visual pendente.
 - E03.3: catalogo, pesquisa e filtros.
 - E03.4: detalhes das atividades.
 - E03.5: responsividade, testes e publicacao.
 
+- Navegacao por hash, sem biblioteca externa.
+- Barra inferior mobile e navegacao horizontal desktop.
+- Catalogo carregado dinamicamente.
+- Pesquisa e filtro inicial por categoria.
+- Agenda, Mapa e Favoritos com telas provisorias.
+- Fotografias definitivas reservadas para E04.
+
 ## 11. Proximo passo
 
-E03.2 - Implementar estrutura de navegacao
-e pagina inicial utilizando o sistema visual.
+Validar visualmente a E03.2 apos o deploy.
+Em seguida, E03.3 - Refinar catalogo, pesquisa e filtros.
