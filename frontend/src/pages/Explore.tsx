@@ -1,3 +1,7 @@
+import { PreferenceControls } from '../components/PreferenceControls'
+import { useCollaboration } from '../lib/collaborationContext'
+import { useAuth } from '../lib/authContext'
+import { useState } from 'react'
 import type { Catalog } from '../lib/catalog'
 import { ActivityMedia } from '../components/ActivityMedia'
 import {
@@ -36,6 +40,12 @@ export function Explore({
   route: Route
 }) {
   const filters: ExploreParams = route
+  const { session } = useAuth()
+  const { preferences, loading } = useCollaboration()
+  const [onlyUnvoted, setOnlyUnvoted] = useState(false)
+  const votedCount = catalog.activities.filter(activity =>
+    preferences.votes[activity.id] !== undefined,
+  ).length
 
   function updateFilters(patch: Partial<ExploreParams>) {
     const next = {
@@ -151,8 +161,10 @@ export function Explore({
     : ''
 
   const activities = categoryMatches.filter(activity =>
-    !effectiveSubcategory ||
-    activity.subcategory === effectiveSubcategory,
+    (!effectiveSubcategory ||
+      activity.subcategory === effectiveSubcategory) &&
+    (!session || !onlyUnvoted ||
+      preferences.votes[activity.id] === undefined),
   )
 
   if (filters.sort === 'name-asc') {
@@ -178,6 +190,7 @@ export function Explore({
   )
 
   function clearFilters() {
+    setOnlyUnvoted(false)
     updateFilters({
       query: '',
       category: '',
@@ -192,6 +205,29 @@ export function Explore({
         title="Explorar experiências"
         subtitle={`${catalog.activities.length} possibilidades para sua viagem.`}
       />
+
+      {session && !loading && (
+        <Card className="space-y-3 p-4">
+          <p className="text-sm font-semibold text-petroleum">
+            {votedCount} de {catalog.activities.length} atividades votadas
+          </p>
+          <progress
+            value={votedCount}
+            max={catalog.activities.length}
+            aria-label="Progresso da votacao"
+            className="h-2 w-full accent-petroleum"
+          />
+          <label className="flex min-h-11 items-center gap-2 text-sm">
+            <input
+              type="checkbox"
+              checked={onlyUnvoted}
+              onChange={event => setOnlyUnvoted(event.target.checked)}
+              className="h-4 w-4 accent-petroleum"
+            />
+            Mostrar apenas atividades ainda sem voto
+          </label>
+        </Card>
+      )}
 
       <Card className="space-y-4 p-4 md:p-6">
         <div className="space-y-2">
@@ -444,6 +480,7 @@ export function Explore({
                 >
                   Ver detalhes →
                 </a>
+                <PreferenceControls activityId={activity.id} />
               </div>
             </Card>
           ))}

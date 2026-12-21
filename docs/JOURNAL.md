@@ -416,3 +416,36 @@ Data: 2026-12-21.
 - Lint e build aprovados.
 - Publicacao e verificacao visual em andamento.
 - Proxima entrega: E06.1.
+
+
+## E05.2 - Confirmacao final
+
+Data: 2026-12-21.
+
+- Commit f53dd61 publicado.
+- Oito verificacoes visuais aprovadas pelo usuario.
+- Identificacao, persistencia, troca de participante,
+  acesso administrativo e logout confirmados.
+- Catalogo e fotografias preservados.
+- E05.2 concluida.
+- Tempo decorrido aproximado: 14min33s.
+- Estimativa original: 30-50min.
+
+## E06.1 - Votos, favoritos e comentarios
+
+Data: 2026-12-21.
+
+- Inicio: 10:35:50.
+- Backend colaborativo implementado e publicado.
+- 182 IDs validos derivados do catalogo.
+- Seis caminhos de API autenticados.
+- Teste HTTP integrado: 13/13 aprovado.
+- Dados temporarios removidos.
+- Votacao e favoritos integrados ao frontend.
+- Carregamento agregado das preferencias.
+- Progresso e filtro de atividades sem voto.
+- Pagina de favoritos implementada.
+- Comentarios com autoria, edicao e exclusao.
+- Lint e build aprovados.
+- Publicacao e verificacao visual em andamento.
+- Proxima entrega: E06.2.

@@ -243,10 +243,10 @@ Incorporar os cuidados ao desenvolvimento.
 
 ### E06 - Colaboracao
 
-- [ ] Identificacao dos participantes: implementada; validacao visual pendente.
-- [ ] Votos e preferencias.
-- [ ] Favoritos.
-- [ ] Comentarios por experiencia.
+- [x] Identificacao dos participantes.
+- [ ] Votos e preferencias. Implementado; validacao visual pendente.
+- [ ] Favoritos. Implementado; validacao visual pendente.
+- [ ] Comentarios por experiencia. Implementado; validacao visual pendente.
 - [ ] Ranking de interesses comuns.
 
 ### E07 - Programacao da viagem
@@ -759,10 +759,10 @@ Tempos registrados:
 
 Data: 2026-12-21.
 
-Status: IMPLEMENTADO.
+Status: CONCLUIDO E APROVADO.
 Backend validado localmente e externamente.
-Frontend com lint e build aprovados.
-Publicacao e verificacao visual em andamento.
+Frontend publicado no commit f53dd61.
+Oito verificacoes visuais aprovadas pelo usuario.
 
 Modelo aprovado: opcao B.
 - Catalogo permanece publico.
@@ -822,15 +822,76 @@ Tempos:
 - E05.2A: 46s; estimativa 5-10min.
 - E05.2B: 7min02s; estimativa 10-15min.
 - E05.2C: 1min22s; estimativa 10-15min.
-- E05.2D: em andamento; estimativa 5-10min.
+- E05.2D: concluida; estimativa 5-10min.
+- Tempo decorrido total: aproximadamente 14min33s.
+- Confirmacao final registrada antes do inicio da E06.1.
+- Estimativa total: 30-50min.
+
+### E06.1 - Votos, favoritos e comentarios
+
+Data: 2026-12-21.
+
+Status: IMPLEMENTADO.
+Backend publicado e testado.
+Frontend com lint e build aprovados.
+Validacao visual em producao pendente.
+
+Backend:
+- Modulo app/collaboration.py.
+- Seis caminhos de API sob /collaboration.
+- Todos os endpoints exigem sessao autenticada.
+- Identidade determinada pelo token.
+- Tabelas existentes reutilizadas, sem migracao.
+- Lista de 182 IDs validos em activity_ids.json.
+- Regenerar a lista quando o catalogo mudar.
+- Votos individuais de 0 a 3.
+- Ausencia de voto distinta de voto zero.
+- Favoritos independentes dos votos.
+- Comentarios compartilhados, ate 2000 caracteres.
+- Edicao e exclusao restritas ao autor.
+- Teste HTTP integrado: 13/13 aprovado.
+- Participantes e dados temporarios removidos.
+- Health local e publico aprovados.
+
+Frontend:
+- Cliente reutilizavel lib/collaboration.ts.
+- CollaborationProvider e contexto compartilhado.
+- Uma consulta para carregar votos e favoritos.
+- Controles no catalogo e na pagina de detalhes.
+- Gravacao automatica confirmada pelo servidor.
+- Seletor compacto com quatro niveis de interesse.
+- Remocao de voto pela opcao sem voto.
+- Contador de progresso da votacao.
+- Filtro de atividades ainda nao votadas.
+- Pagina funcional de favoritos.
+- Comentarios na pagina de detalhes.
+- Identificacao do autor e data.
+- Edicao e exclusao dos proprios comentarios.
+- Reidentificacao quando a API retorna HTTP 401.
+- Lint: zero erros e avisos.
+- Build aprovado.
+
+Simplificacoes:
+- Comentarios atualizados ao abrir a experiencia
+  ou mediante atualizacao manual.
+- Sem WebSocket, notificacoes ou polling continuo.
+- Ranking coletivo reservado para E06.2.
+- Nenhuma infraestrutura adicional.
+- Backup SQLite ainda pendente.
+
+Tempos:
+- E06.1A: 2min02s; estimativa 10-15min.
+- E06.1B: 1min47s; estimativa 10-15min.
+- E06.1C: 47s; estimativa 5-10min.
+- E06.1D: em andamento; estimativa 5-10min.
 - Estimativa total: 30-50min.
 
 ## 11. Proximo passo
 
-1. Confirmar deploy e validar identificacao no navegador.
-2. E06.1 - Votos, favoritos e comentarios.
-3. E06.2 - Ranking coletivo.
-4. E07 - Agenda semicolaborativa, atividades
+1. Confirmar deploy e validar votos, favoritos
+   e comentarios no navegador.
+2. E06.2 - Ranking coletivo.
+3. E07 - Agenda semicolaborativa, atividades
    previamente decididas, reservas e custos.
 
 Prioridade: disponibilizar votacao rapidamente.

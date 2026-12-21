@@ -1,3 +1,4 @@
+from app.collaboration import router as collaboration_router
 from app.auth import router as auth_router
 import os
 from contextlib import asynccontextmanager
@@ -52,3 +53,5 @@ def health():
     }
 
 app.include_router(auth_router)
+
+app.include_router(collaboration_router)

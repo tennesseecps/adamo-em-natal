@@ -1,3 +1,5 @@
+import { ActivityComments } from '../components/ActivityComments'
+import { PreferenceControls } from '../components/PreferenceControls'
 import { useState } from 'react'
 import type { Catalog } from '../lib/catalog'
 import { ActivityMedia } from '../components/ActivityMedia'
@@ -215,6 +217,10 @@ export function ActivityDetail({
         )}
       </header>
 
+      <Card className="p-5">
+        <PreferenceControls activityId={activity.id} />
+      </Card>
+
       <div className="grid grid-cols-2 gap-3 md:grid-cols-4">
         {facts.map(fact => (
           <Card key={fact.label} className="space-y-2 p-4">
@@ -353,6 +359,8 @@ export function ActivityDetail({
           </p>
         )}
       </Card>
+
+      <ActivityComments activityId={activity.id} />
 
       {sources.length > 0 && (
         <Card className="space-y-3 p-5">

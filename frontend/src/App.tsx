@@ -1,3 +1,5 @@
+import { CollaborationProvider } from './components/CollaborationProvider'
+import { Favorites } from './pages/Favorites'
 import { AuthProvider } from './components/AuthProvider'
 import { IdentityControl } from './components/IdentityControl'
 import { useEffect, useState } from 'react'
@@ -106,7 +108,7 @@ function AppContent() {
       </header>
 
       <main className="app-shell pb-28 pt-5 md:pb-12 md:pt-8">
-        {route.page === 'inicio' || route.page === 'explorar' ? (
+        {route.page === 'inicio' || route.page === 'explorar' || route.page === 'favoritos' ? (
           error ? (
             <div className="space-y-4 text-center" role="alert">
               <EmptyState
@@ -126,6 +128,8 @@ function AppContent() {
             </p>
           ) : route.page === 'inicio' ? (
             <Home catalog={catalog} />
+          ) : route.page === 'favoritos' ? (
+            <Favorites catalog={catalog} />
           ) : route.activityId ? (
             <ActivityDetail
               key={route.activityId}
@@ -169,7 +173,9 @@ function AppContent() {
 export default function App() {
   return (
     <AuthProvider>
-      <AppContent />
+      <CollaborationProvider>
+        <AppContent />
+      </CollaborationProvider>
     </AuthProvider>
   )
 }
