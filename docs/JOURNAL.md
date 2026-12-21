@@ -678,3 +678,15 @@ Data: 2026-12-21 14:28:04.
 - Identidade, horarios e precos incertos explicitamente sinalizados.
 - Producao inalterada.
 - Proxima etapa: E09.3.
+
+## 2026-12-21 - E09.3A concluida
+
+- Inspecao das 18 fichas e correspondencia com catalogo.
+- Revisao editorial e verificacao complementar em tres lotes.
+- Gerador conservador evoluido para schemaVersion 2.
+- Aprovacao editorial e candidato mantidos localmente.
+- Testes essenciais 8/8, incluindo rejeicao de campos
+  restritos, estruturas aninhadas e IDs duplicados.
+- Candidato SHA256: 37E8031B6DD0135288B4D9F9EF9A85B78838F4A6EB2D0A9A85D7259936A44903
+- Producao inalterada.
+- Proximo passo: E09.3B.

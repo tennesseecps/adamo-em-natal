@@ -1284,3 +1284,42 @@ Proxima etapa: definir com o usuario as prioridades restantes.
 - Nenhuma alteracao no catalogo, frontend, backend ou SQLite.
 - Proximo passo: E09.3, definir modelo publicavel e implementacao visual.
 - Atualizado: 2026-12-21 14:28:04.
+
+## E09.3A - Modelo e filtro de publicacao
+
+Status: concluido em 2026-12-21.
+Decisoes aprovadas: cards compactos, simulador integrado
+a agenda e manutencao das fotografias existentes.
+
+- Gerador: scripts/generate_enrichment.py.
+- Modelo candidato: schemaVersion 2.
+- Cobertura: 18/18 estabelecimentos.
+- Aprovacao editorial explicita por estabelecimento.
+- Allowlist de campos e estruturas aninhadas.
+- Testes essenciais: 8/8.
+- Pesquisa original preservada.
+- Nenhuma publicacao em producao.
+
+Arquivos locais fora do repositorio:
+- E:\backups\adamo-em-natal\enrichment-research.json
+- E:\backups\adamo-em-natal\enrichment-editorial-approval.json
+- E:\backups\adamo-em-natal\enrichment-public-candidate-v2.json
+
+SHA256 pesquisa: 8D77A3DEAD5EA19587B719E2F19E2211D4D26A9DB520BD13CD3AACBC617B94DB
+SHA256 aprovacao: 9C0338571D6B36999D081854A2FDB55417AB8D3E2A5604C7C4A122DF0A5F24E8
+SHA256 candidato: 37E8031B6DD0135288B4D9F9EF9A85B78838F4A6EB2D0A9A85D7259936A44903
+
+Cobertura: descricao 18, especialidades 17, endereco 16,
+telefone 12, WhatsApp 3, horarios 9, links 8,
+estimativa financeira 1 e avisos 18.
+
+Restricoes: notas, contagens, sinteses de avaliacoes,
+precos historicos e precos individuais de cardapios
+permanecem excluidos. Divergencias comerciais preservadas
+por avisos ou omissao de campos. Estimativa do Manary
+preliminar. Horarios especiais nao confirmados.
+
+A validacao estrutural nao substitui revisao factual
+nem garante direitos de reproducao de textos.
+
+Proxima etapa: E09.3B - cards compactos enriquecidos.
