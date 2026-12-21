@@ -240,3 +240,20 @@
 - SHA256 atual: DECE56213238FA36D488BFD07F679FC0D67BBF305758E2226E82DF310907127F
 - Cobertura editorial textual acumulada: 76/182.
 - Proximo passo: E04.2E.
+
+## E04.2E - Gastronomia e danca
+
+- Pesquisa editorial realizada em 2026-12-21.
+- 18 restaurantes e 4 atividades de danca enriquecidos.
+- 18 localizacoes originais preservadas e 4 adicionadas.
+- Programacoes habituais registradas sem datas confirmadas.
+- Referencias oficiais, jornalisticas, comerciais e academicas.
+- Atividades com fonte unica: 10.
+- Evidencia cadastral nao tratada como confirmacao operacional.
+- 160 atividades fora do lote preservadas.
+- Fotografias reservadas para E04.3.
+- Lint e build aprovados.
+- SHA256 anterior: DECE56213238FA36D488BFD07F679FC0D67BBF305758E2226E82DF310907127F
+- SHA256 atual: C949428F699141555DD3743203D84CA52E695654E868282D8916C3E764274223
+- Cobertura editorial textual acumulada: 98/182.
+- Proximo passo: E04.2F.

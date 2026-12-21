@@ -394,7 +394,7 @@ Ainda nao implementados:
 - Sem novas dependencias ou infraestrutura editorial.
 
 - E04.2A: enriquecimento textual de 14 praias e 3 trilhas.
-- Cobertura editorial textual acumulada: 76/182.
+- Cobertura editorial textual acumulada: 98/182.
 - Fotografias pendentes para E04.3.
 - Precos, avaliacoes, coordenadas e duracoes ainda nao confirmados.
 - Trilhas: percursos e dificuldades requerem confirmacao local.
@@ -425,6 +425,16 @@ Ainda nao implementados:
 - Disponibilidade, precos e autorizacoes dos trajetos devem ser confirmados antes da contratacao.
 - Formato compacto de entrada CSV delimitado adotado sem alterar o schema JSON.
 
+- E04.2E: enriquecimento de 18 restaurantes e 4 atividades de danca.
+- Localizacoes originais dos restaurantes preservadas.
+- Programacao habitual diferenciada de eventos confirmados.
+- Nenhuma data de evento criada por inferencia de recorrencia.
+- Peixada do Cumpadre e Toca do Caranguejo possuem evidencia cadastral, mas funcionamento e cardapio nao confirmados.
+- Descricao do Carcara limitada a informacoes comerciais verificaveis.
+- Mercado da Redinha: evidencia jornalistica de novembro de 2026 incorporada ao registro gastronomico.
+- Registro anterior de por do sol na Redinha preservado.
+- Horarios especiais, reservas e programacao festiva pendentes.
+
 ## 11. Proximo passo
 
-E04.2E - Gastronomia e noite de danca: 22 atividades.
+E04.2F - Historico e cultural e turismo cientifico: 26 atividades.

@@ -2979,7 +2979,7 @@
                            "name":  "Beira Mar Restaurante",
                            "category":  "Gastronomia",
                            "subcategory":  "Frutos do mar",
-                           "description":  null,
+                           "description":  "Restaurante situado no calçadão de Ponta Negra, com proposta gastronômica que combina frutos do mar e outras especialidades. Entre os pratos divulgados estão preparações de camarão e polvo. A casa também oferece pizzas preparadas em forno a lenha no período noturno, além de música ao vivo em sua programação habitual.",
                            "location":  "Ponta Negra, Av. Erivan França, 12",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -2996,14 +2996,38 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Vista para o mar",
+                                                                "Camarão e polvo",
+                                                                "Pizza artesanal"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme a programação musical e eventual cobrança de couvert"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Revista Deguste - Beira Mar em Ponta Negra",
+                                                                    "url":  "https://revistadeguste.com/noticia/beira-mar-consolida-tradicao-gastronomica-em-ponta-negra/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Tripadvisor - Restaurante Beira Mar",
+                                                                    "url":  "https://www.tripadvisor.com.br/Restaurant_Review-g303518-d14787132-Reviews-Restaurante_Beira_Mar-Natal_State_of_Rio_Grande_do_Norte.html",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recLE6xHJDIyDb2NT",
                            "name":  "Frutos do Mar Restaurante",
                            "category":  "Gastronomia",
                            "subcategory":  "Frutos do mar",
-                           "description":  null,
+                           "description":  "Restaurante de culinária brasileira especializado em frutos do mar, situado em Ponta Negra. É uma alternativa para refeições fora do calçadão da praia. O cadastro comercial consultado indica atendimento para almoço e jantar, mas o cardápio detalhado e as condições especiais de fim de ano precisam ser confirmados.",
                            "location":  "Ponta Negra, Rua Poeta Jorge Fernandes, 654",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3020,14 +3044,33 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Frutos do mar",
+                                                                "Culinária brasileira",
+                                                                "Ponta Negra"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme cardápio e funcionamento diretamente com a casa"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Restaurant Guru - Frutos do Mar Restaurante",
+                                                                    "url":  "https://restaurantguru.com.br/Frutos-do-Mar-Ponta-Negra-Natal",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recl80oT012Q92Jo9",
                            "name":  "Manary Gastronomia \u0026 Arte",
                            "category":  "Gastronomia",
                            "subcategory":  "Frutos do mar",
-                           "description":  null,
+                           "description":  "Restaurante do Manary Praia Hotel que combina ingredientes regionais com técnicas contemporâneas de cozinha. Camarão, jerimum e manteiga da terra aparecem em sua proposta gastronômica. A vista para a praia e a iluminação noturna intimista tornam a experiência especialmente interessante para um jantar mais elaborado.",
                            "location":  "Ponta Negra",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3044,14 +3087,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Gastronomia contemporânea",
+                                                                "Ingredientes potiguares",
+                                                                "Vista para o mar"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "O site oficial informa atendimento mediante reserva",
+                                                                   "Confirme disponibilidade para as datas da viagem"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Manary - Gastronomia e cardápio oficial",
+                                                                    "url":  "https://manary.com.br/gastronomia/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Associação dos Restaurantes da Boa Lembrança - Manary",
+                                                                    "url":  "https://boalembranca.com.br/restaurantes/manary/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recFoivuaRR7MeP5b",
                            "name":  "Mercado Público da Redinha",
                            "category":  "Gastronomia",
                            "subcategory":  "Frutos do mar",
-                           "description":  null,
+                           "description":  "Mercado tradicional da zona norte de Natal, associado à gastronomia popular da Redinha e à tradição da ginga com tapioca. O equipamento passou por reformas e reabriu em dezembro de 2025, segundo reportagem publicada em novembro de 2026. A visita permite combinar gastronomia e contemplação da região do Potengi.",
                            "location":  "Redinha",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3068,14 +3136,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Gastronomia popular",
+                                                                "Cultura da Redinha",
+                                                                "Paisagem fluvial"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme quais comerciantes estão atendendo",
+                                                                   "Verifique horários especiais e situação operacional"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Mercados públicos",
+                                                                    "url":  "https://natal.rn.gov.br/semsur/mercados-publicos",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Agora RN - Situação do Mercado da Redinha em novembro de 2026",
+                                                                    "url":  "https://agorarn.com.br/files/uploads/2026/11/Agora-RN_ED-2.466-28-e-29-11-26.pdf#page=11",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "reccfyric5PN3J6Wm",
                            "name":  "NAU Frutos do Mar",
                            "category":  "Gastronomia",
                            "subcategory":  "Frutos do mar",
-                           "description":  null,
+                           "description":  "Restaurante com proposta gastronômica contemporânea centrada em camarões, peixes e outros frutos do mar. Também oferece alternativas de carnes e aves, permitindo atender grupos com preferências diferentes. A unidade de Natal possui ambiente voltado a refeições mais elaboradas e ocasiões especiais.",
                            "location":  "Cidade Jardim",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3092,14 +3185,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Especialidades de camarão",
+                                                                "Cozinha contemporânea",
+                                                                "Refeições em grupo"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme reservas e cardápio de fim de ano",
+                                                                   "O endereço divulgado é Av. Odilon Gomes de Lima, 1772"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Tripadvisor - Perfil do NAU Natal",
+                                                                    "url":  "https://www.tripadvisor.com.br/Restaurant_Review-g303518-d7647412-Reviews-Restaurante_Nau_Frutos_Do_Mar-Natal_State_of_Rio_Grande_do_Norte.html",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Pluxee - Guia de restaurantes 2026",
+                                                                    "url":  "https://www.pluxee.com.br/restaurantes-premium-norte-e-nordeste-2026#page=41",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recYCHtcIcbdSyGuh",
                            "name":  "Peixada do Cumpadre",
                            "category":  "Gastronomia",
                            "subcategory":  "Frutos do mar",
-                           "description":  null,
+                           "description":  "Estabelecimento cadastrado como restaurante em Candelária, na Avenida Prudente de Morais. Seu nome e sua classificação original no catálogo indicam uma proposta ligada a peixadas. A pesquisa encontrou registro empresarial, mas não um cardápio atualizado que permita confirmar os pratos, serviços e horários atualmente oferecidos.",
                            "location":  "Candelária",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3116,14 +3234,34 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Proposta de peixada",
+                                                                "Candelária",
+                                                                "Gastronomia local"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme funcionamento e especialidades antes da visita",
+                                                                   "Cadastro empresarial ativo não comprova atendimento ao público"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Casa dos Dados - Cadastro empresarial Peixada do Cumpadre",
+                                                                    "url":  "https://casadosdados.com.br/solucao/cnpj/peixada-do-cumpadre-restaurante-ltda-45724110000134",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recTUipP2XyWnpmEe",
                            "name":  "Toca do Caranguejo",
                            "category":  "Gastronomia",
                            "subcategory":  "Frutos do mar",
-                           "description":  null,
+                           "description":  "Bar e restaurante cadastrado em Pirangi do Norte, no município de Parnamirim. A localização permite considerar o estabelecimento como possível parada gastronômica durante um passeio pelo litoral sul. A especialidade sugerida pelo nome ainda precisa ser confirmada por cardápio ou contato direto com a casa.",
                            "location":  "Pirangi",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3140,14 +3278,34 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Pirangi do Norte",
+                                                                "Bar e restaurante",
+                                                                "Parada no litoral sul"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme oferta de caranguejo e outros frutos do mar",
+                                                                   "Verifique funcionamento e endereço antes de ir"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Casa dos Dados - Cadastro empresarial Toca do Caranguejo",
+                                                                    "url":  "https://casadosdados.com.br/solucao/cnpj/toca-do-caranguejo-bar-e-restaurante-ltda-36022029000111",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recheCWgrDJzrEIAm",
                            "name":  "Carcará — Cultura, Cachaça e Comida",
                            "category":  "Gastronomia",
                            "subcategory":  "Potiguar e sertaneja",
-                           "description":  null,
+                           "description":  "Estabelecimento de Candelária cadastrado em plataforma gastronômica na categoria de cozinha regional. A proposta indicada pelo nome associa alimentação e referências culturais nordestinas. O cadastro consultado confirma sua localização, mas não oferece evidência suficientemente independente para detalhar o cardápio ou afirmar a existência de programação cultural regular.",
                            "location":  "Candelária",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3164,14 +3322,33 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Cozinha regional",
+                                                                "Candelária",
+                                                                "Proposta cultural"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme cardápio e programação diretamente com o estabelecimento"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Duo Gourmet - Cadastro comercial Carcará",
+                                                                    "url":  "https://www.duogourmet.com.br/restaurantes/natal/carcara",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recgQoy4CUIZOOlaa",
                            "name":  "Casa do Matuto",
                            "category":  "Gastronomia",
                            "subcategory":  "Potiguar e sertaneja",
-                           "description":  null,
+                           "description":  "Restaurante na Praia dos Artistas que divulga refeições de culinária regional e atrações de entretenimento. Publicações comerciais de outubro de 2026 apresentam a casa como espaço para almoço, jantar e apresentações musicais, incluindo forró. Pode combinar uma experiência gastronômica com lazer na orla urbana.",
                            "location":  "Praia dos Artistas",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3188,14 +3365,34 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Comida regional",
+                                                                "Praia dos Artistas",
+                                                                "Música ao vivo"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme a atração musical do dia",
+                                                                   "Verifique funcionamento no período festivo"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "FindGlocal - Publicações comerciais Casa do Matuto",
+                                                                    "url":  "https://www.findglocal.com/BR/Natal/636087016511577/Casa-Do-Matuto-Natal---RN",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recK3wDYCaVSfGxM1",
                            "name":  "Churrascaria do Arnaldo Original",
                            "category":  "Gastronomia",
                            "subcategory":  "Potiguar e sertaneja",
-                           "description":  null,
+                           "description":  "Restaurante familiar de longa trajetória em Natal, com cardápio centrado em carnes grelhadas e acompanhamentos nordestinos. A casa também oferece peixadas, pratos com camarão e pizzas. Reportagem de novembro de 2026 registra sua estrutura climatizada e a continuidade do negócio familiar.",
                            "location":  "Tirol",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3212,14 +3409,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Carne de sol",
+                                                                "Churrasco",
+                                                                "Culinária familiar"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme reservas para grupos",
+                                                                   "O endereço divulgado é Av. Prudente de Morais, 2113"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Revista Deguste - 40 anos do Arnaldo Original",
+                                                                    "url":  "https://revistadeguste.com/noticia/churrascaria-do-arnaldo-original-celebra-40-anos-de-tradicao-em-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Revista Deguste - Cardápio do Arnaldo Original",
+                                                                    "url":  "https://revistadeguste.com/noticia/churrascaria-e-pizzaria-do-arnaldo-original-39-anos-mantendo-tradicao-em-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "reclgm9X09ZRSVOX4",
                            "name":  "Farofa D’água",
                            "category":  "Gastronomia",
                            "subcategory":  "Potiguar e sertaneja",
-                           "description":  null,
+                           "description":  "Restaurante de Ponta Negra cuja proposta reúne receitas regionais, grelhados e frutos do mar. A diversidade do cardápio permite combinar especialidades sertanejas e costeiras em uma mesma refeição. O estabelecimento também divulga opções de mesas externas, adequadas a quem prefere uma experiência gastronômica informal.",
                            "location":  "Ponta Negra",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3236,14 +3458,33 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Cozinha sertaneja",
+                                                                "Frutos do mar",
+                                                                "Grelhados"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o cardápio atualizado e os horários de fim de ano"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Tripadvisor - Farofa D\u0027água",
+                                                                    "url":  "https://www.tripadvisor.com.br/Restaurant_Review-g303518-d1904158-Reviews-Farofa_D_agua-Natal_State_of_Rio_Grande_do_Norte.html",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recyKAmQZA6sNUfbA",
                            "name":  "Gostoso Sabor",
                            "category":  "Gastronomia",
                            "subcategory":  "Potiguar e sertaneja",
-                           "description":  null,
+                           "description":  "Restaurante de Neópolis associado à comida caseira brasileira e regional, tradicionalmente servido em formato de buffet. Reportagens sobre a trajetória da casa destacam variedade de preparações e churrasco no almoço. É uma alternativa de refeição cotidiana fora das áreas mais turísticas da cidade.",
                            "location":  "Neópolis",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3260,14 +3501,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Comida caseira",
+                                                                "Buffet",
+                                                                "Culinária regional"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o formato atual do serviço e se há jantar",
+                                                                   "Fontes antigas e recentes apresentam horários diferentes"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Revista Deguste - Gostoso Sabor",
+                                                                    "url":  "https://revistadeguste.com/noticia/10-anos-de-gostoso-sabor-uma-historia-de-trabalho-dedicacao-e-muita-comida-boa/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Waze - Localização do Gostoso Sabor",
+                                                                    "url":  "https://www.waze.com/live-map/directions/br/rn/gostoso-sabor?to=place.ChIJiZR84lP_sgcR6VfOnCJR54M",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec51ZrGxZt8UajlX",
                            "name":  "Mangai",
                            "category":  "Gastronomia",
                            "subcategory":  "Potiguar e sertaneja",
-                           "description":  null,
+                           "description":  "A unidade de Ponta Negra apresenta uma ampla seleção de receitas nordestinas em sistema de buffet. A variedade permite experimentar pequenas porções de diferentes especialidades, incluindo carnes regionais, raízes, feijões e sobremesas. A ambientação utiliza referências do cotidiano e da cultura material do Nordeste.",
                            "location":  "Ponta Negra",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3284,14 +3550,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Buffet regional",
+                                                                "Variedade de receitas",
+                                                                "Ambientação nordestina"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o valor por quilo e os horários especiais",
+                                                                   "Verifique se o serviço permanece no formato divulgado"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Natal Online - Mangai Ponta Negra",
+                                                                    "url":  "https://www.natalonline.com/natal/ponta-negra/gastronomia/mangai",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Pluxee - Mangai Natal",
+                                                                    "url":  "https://www.pluxee.com.br/restaurantes-premium-norte-e-nordeste-2026#page=40",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec77gIxgHf3I8CoB",
                            "name":  "Paçoca de Pilão",
                            "category":  "Gastronomia",
                            "subcategory":  "Potiguar e sertaneja",
-                           "description":  null,
+                           "description":  "Restaurante tradicional de Pirangi com cardápio dedicado à culinária nordestina. A especialidade que dá nome à casa combina carne de sol e farinha trabalhadas no pilão. Também oferece preparações de carneiro, galinha, camarão e peixe, permitindo conhecer sabores do sertão e do litoral em uma mesma refeição.",
                            "location":  "Pirangi do Norte",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3308,14 +3599,34 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Paçoca de carne de sol",
+                                                                "Carneiro",
+                                                                "Culinária potiguar"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte o cardápio oficial",
+                                                                   "Confirme reservas e funcionamento durante a temporada"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Paçoca de Pilão - Site e cardápio oficial",
+                                                                    "url":  "https://pacocadepilao.com.br/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recJvSzb0XaYJQ2Ne",
                            "name":  "Pau Brasil Bar e Restaurante",
                            "category":  "Gastronomia",
                            "subcategory":  "Potiguar e sertaneja",
-                           "description":  null,
+                           "description":  "Bar e restaurante localizado na Rua Zumbi, em Candelária. O estabelecimento mantém página própria de informações e acesso a cardápio digital. É uma opção de refeição em bairro residencial de Natal, mas as especialidades específicas da cozinha regional precisam ser verificadas no menu atualizado.",
                            "location":  "Candelária",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3332,14 +3643,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Candelária",
+                                                                "Bar e restaurante",
+                                                                "Cardápio digital"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte o menu antes de escolher",
+                                                                   "Confirme horários de feriado"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Pau Brasil - Site oficial",
+                                                                    "url":  "https://paubrasilrestaurante.com.br/about",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Pau Brasil - Cardápio digital",
+                                                                    "url":  "https://pau-brasil-bar-e-restaurante.ola.click/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recSYsMeChHUqCmIJ",
                            "name":  "Restaurante Seridó",
                            "category":  "Gastronomia",
                            "subcategory":  "Potiguar e sertaneja",
-                           "description":  null,
+                           "description":  "Restaurante de culinária brasileira localizado na Rua Vigário Bartolomeu, na Cidade Alta. A localização favorece sua inclusão em uma programação pelo centro histórico de Natal, especialmente para almoço. As informações comerciais disponíveis não permitem confirmar detalhadamente quais especialidades seridoenses integram o cardápio atual.",
                            "location":  "Cidade Alta",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3356,14 +3692,34 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Cidade Alta",
+                                                                "Almoço",
+                                                                "Circuito pelo centro histórico"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme cardápio e atendimento no dia",
+                                                                   "Não presuma funcionamento noturno"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Restaurant Guru - Restaurante Seridó",
+                                                                    "url":  "https://restaurantguru.com.br/Restaurante-Serido-Natal",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recyrqCeS7jNtNrT1",
                            "name":  "Tábua de Carne — Via Costeira",
                            "category":  "Gastronomia",
                            "subcategory":  "Potiguar e sertaneja",
-                           "description":  null,
+                           "description":  "Unidade da rede Tábua de Carne situada na Via Costeira, com proposta centrada na gastronomia nordestina e na carne de sol. A localização favorece sua combinação com passeios pela orla de Natal. É uma opção para experimentar preparações regionais em um estabelecimento especializado nesse segmento.",
                            "location":  "Via Costeira",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3380,14 +3736,34 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Carne de sol",
+                                                                "Gastronomia nordestina",
+                                                                "Via Costeira"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme a unidade antes de reservar",
+                                                                   "Consulte o cardápio e horários de fim de ano"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Tábua de Carne - Site oficial e unidades",
+                                                                    "url":  "https://tabuadecarne.com.br/sobre/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recZutC3ChOlJGtEU",
                            "name":  "U1000D Tião",
                            "category":  "Gastronomia",
                            "subcategory":  "Potiguar e sertaneja",
-                           "description":  null,
+                           "description":  "Restaurante de Neópolis indicado em guia gastronômico de evento acadêmico realizado em 2026. Sua proposta é associada à comida nordestina, com destaque para carne de sol sertaneja e acompanhamentos como feijão verde, arroz de leite, macaxeira e paçoca. É uma alternativa fora do circuito turístico tradicional da orla.",
                            "location":  "Neópolis",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -3404,7 +3780,27 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Carne de sol sertaneja",
+                                                                "Acompanhamentos regionais",
+                                                                "Neópolis"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme cardápio e funcionamento",
+                                                                   "Endereço divulgado na Rua Juiz de Fora, 2919"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "ANPEPP - Guia gastronômico do simpósio de 2026",
+                                                                    "url":  "https://www.simposio2026.anpepp.org.br/conteudo/view?ID_CONTEUDO=580",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recmLIz619jB94eNq",
@@ -3819,8 +4215,8 @@
                            "name":  "Forró do Figa",
                            "category":  "Noite de dança",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Projeto cultural iniciado em 2025 que reúne artistas locais e público interessado nas tradições do forró. A programação habitual acontece aos domingos e oferece espaço para dançar ao som de ritmos como xote e baião. A iniciativa valoriza a cultura popular e a cena musical da Vila de Ponta Negra.",
+                           "location":  "Figa Bar e Cultura, Rua Vereador Manoel Coringa de Lemos, 633, Vila de Ponta Negra, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -3836,15 +4232,41 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Forró pé de serra",
+                                                                "Artistas locais",
+                                                                "Dança social"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "03/01/2027 é uma data possível, não confirmada",
+                                                                   "Consulte a programação oficial antes de ir"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Tribuna do Norte - Forró do Figa",
+                                                                    "url":  "https://tribunadonorte.com.br/viver/forro-do-figa-poe-todo-mundo-na-danca-na-vila-de-ponta-negra/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Busca Dança - Frequência do Forró do Figa",
+                                                                    "url":  "https://buscadanca.com.br/eventos-de-danca/forro-do-figa/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ],
+                                             "openingHours":  "Habitualmente aos domingos, às 18h. Edição de 03/01 não confirmada."
+                                         }
                        },
                        {
                            "id":  "recGa1ou9dzNIMBqE",
                            "name":  "Quinta Que Te Quero Samba",
                            "category":  "Noite de dança",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Roda de samba de rua conduzida pelo grupo Batuque de um Povo. O projeto integra a tradição musical e boêmia do centro histórico de Natal, reunindo músicos e frequentadores em torno do samba de raiz. Sua realização habitual ocorre nas noites de quinta-feira.",
+                           "location":  "Rua Coronel Cascudo, Beco da Lama, Cidade Alta, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -3860,15 +4282,41 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Samba de raiz",
+                                                                "Beco da Lama",
+                                                                "Cultura de rua"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "31/12 e 07/01 são datas possíveis, não confirmadas",
+                                                                   "A edição de réveillon pode sofrer alterações"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Tribuna do Norte - Quinta Que Te Quero Samba",
+                                                                    "url":  "https://tribunadonorte.com.br/viver/quinta-que-te-quero-samba-retoma-atividades-no-beco-da-lama-nesta-semana-e-traz-novidades/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Quinta no Beco da Lama",
+                                                                    "url":  "https://visit.natal.br/index.php/agenda/quinta-no-beco-da-lama",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ],
+                                             "openingHours":  "Habitualmente às quintas-feiras. Programação de fim de ano não confirmada."
+                                         }
                        },
                        {
                            "id":  "recm2wcvLTLKreiYH",
                            "name":  "Segunda de Vagabundo",
                            "category":  "Noite de dança",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Roda de samba surgida em 2022 a partir de encontros de músicos das Rocas. O projeto tornou-se uma manifestação cultural aberta ao público, valorizando o samba potiguar e a produção artística do bairro. Foi reconhecido como patrimônio cultural imaterial de Natal pela Lei Municipal 7815 de 2025.",
+                           "location":  "Rua Pereira Simões com Rua das Donzelas, Rocas, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -3884,15 +4332,46 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Samba de rua",
+                                                                "Patrimônio cultural",
+                                                                "Bairro das Rocas"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "04/01/2027 é uma data possível, não confirmada",
+                                                                   "Confirme horário e programação com os organizadores"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Mais Cultura RN - Segunda de Vagabundo",
+                                                                    "url":  "https://maiscultura.rn.gov.br/perfil/11116/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Lei 7815 de 2025",
+                                                                    "url":  "https://natal.rn.gov.br/storage/app/media/legislacao/anexos/LeiOrdinaria_20250117_7815_.pdf#page=1",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Revista Rosa dos Ventos - Estudo acadêmico sobre Segunda de Vagabundo",
+                                                                    "url":  "https://sou.ucs.br/etc/revistas/index.php/rosadosventos/article/view/13044",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ],
+                                             "openingHours":  "Habitualmente às segundas-feiras, com acesso gratuito. Horário e edição de 04/01 não confirmados."
+                                         }
                        },
                        {
                            "id":  "recvTEFzqUtRclKO4",
                            "name":  "Seu Jerimum",
                            "category":  "Noite de dança",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Projeto cultural que reúne forró pé de serra, dança, apresentações de repente e referências às festas populares nordestinas. A proposta recupera elementos do antigo Forró com Turista, agora em espaço localizado em Candelária. A programação habitual inclui apresentações musicais e momentos de participação do público.",
+                           "location":  "Rua José Ferreira Sobrinho, 100, Candelária, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -3908,7 +4387,38 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Forró pé de serra",
+                                                                "Cultura nordestina",
+                                                                "Dança participativa"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme ingressos e programação",
+                                                                   "31/12 e 07/01 são datas possíveis, não confirmadas"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Mapa Cultural de Natal - Forró do Seu Jerimum",
+                                                                    "url":  "https://mapacultural.natal.rn.gov.br/projeto/293/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Natal Online - Seu Jerimum",
+                                                                    "url":  "https://www.natalonline.com/passeios-e-atracoes/forro-com-turista",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Blog do Uly - Localização e programação do Seu Jerimum",
+                                                                    "url":  "https://blogdouly.com.br/forro-do-seu-jerimum-segue-trazendo-a-cultura-nordestina-para-as-quintas-feiras-da-capital-potiguar/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ],
+                                             "openingHours":  "Habitualmente às quintas-feiras, a partir das 19h. Edições de fim de ano não confirmadas."
+                                         }
                        },
                        {
                            "id":  "recNjWGto9ktqXUTn",
