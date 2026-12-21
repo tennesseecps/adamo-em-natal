@@ -785,3 +785,33 @@ Data: 2026-12-21 14:28:04.
 - Python diagnostic at 18:32:58 confirmed dataset integrity.
 - Frontend publication initiated with corrected validation.
 - Full independent source audit and public acceptance pending.
+
+## 2026-12-21 18:42:29 - E10.1B.8 trail closure
+
+- Functional release: a2c3dfb.
+- Frontend push completed at 18:33:31.
+- Initial public acceptance timed out at 18:38:03
+  because raw file hashes did not match.
+- JSON semantic comparison replaced raw-byte comparison.
+- Line-ending normalization is a plausible explanation
+  for the hash mismatch, not independently confirmed.
+- Corrected public acceptance: 18:38:45-18:38:47.
+- Public catalog: 193 activities, 14 trails, 15 categories.
+- Pipa internal routes: 12.
+- Public catalog and gastronomy content identical.
+- Current frontend bundle verified.
+- Backend local health check passed.
+- User confirmed functional acceptance: 4/4.
+- No additional functional deployment required.
+- Editorial and backup restoration limitations retained.
+- E10.1B closed within approved scope.
+- Next stage: E10.1C sunset enrichment.
+
+Engineering lessons:
+- Inspect Docker mounts through JSON rather than quoted
+  Go templates in Windows PowerShell.
+- Validate JSON arrays and catalog invariants with Python.
+- Compare public JSON semantically when line-ending
+  normalization can affect raw file hashes.
+- Preserve technical acceptance and factual verification
+  as separate validation dimensions.
