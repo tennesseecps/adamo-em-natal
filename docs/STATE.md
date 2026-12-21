@@ -328,8 +328,8 @@ Ainda nao implementados:
 - Componentes: Button, Card, Tag, SectionHeading e EmptyState.
 - E03.2: navegacao e pagina inicial implementadas e aprovadas visualmente.
 - E03.3: catalogo, pesquisa e filtros implementados e aprovados funcionalmente.
-- E03.4: paginas individuais e busca facetada implementadas; validacao funcional pendente.
-- E03.5: responsividade, testes e publicacao.
+- E03.4: paginas individuais e busca facetada implementadas e aprovadas funcionalmente.
+- E03.5: validacao integrada e publicacao aprovadas.
 
 - Navegacao por hash, sem biblioteca externa.
 - Barra inferior mobile e navegacao horizontal desktop.
@@ -356,8 +356,18 @@ Ainda nao implementados:
 - Calculo direto dos filtros, sem memoizacao manual.
 - Lint sem avisos e sem erros.
 
+- E03 concluida.
+- MVP1: frontend inicial publicado e funcional.
+- Identidade visual, navegacao responsiva e catalogo completo.
+- Pesquisa instantanea, filtros facetados e ordenacao.
+- Paginas individuais e links compartilhaveis.
+- Validacoes visuais e funcionais aprovadas pelo desenvolvedor.
+- Lint, build, integridade e publicacao verificados.
+- Agenda, Mapa e Favoritos permanecem como telas provisorias.
+- Enriquecimento editorial reservado para E04.
+
 ## 11. Proximo passo
 
-Validar funcionalmente E03.4 apos o deploy.
-Em seguida, E03.5 - Testes integrados, responsividade
-e encerramento do frontend inicial.
+E04 - Enriquecimento editorial do catalogo.
+Definir estrategia de pesquisa, fontes, fotografias,
+descricoes e priorizacao das 182 atividades.

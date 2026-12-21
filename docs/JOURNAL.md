@@ -140,3 +140,19 @@
 - Lint e build aprovados.
 - Catalogo preservado por SHA256.
 - Proximo passo: validacao funcional e E03.5.
+
+## E03.5 - Encerramento do frontend inicial
+
+- Validacao funcional da E03.4 aprovada pelo desenvolvedor.
+- Responsividade e navegacao aprovadas nas validacoes anteriores.
+- Repositorio local e remoto sincronizados.
+- Catalogo validado: 182 atividades, 15 categorias e 182 IDs unicos.
+- Campos obrigatorios e categorias consistentes.
+- SHA256 do catalogo: 54062051DD79298A1AD04B944FA59CB7A271ABE18A41DE2C0D9DE1F99E63BE99
+- Lint sem avisos e sem erros.
+- Build aprovado.
+- Catalogo publicado identico ao local.
+- Assets publicados verificados.
+- E03 concluida.
+- MVP1 concluido.
+- Proximo passo: E04, enriquecimento editorial.
