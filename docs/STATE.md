@@ -394,7 +394,7 @@ Ainda nao implementados:
 - Sem novas dependencias ou infraestrutura editorial.
 
 - E04.2A: enriquecimento textual de 14 praias e 3 trilhas.
-- Cobertura editorial textual acumulada: 155/182.
+- Cobertura editorial textual acumulada: 182/182.
 - Fotografias pendentes para E04.3.
 - Precos, avaliacoes, coordenadas e duracoes ainda nao confirmados.
 - Trilhas: percursos e dificuldades requerem confirmacao local.
@@ -467,6 +467,38 @@ Ainda nao implementados:
 - Referencias anteriores reutilizadas como contexto quando aplicavel.
 - Horarios festivos e disponibilidade de ingressos pendentes.
 
+- E04.2H: enriquecimento de 13 atividades esportivas e 14 rurais.
+- Arena Tour e chute a gol diferenciados como servicos complementares.
+- Pedra da Boca: agendamento previo e regras de visita documentados pela Sudema.
+- Parque da Cidade: ciclismo e caminhada documentados por fontes municipais.
+- Operadores rurais diferenciados de propriedades sem visitacao regular confirmada.
+- Escalada indoor e Fazenda Sao Joao permanecem preliminares, sem fontes ou localizacao confirmadas.
+- Nao foram criadas referencias ficticias para preencher lacunas.
+- Disponibilidade nas datas da viagem permanece sujeita a confirmacao.
+
+### Encerramento E04.2
+
+- Oito lotes editoriais implementados.
+- Cobertura textual basica: 182/182 atividades.
+- Categorias com cobertura textual: 15/15.
+- Registros com referencias: 180/182.
+- Registros preliminares sem referencias: 2/182.
+- Cobertura textual nao equivale a validacao operacional integral.
+- Ressalvas, fontes unicas e possiveis duplicidades preservadas para revisao.
+- Schema 1 e identidades originais preservados.
+- Lint e build aprovados.
+- E04.2 encerrada quanto a cobertura textual.
+- Validacao editorial complementar permanece prevista em E04.4 e E04.5.
+
 ## 11. Proximo passo
 
-E04.2H - Turismo esportivo e turismo rural: 27 atividades.
+E04.3 - Fotografias autorizadas e creditadas.
+
+- Priorizar 79 atividades de praia, gastronomia, lagoa, atividades aquaticas, buggy e por do sol.
+- Utilizar fotografias locais em frontend/public/images/activities/.
+- Preferir WebP, ate 960 px e aproximadamente 80 a 150 KB.
+- Registrar autoria, licenca e URL de origem.
+- Reutilizar imagens somente quando representarem corretamente o atrativo.
+- Nao utilizar imagens sem autorizacao ou licenca verificavel.
+- Manter fallback visual para atividades sem fotografia.
+- Nao bloquear E05 pela ausencia de cobertura fotografica integral.

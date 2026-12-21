@@ -295,3 +295,27 @@
 - SHA256 atual: 8453FF20C5A8DC78EF43D5AF5C61404BD341C58697907C68C65EC3C21A5FC06A
 - Cobertura editorial textual acumulada: 155/182.
 - Proximo passo: E04.2H.
+
+## E04.2H - Turismo esportivo e rural
+
+- Pesquisa editorial realizada em 2026-12-21.
+- 13 atividades esportivas e 14 rurais enriquecidas.
+- 25 localizacoes adicionadas.
+- Escalada indoor e Fazenda Sao Joao permanecem sem identificacao conclusiva.
+- Dois registros preliminares sem referencias, explicitamente sinalizados.
+- Atividades com fonte unica no lote: 6.
+- 155 atividades fora do lote preservadas.
+- Lint e build aprovados.
+- SHA256 anterior: 8453FF20C5A8DC78EF43D5AF5C61404BD341C58697907C68C65EC3C21A5FC06A
+- SHA256 atual: FEEFBC78F039CAA3D11148BB0FCD30F74F4FC0AA5DADEB0F5ADA2E7FBF731FCB
+
+## Encerramento E04.2
+
+- Oito lotes implementados.
+- Cobertura textual: 182/182.
+- Registros com referencias: 180/182.
+- Categorias contempladas: 15/15.
+- Integridade estrutural validada.
+- Disponibilidade operacional nao integralmente confirmada.
+- Pendencias editoriais mantidas para revisao posterior.
+- Proximo passo: E04.3 - Fotografias autorizadas e creditadas.

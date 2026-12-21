@@ -8240,8 +8240,8 @@
                            "name":  "Arena Tour",
                            "category":  "Turismo esportivo",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Visita guiada ao estádio que recebeu partidas da Copa do Mundo de 2014. O operador apresenta os bastidores do futebol, incluindo vestiários, áreas de aquecimento, espaços de imprensa e proximidades do campo. O percurso depende das condições operacionais do estádio.",
+                           "location":  "Arena das Dunas, Av. Prudente de Morais, 5121, Lagoa Nova, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8257,15 +8257,57 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Bastidores do futebol",
+                                                                "Arquitetura esportiva",
+                                                                "Copa de 2014"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme horários disponíveis",
+                                                                   "Eventos esportivos podem alterar o percurso e a visitação"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Arena das Dunas - Tour oficial",
+                                                                    "url":  "https://arenatour.arenadunas.com.br/passeio/arena-das-dunas-tour",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Arena Tour - Experiências comercializadas",
+                                                                    "url":  "https://arenatour.arenadunas.com.br/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.costBasis"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Arena das Dunas - Contato",
+                                                                    "url":  "https://arenadunas.com.br/contato/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "costBasis":  "Ingresso anunciado a partir de R$ 30 por pessoa. Consulte modalidade e disponibilidade."
+                                         }
                        },
                        {
                            "id":  "rec84yXHZhVvhkwXw",
                            "name":  "Beach tennis ou vôlei",
                            "category":  "Turismo esportivo",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Sugestão de atividade recreativa em quadra de areia. A Arena Natal Beach Tennis divulga instalações no SESI Clube, em Lagoa Nova, com quadras e vestiários. A atualidade dessa oferta precisa ser confirmada, assim como a possibilidade de utilizar as quadras para vôlei.",
+                           "location":  "Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8281,15 +8323,40 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Esporte em areia",
+                                                                "Atividade em grupo",
+                                                                "Recreação"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme locação, equipamentos e modalidade permitida",
+                                                                   "Prefira horários menos quentes",
+                                                                   "Não presuma acesso livre"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Arena Natal Beach Tennis - Instalações",
+                                                                    "url":  "https://profmunay.wixsite.com/arenabeachtennis/facilities",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recfyAL0hIZbSxCMQ",
                            "name":  "Boliche",
                            "category":  "Turismo esportivo",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Atividade recreativa oferecida no complexo Game Station do Natal Shopping. O operador inclui boliche entre suas atrações, permitindo organizar uma partida entre amigos em ambiente interno.",
+                           "location":  "Game Station, Natal Shopping, Candelária, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8305,15 +8372,41 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Boliche",
+                                                                "Lazer em grupo",
+                                                                "Ambiente interno"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme disponibilidade de pistas",
+                                                                   "Consulte regras de cobrança e calçados"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Game Station - Unidade Natal Shopping",
+                                                                    "url":  "https://gamestation.com.br/game-station/natal-shopping/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "Horário habitual do complexo: segunda a sábado das 10h às 22h, domingos e feriados das 11h às 21h. Horários festivos a confirmar."
+                                         }
                        },
                        {
                            "id":  "recZU8ZXITFrPSK7Y",
                            "name":  "Boliche e sinuca",
                            "category":  "Turismo esportivo",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de combinar duas atividades recreativas oferecidas pelo Game Station do Natal Shopping. O estabelecimento também divulga jogos eletrônicos e outras atrações, permitindo adaptar o passeio ao interesse dos participantes.",
+                           "location":  "Game Station, Natal Shopping, Candelária, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8329,15 +8422,41 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Boliche",
+                                                                "Sinuca",
+                                                                "Jogos recreativos"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme disponibilidade das duas atividades",
+                                                                   "Verifique cobrança individual ou por tempo"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Game Station - Unidade Natal Shopping",
+                                                                    "url":  "https://gamestation.com.br/game-station/natal-shopping/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "Consulte o horário do complexo e as exceções de fim de ano."
+                                         }
                        },
                        {
                            "id":  "rec3RPVqCFllnoT4Z",
                            "name":  "Chute a gol",
                            "category":  "Turismo esportivo",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Desafio de pênaltis comercializado como complemento da visita guiada à Arena das Dunas. A oferta informa participação de goleiro e oportunidade de registrar fotografias da experiência. O ingresso do Arena Tour é exigido separadamente.",
+                           "location":  "Arena das Dunas, Lagoa Nova, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8353,15 +8472,50 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Desafio de pênaltis",
+                                                                "Futebol",
+                                                                "Experiência complementar"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme disponibilidade na sessão escolhida",
+                                                                   "Siga as orientações da equipe",
+                                                                   "Não confunda com o chute ao alvo da visita regular"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Tour365 - Chute a Gol oferecido pelo Arena Tour",
+                                                                    "url":  "https://tour365.com.br/arena-tour/atividade/chute-a-gol-penalti",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.costBasis"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Arena Tour - Experiências comercializadas",
+                                                                    "url":  "https://arenatour.arenadunas.com.br/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.costBasis"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "costBasis":  "Atividade complementar anunciada por R$ 25 por pessoa, além do ingresso do tour."
+                                         }
                        },
                        {
                            "id":  "recI2bbgPdAMHJbZ6",
                            "name":  "Ciclismo",
                            "category":  "Turismo esportivo",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Passeio de bicicleta pelas trilhas pavimentadas do Parque da Cidade. A unidade possui percursos destinados a ciclistas e pedestres, além de divulgação municipal sobre aluguel de bicicletas. É uma oportunidade de combinar exercício e contato com a natureza.",
+                           "location":  "Parque da Cidade Dom Nivaldo Monte, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8377,15 +8531,58 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Ciclismo recreativo",
+                                                                "Área protegida",
+                                                                "Trilhas pavimentadas"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Use capacete",
+                                                                   "Respeite a sinalização e os pedestres",
+                                                                   "Confirme funcionamento do aluguel"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Atividades do Parque da Cidade",
+                                                                    "url":  "https://parquedacidade.natal.rn.gov.br/internas/atividades",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Revitalização das trilhas em 2026",
+                                                                    "url":  "https://www.prefeitura.natal.br/news/post2/46030",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Parque da Cidade - Informações oficiais",
+                                                                    "url":  "https://parquedacidade.natal.rn.gov.br/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "Horário habitual divulgado pelo parque: diariamente das 5h às 17h30. Confirme exceções festivas."
+                                         }
                        },
                        {
                            "id":  "rechpl06UhCG7VCZp",
                            "name":  "Corrida ou caminhada esportiva",
                            "category":  "Turismo esportivo",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Atividade física em percursos pavimentados do Parque da Cidade. A Prefeitura informa uma rede de aproximadamente 3,4 km de trilhas interligadas, com áreas de descanso e contato com a vegetação da unidade de conservação.",
+                           "location":  "Parque da Cidade Dom Nivaldo Monte, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8401,15 +8598,58 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Corrida",
+                                                                "Caminhada",
+                                                                "Natureza urbana"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Leve água e proteção solar",
+                                                                   "Respeite as áreas destinadas aos pedestres",
+                                                                   "Evite os horários de calor intenso"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Atividades do Parque da Cidade",
+                                                                    "url":  "https://parquedacidade.natal.rn.gov.br/internas/atividades",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Revitalização das trilhas em 2026",
+                                                                    "url":  "https://www.prefeitura.natal.br/news/post2/46030",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Parque da Cidade - Informações oficiais",
+                                                                    "url":  "https://parquedacidade.natal.rn.gov.br/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "Horário habitual divulgado pelo parque: diariamente das 5h às 17h30."
+                                         }
                        },
                        {
                            "id":  "recA8mX3u6u0V0kGz",
                            "name":  "Escalada em rocha",
                            "category":  "Turismo esportivo",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Atividade de aventura em unidade de conservação conhecida por suas formações rochosas. A Sudema confirma a possibilidade de escalada e rapel, condicionada às regras de visitação e à utilização de equipamentos adequados. A modalidade e a dificuldade devem ser escolhidas conforme a experiência dos participantes.",
+                           "location":  "Parque Estadual da Pedra da Boca, Araruna, PB",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8425,14 +8665,51 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Escalada",
+                                                                "Formações rochosas",
+                                                                "Aventura"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Agende previamente",
+                                                                   "Contrate profissional qualificado para a modalidade",
+                                                                   "Confirme equipamentos, condições meteorológicas e plano de emergência"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Sudema - Pedra da Boca, visitação e atividades esportivas",
+                                                                    "url":  "https://sudema.pb.gov.br/noticias/conhecendo-as-ucs-pedra-da-boca-alia-aventura-paisagem-singular-e-conservacao-no-curimatau-paraibano/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura de Araruna - Pedra da Boca",
+                                                                    "url":  "https://turismo.araruna.pb.gov.br/2026/01/05/pedra-da-boca/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "Diariamente das 8h às 16h, mediante agendamento, segundo a Sudema em novembro de 2026."
+                                         }
                        },
                        {
                            "id":  "recZlbDL5AtcWZu9F",
                            "name":  "Escalada indoor",
                            "category":  "Turismo esportivo",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Sugestão preliminar de prática de escalada em ambiente artificial. Não foi possível identificar com segurança um estabelecimento atualmente aberto ao público em Natal. O registro permanece como possibilidade de atividade, não como oferta turística confirmada.",
                            "location":  null,
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -8449,15 +8726,30 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Escalada recreativa",
+                                                                "Operador pendente"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Identifique um ginásio ativo antes de programar",
+                                                                   "Confirme supervisão, equipamentos e regras para iniciantes"
+                                                               ],
+                                             "references":  [
+
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rechtcXdXNGoWgMxW",
                            "name":  "Roteiro aventura esportiva",
                            "category":  "Turismo esportivo",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta autoral de combinar atividades esportivas e experiências de aventura. A Pedra da Boca pode constituir uma programação própria, enquanto os esportes aquáticos de Natal oferecem alternativas condicionadas ao clima e à disponibilidade de operadores.",
+                           "location":  "Natal, RN, e Araruna, PB",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8473,15 +8765,49 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Aventura",
+                                                                "Escalada",
+                                                                "Esportes aquáticos"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Escolha atividades compatíveis com o condicionamento físico",
+                                                                   "Não combine modalidades exigentes sem descanso",
+                                                                   "Confirme operadores e agendamentos"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Sudema - Pedra da Boca, visitação e atividades esportivas",
+                                                                    "url":  "https://sudema.pb.gov.br/noticias/conhecendo-as-ucs-pedra-da-boca-alia-aventura-paisagem-singular-e-conservacao-no-curimatau-paraibano/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Esporte e aventura",
+                                                                    "url":  "https://visit.natal.br/conheca/esporte-e-aventura",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recvBwPF9zgTpyATO",
                            "name":  "Roteiro esporte e diversão",
                            "category":  "Turismo esportivo",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Sugestão de combinar uma visita esportiva à Arena das Dunas com atividades recreativas no Natal Shopping. Boliche, sinuca e jogos eletrônicos podem complementar a experiência, conforme os interesses do grupo.",
+                           "location":  "Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8497,15 +8823,49 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Futebol",
+                                                                "Boliche",
+                                                                "Recreação"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Reserve as atividades separadamente",
+                                                                   "Confirme horários e custos"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Arena das Dunas - Tour oficial",
+                                                                    "url":  "https://arenatour.arenadunas.com.br/passeio/arena-das-dunas-tour",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Game Station - Unidade Natal Shopping",
+                                                                    "url":  "https://gamestation.com.br/game-station/natal-shopping/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recbzKd4uv3M6g65X",
                            "name":  "Roteiro esporte e natureza",
                            "category":  "Turismo esportivo",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de combinar exercício ao ar livre e contato com a natureza. Pode incluir caminhada ou ciclismo no Parque da Cidade e uma atividade esportiva na praia, desde que as condições ambientais e o preparo dos participantes sejam adequados.",
+                           "location":  "Parque da Cidade e litoral de Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8521,15 +8881,48 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Ciclismo",
+                                                                "Caminhada",
+                                                                "Natureza"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Respeite as regras ambientais",
+                                                                   "Confirme condições do mar e disponibilidade de instrutores"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Atividades do Parque da Cidade",
+                                                                    "url":  "https://parquedacidade.natal.rn.gov.br/internas/atividades",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Esporte e aventura",
+                                                                    "url":  "https://visit.natal.br/conheca/esporte-e-aventura",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recF2NrlmaMeen6Cc",
                            "name":  "Roteiro futebol",
                            "category":  "Turismo esportivo",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Sugestão de programação dedicada ao futebol, utilizando a visita guiada à Arena das Dunas como atividade principal. O desafio de pênaltis pode complementar o percurso mediante contratação específica. Não inclui partida oficial confirmada.",
+                           "location":  "Arena das Dunas, Lagoa Nova, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8545,15 +8938,48 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Estádio",
+                                                                "Memória esportiva",
+                                                                "Desafio de pênaltis"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Confirme disponibilidade do tour e do complemento",
+                                                                   "Consulte separadamente o calendário de jogos"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Arena das Dunas - Tour oficial",
+                                                                    "url":  "https://arenatour.arenadunas.com.br/passeio/arena-das-dunas-tour",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Tour365 - Chute a Gol oferecido pelo Arena Tour",
+                                                                    "url":  "https://tour365.com.br/arena-tour/atividade/chute-a-gol-penalti",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recS6AsvzUVaAZ9ng",
                            "name":  "Casa das 7 Evas",
                            "category":  "Turismo rural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Vinícola familiar fundada em 2021, dedicada à produção de vinhos e ao enoturismo. A instituição divulga experiências que apresentam sua história, os vinhedos e os processos produtivos, com possibilidade de degustação conduzida.",
+                           "location":  "Monte Alegre, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8569,15 +8995,46 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Enoturismo",
+                                                                "Vinhedos",
+                                                                "Produção artesanal"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme datas, reservas e modalidades de visita",
+                                                                   "Organize transporte sem consumo de álcool pelo motorista"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Casa 7 Evas - História e enoturismo",
+                                                                    "url":  "https://casa7evas.com.br/nossa-historia/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Perfecta - Projeto da Vinícola Casa das 7 Evas",
+                                                                    "url":  "https://perfectaconstrucoes.com.br/vinicola-casa-das-7-evas-monte-alegre-rn/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec8w45iDzC1jEWCn",
                            "name":  "Engenho Lagoa do Fumo",
                            "category":  "Turismo rural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Propriedade histórica associada à antiga economia açucareira potiguar e à memória do Barão de Mipibu. Reportagens documentam a preservação da casa-grande e de elementos do antigo engenho, além da realização de eventos privados e experiências gastronômicas em ocasiões específicas.",
+                           "location":  "Zona rural de São José de Mipibu, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8593,15 +9050,57 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Patrimônio rural",
+                                                                "História açucareira",
+                                                                "Arquitetura histórica"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme autorização dos proprietários",
+                                                                   "Eventos divulgados em 2023 não garantem visitação atual"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Governo do RN - Levantamento territorial e patrimônio rural",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=80",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Heitor Gregório - Engenho Lagoa do Fumo e eventos",
+                                                                    "url":  "https://heitorgregorio.com/engenho-que-foi-do-barao-de-mipibu-abre-para-eventos/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "O Alerta - História do Engenho Lagoa do Fumo",
+                                                                    "url":  "https://blogoalerta.com.br/casas-e-casaroes-de-sao-jose-de-mipibu-9/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recL6Bq7J2r52AMqL",
                            "name":  "Engenho Olho D’Água",
                            "category":  "Turismo rural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Engenho histórico identificado em levantamento territorial do Governo do RN. O documento descreve instalações relacionadas à produção açucareira e de cachaça, assim como experiências gastronômicas e culturais realizadas anteriormente. Essas informações não comprovam funcionamento turístico regular em dezembro de 2026.",
+                           "location":  "São José de Mipibu, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8617,15 +9116,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "História açucareira",
+                                                                "Patrimônio produtivo",
+                                                                "Cultura rural"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme funcionamento e autorização de visita",
+                                                                   "Não presuma continuidade da programação histórica"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Governo do RN - Levantamento territorial e patrimônio rural",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=80",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rectZhPNfYvnGn8iR",
                            "name":  "Fazenda Capiba",
                            "category":  "Turismo rural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Complexo rural com hospedagem e atividades de lazer em ambiente de fazenda. A divulgação comercial inclui piscina, restaurante, passeios a cavalo e experiências de contato com o campo. Há referências a modalidades de day use e visitas organizadas.",
+                           "location":  "Alcaçuz, Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8641,14 +9164,47 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Lazer rural",
+                                                                "Piscina",
+                                                                "Passeios a cavalo"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme pacote, horários e reservas",
+                                                                   "Verifique supervisão das atividades e condições de bem-estar dos animais"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "ADURN - Complexo Capiba",
+                                                                    "url":  "https://www.adurn.org.br/beneficios/parceiro/54/complexo-capiba",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Complexo Capiba - Publicações comerciais de 2026 reproduzidas no Foodyas",
+                                                                    "url":  "https://www.foodyas.com/BR/N%C3%ADsia-Floresta/276428045796501/Complexo-Capiba",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recmnv8yHNBn4rxBY",
                            "name":  "Fazenda São João",
                            "category":  "Turismo rural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Registro preliminar de turismo rural cuja identificação permanece inconclusiva. O nome é insuficiente para determinar qual propriedade foi originalmente considerada. Não há confirmação de município, operador, atividades oferecidas ou abertura ao público.",
                            "location":  null,
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -8665,15 +9221,30 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Identificação pendente",
+                                                                "Turismo rural"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Identifique a propriedade correta antes de planejar",
+                                                                   "Não se desloque sem endereço e autorização confirmados"
+                                                               ],
+                                             "references":  [
+
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recN1WTJKWaABk7b5",
                            "name":  "Fazenda Terra Bonita",
                            "category":  "Turismo rural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Propriedade apresentada em plataforma de hospedagem como opção de acomodação rural em Serra de São Bento. Pode servir como base para conhecer a região serrana. Não foi corroborada uma oferta específica de visitação avulsa ou atividades rurais organizadas.",
+                           "location":  "Sítio Panelas, zona rural de Serra de São Bento, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8689,15 +9260,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Hospedagem rural",
+                                                                "Região serrana",
+                                                                "Descanso"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme diretamente com o estabelecimento",
+                                                                   "Não presuma disponibilidade de day use ou atividades com animais"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Google Hotels - Fazenda Terra Bonita",
+                                                                    "url":  "https://www.google.com.br/travel/hotels/entity/ChkIwbXk-pSP8KBIGg0vZy8xMXE0ajQ5M2JyEAE",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec8G5fKaNED4TESl",
                            "name":  "Hotel Fazenda Vale Verde",
                            "category":  "Turismo rural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Propriedade rural divulgada para eventos privados e celebrações, com área verde, lagoa e infraestrutura de lazer. As informações institucionais históricas e o cadastro comercial indicam possibilidade de contratação do espaço, mas não confirmam funcionamento regular como hotel ou day use turístico.",
+                           "location":  "São José de Mipibu, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8713,15 +9308,47 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Área verde",
+                                                                "Eventos privados",
+                                                                "Lazer rural"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme situação operacional atual",
+                                                                   "Verifique se aceita visitantes individuais ou apenas reservas de grupos"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Vale Verde Hotel Fazenda - Página institucional histórica",
+                                                                    "url":  "https://hotelfazendanatal.wordpress.com/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Casamentos.com.br - Hotel Fazenda Vale Verde",
+                                                                    "url":  "https://www.casamentos.com.br/fazenda-casamento/hotel-fazenda-vale-verde--e177354",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recobZn18BNzDsLou",
                            "name":  "Rancho Trevo",
                            "category":  "Turismo rural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Estabelecimento gastronômico situado na região serrana da divisa estadual. O perfil comercial administrado pelo empreendimento descreve atendimento mediante reserva antecipada e possibilidade de trilhas a cavalo. A oferta atual de atividades deve ser confirmada diretamente.",
+                           "location":  "Região de Serra de São Bento, RN, e Araruna, PB",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8737,15 +9364,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Gastronomia serrana",
+                                                                "Paisagem rural",
+                                                                "Reserva antecipada"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme endereço exato, menu e reserva",
+                                                                   "Verifique disponibilidade e supervisão das cavalgadas"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Tripadvisor - Perfil comercial do Rancho Trevo",
+                                                                    "url":  "https://www.tripadvisor.com.br/Restaurant_Review-g2577969-d21501670-Reviews-Rancho_Trevo-Serra_de_Sao_Bento_State_of_Rio_Grande_do_Norte.html",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recJkAI4wakRr4BFM",
                            "name":  "Roteiro dos Engenhos",
                            "category":  "Turismo rural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta autoral de conhecer propriedades relacionadas à antiga produção açucareira. Os engenhos Lagoa do Fumo e Olho D’Água são referências documentadas para compreender o patrimônio rural do município, condicionadas à autorização de seus responsáveis.",
+                           "location":  "São José de Mipibu, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8761,15 +9412,57 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Engenhos históricos",
+                                                                "Memória rural",
+                                                                "Patrimônio"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme acesso individualmente",
+                                                                   "Não entre em propriedades privadas sem autorização"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Governo do RN - Levantamento territorial e patrimônio rural",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=80",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Heitor Gregório - Engenho Lagoa do Fumo e eventos",
+                                                                    "url":  "https://heitorgregorio.com/engenho-que-foi-do-barao-de-mipibu-abre-para-eventos/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "O Alerta - História do Engenho Lagoa do Fumo",
+                                                                    "url":  "https://blogoalerta.com.br/casas-e-casaroes-de-sao-jose-de-mipibu-9/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec6zHQ4DtstlGBcQ",
                            "name":  "Roteiro fazenda e lazer",
                            "category":  "Turismo rural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Sugestão de dedicar parte do dia a uma experiência de lazer rural. O Complexo Capiba constitui uma opção documentada de estrutura com alimentação, piscina e atividades no campo. A programação pode ser adaptada às modalidades efetivamente disponíveis.",
+                           "location":  "Alcaçuz, Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8785,15 +9478,49 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Lazer rural",
+                                                                "Descanso",
+                                                                "Atividades recreativas"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Confirme day use e serviços incluídos",
+                                                                   "Reserve previamente"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "ADURN - Complexo Capiba",
+                                                                    "url":  "https://www.adurn.org.br/beneficios/parceiro/54/complexo-capiba",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Complexo Capiba - Publicações comerciais de 2026 reproduzidas no Foodyas",
+                                                                    "url":  "https://www.foodyas.com/BR/N%C3%ADsia-Floresta/276428045796501/Complexo-Capiba",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec58keprqkIL8xs9",
                            "name":  "Roteiro gastronomia rural",
                            "category":  "Turismo rural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de conhecer experiências gastronômicas relacionadas ao território rural. A Casa das 7 Evas oferece uma referência de enoturismo, enquanto os engenhos históricos de São José de Mipibu possuem registros de eventos gastronômicos. A combinação depende de reservas e ofertas atuais.",
+                           "location":  "Monte Alegre e São José de Mipibu, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8809,15 +9536,57 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Enoturismo",
+                                                                "Gastronomia",
+                                                                "Patrimônio rural"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Confirme experiências disponíveis",
+                                                                   "Planeje transporte seguro"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Casa 7 Evas - História e enoturismo",
+                                                                    "url":  "https://casa7evas.com.br/nossa-historia/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Governo do RN - Levantamento territorial e patrimônio rural",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=80",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Heitor Gregório - Engenho Lagoa do Fumo e eventos",
+                                                                    "url":  "https://heitorgregorio.com/engenho-que-foi-do-barao-de-mipibu-abre-para-eventos/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recrfApffpgMgYxOs",
                            "name":  "Roteiro história açucareira",
                            "category":  "Turismo rural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Sugestão de interpretar a formação econômica e social da região a partir dos antigos engenhos. O percurso pode abordar técnicas produtivas, arquitetura rural e as relações de trabalho historicamente associadas à escravidão. As propriedades documentadas não constituem necessariamente museus abertos ao público.",
+                           "location":  "São José de Mipibu, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8833,15 +9602,49 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "História econômica",
+                                                                "Patrimônio rural",
+                                                                "Memória social"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Confirme visitação e mediação histórica",
+                                                                   "Evite tratar o patrimônio açucareiro sem considerar o contexto da escravidão"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Governo do RN - Levantamento territorial e patrimônio rural",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=80",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "O Alerta - História do Engenho Lagoa do Fumo",
+                                                                    "url":  "https://blogoalerta.com.br/casas-e-casaroes-de-sao-jose-de-mipibu-9/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recjlzcHphkPMkduH",
                            "name":  "Roteiro interior serrano",
                            "category":  "Turismo rural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de conhecer as paisagens serranas da região da Borborema e do Curimataú. A programação pode combinar hospedagem rural, gastronomia e visita agendada à Pedra da Boca. Os deslocamentos e as atividades devem ser dimensionados conforme o tempo disponível.",
+                           "location":  "Serra de São Bento, RN, e Araruna, PB",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8857,15 +9660,59 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Paisagem serrana",
+                                                                "Gastronomia",
+                                                                "Natureza"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Confirme hospedagem e acesso aos atrativos",
+                                                                   "Considere o tempo de deslocamento desde Natal"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Villas da Serra - Site oficial",
+                                                                    "url":  "https://www.villasdaserra.com.br/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Roteiros de Charme - Villas da Serra",
+                                                                    "url":  "https://www.roteirosdecharme.com.br/hotel/pousada-villas-da-serra/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Sudema - Pedra da Boca, visitação e atividades esportivas",
+                                                                    "url":  "https://sudema.pb.gov.br/noticias/conhecendo-as-ucs-pedra-da-boca-alia-aventura-paisagem-singular-e-conservacao-no-curimatau-paraibano/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec02aVrPA7l48L89",
                            "name":  "Villas da Serra",
                            "category":  "Turismo rural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Pousada integrada à paisagem rochosa da região serrana. O empreendimento divulga chalés, restaurante, piscina e atividades como ciclismo e rapel. Estudos anteriores também descrevem uma estrutura de lazer rural, mas as modalidades atualmente disponíveis para não hóspedes precisam ser confirmadas.",
+                           "location":  "Fazenda Floresta, zona rural de Serra de São Bento, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -8881,7 +9728,48 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Hospedagem serrana",
+                                                                "Paisagem rochosa",
+                                                                "Lazer e natureza"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme reservas e acesso de não hóspedes",
+                                                                   "Atividades de aventura exigem supervisão e equipamentos adequados"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Villas da Serra - Site oficial",
+                                                                    "url":  "https://www.villasdaserra.com.br/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Roteiros de Charme - Villas da Serra",
+                                                                    "url":  "https://www.roteirosdecharme.com.br/hotel/pousada-villas-da-serra/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "UFRN - Estudo arquitetônico sobre hospedagem serrana",
+                                                                    "url":  "https://repositorio.ufrn.br/bitstream/123456789/31770/1/PousadaRevoadaSerra_Reis_2020.pdf#page=53",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        }
                    ]
 }
