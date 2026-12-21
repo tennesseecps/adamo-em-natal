@@ -89,6 +89,20 @@ Projeto pessoal, de um unico desenvolvedor.
 - Corrigir problemas concretos, sem antecipar
   complexidade desnecessaria.
 
+### 6.1.1. Comunicacao - regra imperativa
+
+Durante etapas de execucao:
+- Mensagens sucintas sobre o que sera feito.
+- Informar resultados de forma objetiva.
+- Evitar explicacoes e relatorios desnecessarios.
+
+Quando houver questao que exija escolha do desenvolvedor:
+- Usar explicitamente o marcador DECISAO ABERTA.
+- Apresentar a questao e alternativas relevantes.
+- Abrir espaco para discussao antes de implementar.
+
+Nao interromper o fluxo por decisoes operacionais triviais.
+
 ### 6.2. PowerShell - regra imperativa
 
 Todo comando PowerShell entregue ao desenvolvedor deve:
@@ -162,7 +176,7 @@ Incorporar os cuidados ao desenvolvimento.
 
 - [x] E01.1 Criar repositorio e clone local.
 - [x] E01.2 Criar estrutura e documentacao.
-- [ ] E01.3 Inicializar frontend.
+- [x] E01.3 Inicializar frontend.
 - [ ] E01.4 Configurar GitHub Actions e Pages.
 - [ ] E01.5 Realizar primeiro deploy.
 
@@ -262,8 +276,12 @@ Data: 2026-12-21.
 - E01.2: estrutura e documentacao inicializadas
   pelo commit que introduz este documento.
 
+- E01.3 concluida: React, Vite, TypeScript e Tailwind.
+- Build e lint aprovados.
+- Pagina provisoria criada.
+
 Ainda nao implementados:
-- Frontend.
+- Interface definitiva do frontend.
 - Backend.
 - Banco de dados.
 - Sincronizacao Airtable.
@@ -272,11 +290,5 @@ Ainda nao implementados:
 
 ## 11. Proximo passo
 
-E01.3 - Inicializar frontend React + Vite +
-TypeScript + Tailwind CSS.
-
-Verificar Node.js e npm e inicializar o frontend
-com uma pagina provisoria funcional.
-
-Prosseguir para E01.4 e E01.5 sem burocracia
-intermediaria desnecessaria.
+E01.4 - Configurar GitHub Actions e GitHub Pages.
+E01.5 - Realizar primeiro deploy e verificar acesso.

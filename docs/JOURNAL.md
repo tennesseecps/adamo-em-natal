@@ -19,3 +19,13 @@
 - Arquitetura, roadmap e regras de trabalho persistidos.
 - Regra imperativa PowerShell incorporada.
 - Proximo passo: E01.3 - inicializar frontend.
+
+## 2026-12-21 | E01.3
+
+- Node.js v24.21.0 e npm 11.19.0 verificados.
+- Frontend React + Vite + TypeScript inicializado.
+- Tailwind CSS integrado.
+- Pagina provisoria responsiva criada.
+- Build e lint aprovados.
+- Regra imperativa de comunicacao incorporada.
+- Proximo passo: E01.4.
