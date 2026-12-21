@@ -128,6 +128,10 @@ function AgendaContent({
         item.status === 'proposed',
       )
 
+  const unscheduled = confirmed.filter(
+    item => !item.day || !item.period,
+  )
+
   function refresh() {
     reload()
     setRevision(value => value + 1)
@@ -265,6 +269,67 @@ function AgendaContent({
             />
           )}
 
+          {unscheduled.length > 0 && (
+            <section className="space-y-3">
+              <div>
+                <h2 className="text-lg font-bold text-petroleum">
+                  {'Confirmadas \u2014 a agendar'}
+                </h2>
+                <p className="text-sm text-muted">
+                  {'Atividades decididas pelo grupo, ainda sem agendamento completo.'}
+                </p>
+              </div>
+
+              {unscheduled.map(item => (
+                <Card key={item.id} className="space-y-2 p-4">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span className="rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-800">
+                      Confirmada
+                    </span>
+                    <Tag>
+                      {item.day
+                        ? tripDays.find(day => day.value === item.day)?.label
+                          ?? item.day
+                        : 'Data a definir'}
+                    </Tag>
+                    <Tag>
+                      {item.period
+                        ? periods.find(period => period.value === item.period)?.label
+                        : 'Per\u00edodo a definir'}
+                    </Tag>
+                  </div>
+
+                  {item.activity_id ? (
+                    <a
+                      href={routeHref('explorar', {
+                        activityId: item.activity_id,
+                      })}
+                      className="block font-semibold text-petroleum hover:underline"
+                    >
+                      {item.title}
+                    </a>
+                  ) : (
+                    <h3 className="font-semibold text-petroleum">
+                      {item.title}
+                    </h3>
+                  )}
+
+                  {item.location && (
+                    <p className="text-sm text-muted">
+                      {item.location}
+                    </p>
+                  )}
+
+                  {item.notes && (
+                    <p className="whitespace-pre-wrap text-sm text-muted">
+                      {item.notes}
+                    </p>
+                  )}
+                </Card>
+              ))}
+            </section>
+          )}
+
           <div className="flex flex-wrap gap-2">
             {tripDays.map(day => (
               <button
@@ -283,7 +348,7 @@ function AgendaContent({
 
           {tripDays.map(day => {
             const dayItems = visible.filter(
-              item => item.day === day.value,
+              item => item.day === day.value && item.period !== null,
             )
 
             return (

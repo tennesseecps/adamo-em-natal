@@ -262,7 +262,7 @@ export function AgendaProposal({
         <div className="space-y-1">
           {related.map(item => (
             <p key={item.id} className="text-xs text-muted">
-              {item.day.slice(8, 10)}/{item.day.slice(5, 7)}
+              {(item.day ?? "").slice(8, 10)}/{(item.day ?? "").slice(5, 7)}
               {' \u00b7 '}
               {periods.find(p => p.value === item.period)?.label}
               {item.start_time && ` \u00b7 ${item.start_time}`}

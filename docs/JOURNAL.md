@@ -548,3 +548,20 @@ Aprendizados:
 Validacao: backend 8/8; frontend lint/build OK;
 aceitacao manual 8/8. Propostas de teste retiradas.
 Proximo passo: E07.2.
+
+
+## 2026-12-21 - E07.2
+
+- 11:31:23 - Inspection and consistent SQLite backup.
+- 11:32:01 - Nullable schedule migration; 5/5 tests passed.
+- 11:32:31 - Frontend unscheduled section; lint/build passed.
+- 11:33:09 - Backend deployment and transactional import completed.
+- Eight confirmed records imported; seven without complete schedule.
+- Pre-import and post-import backups verified.
+- Manual visual acceptance: 5/5.
+- User approved commit and publication.
+- Decision: confirmation and scheduling are independent concepts.
+- No new dependencies, services or auxiliary tables.
+- Next: E07.3 administrative agenda controls.
+- Consolidation started: 11:37:21
+- Elapsed before consolidation: 00:05:58

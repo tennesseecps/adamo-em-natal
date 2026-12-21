@@ -52,8 +52,8 @@ CREATE TABLE IF NOT EXISTS agenda (
     id INTEGER PRIMARY KEY,
     activity_id TEXT,
     title TEXT NOT NULL,
-    day TEXT NOT NULL,
-    period TEXT NOT NULL
+    day TEXT,
+    period TEXT
         CHECK(period IN (
             'morning', 'afternoon', 'evening', 'all_day'
         )),
@@ -71,7 +71,9 @@ CREATE TABLE IF NOT EXISTS agenda (
     estimated_cost_cents INTEGER
         CHECK(estimated_cost_cents >= 0),
     reservation_status TEXT,
-    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    CHECK(status != 'proposed' OR
+        (day IS NOT NULL AND period IS NOT NULL))
 );
 """
 
@@ -86,9 +88,17 @@ def migrate_agenda(conn):
     conn.execute("BEGIN IMMEDIATE")
     try:
         columns = {
-            row["name"]
+            row["name"]: row
             for row in conn.execute("PRAGMA table_info(agenda)")
         }
+
+        agenda_schema = (
+            "CREATE TABLE IF NOT EXISTS agenda ("
+            + SCHEMA.split(
+                "CREATE TABLE IF NOT EXISTS agenda (", 1
+            )[1].split(");", 1)[0]
+            + ");"
+        )
 
         if "period" not in columns:
             count = conn.execute(
@@ -102,16 +112,34 @@ def migrate_agenda(conn):
                 )
 
             conn.execute("DROP TABLE agenda")
+            conn.execute(agenda_schema)
 
-            agenda_schema = (
-                "CREATE TABLE IF NOT EXISTS agenda ("
-                + SCHEMA.split(
-                    "CREATE TABLE IF NOT EXISTS agenda (", 1
-                )[1].split(");", 1)[0]
-                + ");"
+        elif columns["day"]["notnull"] or columns["period"]["notnull"]:
+            names = ", ".join(columns)
+
+            conn.execute(
+                "ALTER TABLE agenda RENAME TO agenda_previous"
             )
 
             conn.execute(agenda_schema)
+
+            conn.execute(
+                f"INSERT INTO agenda ({names}) "
+                f"SELECT {names} FROM agenda_previous"
+            )
+
+            before = conn.execute(
+                "SELECT COUNT(*) FROM agenda_previous"
+            ).fetchone()[0]
+
+            after = conn.execute(
+                "SELECT COUNT(*) FROM agenda"
+            ).fetchone()[0]
+
+            if before != after:
+                raise RuntimeError("Agenda migration count mismatch")
+
+            conn.execute("DROP TABLE agenda_previous")
 
         conn.commit()
     except Exception:

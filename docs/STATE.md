@@ -1128,3 +1128,39 @@ Retomada:
 - E07.3: confirmacao administrativa e tratamento de alternativas.
 - E07.4: reservas, custos e observacoes.
 - Enriquecimento fotografico permanece suspenso.
+
+
+## E07.2 - Confirmed activities without schedule
+
+Status: completed and visually accepted.
+
+- SQLite agenda day and period are nullable.
+- Participant proposals still require both fields.
+- Transactional migration preserves existing rows and IDs.
+- Confirmed unscheduled activities appear in both agenda views.
+- Eight confirmed activities imported from Airtable.
+- Seven unscheduled; one scheduled.
+- Imported records remain exclusively in the private SQLite database.
+- No arbitrary association with public catalog entries.
+- No new services or dependencies.
+- Backend deployed; local and public health checks passed.
+- Migration tests: 5/5.
+- Visual acceptance: 5/5.
+- Frontend lint and build passed.
+
+Latest backup:
+- File: adamo-20261221-113308-550.sqlite3
+- Directory: E:\backups\adamo-em-natal
+- Size: 49152 bytes
+- SHA256: 9807A4D2A16FB4BF0EA1BFA4CC037C680B4A9C4338CD89579580251D0F1DD922
+- SQLite integrity: OK.
+- Full restoration not tested.
+
+Next active stage: E07.3 - Agenda administration.
+
+Pending:
+- Administrator confirmation and scheduling.
+- Rescheduling, rejection, cancellation and reopening.
+- Alternative proposal handling.
+- E07.4: reservations, costs and observations.
+- Photos remain suspended.

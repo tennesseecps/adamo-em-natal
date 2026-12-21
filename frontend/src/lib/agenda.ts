@@ -37,7 +37,9 @@ export interface AgendaInput {
   notes: string | null
 }
 
-export interface AgendaItem extends AgendaInput {
+export interface AgendaItem extends Omit<AgendaInput, 'day' | 'period'> {
+  day: string | null
+  period: Period | null
   id: number
   status: AgendaStatus
   proposed_by: number | null
