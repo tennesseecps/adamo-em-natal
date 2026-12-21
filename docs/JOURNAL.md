@@ -719,3 +719,19 @@ Data: 2026-12-21 14:28:04.
 - C.5: final validation, documentation and checkpoint commit.
 - No publication of editorial candidate data.
 - Next: E09.3D.
+
+## E09.5 - Gastronomy deployment candidate
+
+- Date: 2026-12-21 17:32:54.
+- E09.4 completed nine incremental research batches.
+- E09.5 implemented schema V3, gastronomy detail
+  component and public enrichment dataset.
+- All 18 activities processed incrementally with backups.
+- 32 price references retained with limitations.
+- Corrected Manary schedule caveat and Pau Brasil
+  menu description and channel-specific pricing notes.
+- Original candidate and private research preserved.
+- Production integration prepared.
+- Build and publication checks follow in this operation.
+- Live user acceptance remains pending.
+- Public SHA256: 27F708147DF83EF77F46087C8E6859492EB227C3CB1ACF76F36C6EC12882CE2A.

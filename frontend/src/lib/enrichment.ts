@@ -10,6 +10,17 @@ export interface EnrichmentLink {
   url: string
 }
 
+export interface EnrichmentMenuItem {
+  name: string
+  price: number
+  unit: 'item' | 'portion' | 'kg' | 'person'
+  evidence: 'published' | 'historical'
+  referenceDate: string
+  source: EnrichmentLink
+  serves?: number
+  note?: string
+}
+
 export interface ActivityEnrichment {
   id: string
   name: string
@@ -24,10 +35,15 @@ export interface ActivityEnrichment {
   budget?: EnrichmentBudget
   links?: EnrichmentLink[]
   notices?: string[]
+  history?: string
+  experience?: string
+  practicalInfo?: string[]
+  menuItems?: EnrichmentMenuItem[]
+  budgetBasis?: string
 }
 
 interface EnrichmentCatalog {
-  schemaVersion: 2
+  schemaVersion: 2 | 3
   reviewDate: string
   activities: ActivityEnrichment[]
 }
@@ -86,6 +102,38 @@ function isLink(value: unknown): value is EnrichmentLink {
   }
 }
 
+function isMenuItem(value: unknown): value is EnrichmentMenuItem {
+  if (!isRecord(value)) return false
+
+  const allowed = [
+    'name', 'price', 'unit', 'evidence',
+    'referenceDate', 'source', 'serves', 'note',
+  ]
+
+  if (!Object.keys(value).every(key => allowed.includes(key))) {
+    return false
+  }
+
+  return isText(value.name) &&
+    typeof value.price === 'number' &&
+    Number.isFinite(value.price) &&
+    value.price >= 0 &&
+    value.price <= 100000 &&
+    typeof value.unit === 'string' &&
+    ['item', 'portion', 'kg', 'person'].includes(value.unit) &&
+    typeof value.evidence === 'string' &&
+    ['published', 'historical'].includes(value.evidence) &&
+    isText(value.referenceDate) &&
+    /^\d{4}-\d{2}(-\d{2})?$/.test(value.referenceDate) &&
+    isLink(value.source) &&
+    (value.serves === undefined ||
+      (typeof value.serves === 'number' &&
+        Number.isInteger(value.serves) &&
+        value.serves >= 1 &&
+        value.serves <= 100)) &&
+    (value.note === undefined || isText(value.note))
+}
+
 function isActivity(value: unknown): value is ActivityEnrichment {
   if (!isRecord(value) ||
       !isText(value.id) ||
@@ -95,9 +143,10 @@ function isActivity(value: unknown): value is ActivityEnrichment {
   const textFields = [
     'description', 'address', 'phone',
     'whatsapp', 'hours', 'reservation',
+    'history', 'experience', 'budgetBasis',
   ]
 
-  const listFields = ['specialties', 'notices']
+  const listFields = ['specialties', 'notices', 'practicalInfo']
 
   for (const [key, field] of Object.entries(value)) {
     if (['id', 'name', 'durationMinutes'].includes(key)) continue
@@ -105,6 +154,10 @@ function isActivity(value: unknown): value is ActivityEnrichment {
     if (textFields.includes(key) && isText(field)) continue
     if (listFields.includes(key) && isTextList(field)) continue
     if (key === 'budget' && isBudget(field)) continue
+
+    if (key === 'menuItems' &&
+        Array.isArray(field) &&
+        field.every(isMenuItem)) continue
 
     if (key === 'links' &&
         Array.isArray(field) &&
@@ -119,7 +172,7 @@ function isActivity(value: unknown): value is ActivityEnrichment {
 export function parseEnrichment(value: unknown): EnrichmentCatalog {
   if (!isRecord(value) ||
       Object.keys(value).length !== 3 ||
-      value.schemaVersion !== 2 ||
+      (value.schemaVersion !== 2 && value.schemaVersion !== 3) ||
       !isText(value.reviewDate) ||
       !/^\d{4}-\d{2}-\d{2}$/.test(value.reviewDate) ||
       !Array.isArray(value.activities) ||
@@ -134,7 +187,7 @@ export function parseEnrichment(value: unknown): EnrichmentCatalog {
   }
 
   return {
-    schemaVersion: 2,
+    schemaVersion: value.schemaVersion,
     reviewDate: value.reviewDate,
     activities: value.activities,
   }
@@ -144,11 +197,9 @@ export async function loadEnrichment(
   signal?: AbortSignal,
 ): Promise<Map<string, ActivityEnrichment>> {
   // Production activation is deferred until E09.3E.
-  if (!import.meta.env.DEV) return new Map()
-
-  try {
+try {
     const response = await fetch(
-      `${import.meta.env.BASE_URL}__local-enrichment`,
+      `${import.meta.env.BASE_URL}data/enrichment.json`,
       { signal, cache: 'no-store' },
     )
 

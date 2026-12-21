@@ -4,6 +4,7 @@ import { ActivityComments } from '../components/ActivityComments'
 import { PreferenceControls } from '../components/PreferenceControls'
 import { useState } from 'react'
 import type { Catalog } from '../lib/catalog'
+import { ActivityGastronomy } from '../components/ActivityGastronomy'
 import { ActivityMedia } from '../components/ActivityMedia'
 import {
   ActivityEnrichmentDetails,
@@ -401,6 +402,10 @@ export function ActivityDetail({
           </p>
         )}
       </Card>
+
+      {enrichment && (
+        <ActivityGastronomy enrichment={enrichment} />
+      )}
 
       <ActivityComments activityId={activity.id} />
 

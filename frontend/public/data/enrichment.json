@@ -1,0 +1,1234 @@
+{
+  "schemaVersion": 3,
+  "reviewDate": "2026-12-21",
+  "activities": [
+    {
+      "id": "recl80oT012Q92Jo9",
+      "name": "Manary Gastronomia & Arte",
+      "durationMinutes": [
+        90,
+        120
+      ],
+      "description": "Restaurante de cozinha brasileira contemporânea no Manary Praia Hotel, com ingredientes nordestinos e influências internacionais.",
+      "specialties": [
+        "Camarões",
+        "Peixes",
+        "Risotos",
+        "Frutos do mar",
+        "Ingredientes nordestinos"
+      ],
+      "address": "Rua Francisco Gurgel, 9067, Ponta Negra",
+      "phone": "(84) 3204-2900",
+      "whatsapp": "(84) 98148-2573",
+      "hours": "Os horários divulgados divergem: almoço das 11h ou 12h até 16h; jantar das 18h ou 19h até 22h ou 23h. Confirme diretamente com o restaurante.",
+      "reservation": "O site institucional informa atendimento mediante reserva.",
+      "budget": {
+        "min": 140,
+        "max": 250,
+        "currency": "BRL",
+        "type": "estimate"
+      },
+      "links": [
+        {
+          "label": "Site institucional",
+          "url": "https://manary.com.br/gastronomia/"
+        },
+        {
+          "label": "Cardápio digital",
+          "url": "https://www.menudigital.app.br/manary/"
+        }
+      ],
+      "notices": [
+        "Preços consultados em 21/12/2026. Confirme valores e disponibilidade antes da visita.",
+        "Consulte os horários especiais de fim de ano."
+      ],
+      "history": "Segundo sua apresentação institucional, o restaurante ingressou na Associação dos Restaurantes da Boa Lembrança em outubro de 2008.",
+      "experience": "Vista para o mar de Ponta Negra. O jantar tem ambiente intimista, iluminado por velas. A cozinha combina frutos do mar, ingredientes regionais e técnicas contemporâneas.",
+      "practicalInfo": [
+        "Taxa de serviço de 10% informada pelo restaurante.",
+        "O hotel informa que não permite fumar.",
+        "Há alternativas veganas no cardápio.",
+        "Pessoas com alergias devem consultar o restaurante sobre riscos de contaminação cruzada."
+      ],
+      "budgetBasis": "Faixa editorial de R$ 140 a R$ 250 por pessoa, considerando diferentes combinações de pratos, bebidas e adicionais. Não representa pacote ou preço fixo do restaurante.",
+      "menuItems": [
+        {
+          "name": "Croquete de bacalhau",
+          "price": 66,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardapio digital",
+            "url": "https://www.menudigital.app.br/manary/"
+          },
+          "note": "Porção com seis unidades. Referência informativa; confirme o valor com o estabelecimento."
+        },
+        {
+          "name": "Mini bruschettas",
+          "price": 48,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardapio digital",
+            "url": "https://www.menudigital.app.br/manary/"
+          },
+          "note": "Porção com seis unidades. Referência informativa; confirme o valor com o estabelecimento."
+        },
+        {
+          "name": "Camarões crocantes",
+          "price": 98,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardapio digital",
+            "url": "https://www.menudigital.app.br/manary/"
+          },
+          "note": "Referência informativa; confirme o valor com o estabelecimento."
+        },
+        {
+          "name": "Nhoque de vatapá com camarão",
+          "price": 116,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardapio digital",
+            "url": "https://www.menudigital.app.br/manary/"
+          },
+          "note": "Referência informativa; confirme o valor com o estabelecimento."
+        },
+        {
+          "name": "Baião de frutos do mar",
+          "price": 126,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardapio digital",
+            "url": "https://www.menudigital.app.br/manary/"
+          },
+          "note": "Referência informativa; confirme o valor com o estabelecimento."
+        },
+        {
+          "name": "Arroz de frutos do mar",
+          "price": 124,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardapio digital",
+            "url": "https://www.menudigital.app.br/manary/"
+          },
+          "serves": 1,
+          "note": "Referência informativa; confirme o valor com o estabelecimento."
+        },
+        {
+          "name": "Arroz de frutos do mar",
+          "price": 326,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardapio digital",
+            "url": "https://www.menudigital.app.br/manary/"
+          },
+          "serves": 3,
+          "note": "Referência informativa; confirme o valor com o estabelecimento."
+        },
+        {
+          "name": "Mar em Brasa",
+          "price": 169,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardapio digital",
+            "url": "https://www.menudigital.app.br/manary/"
+          },
+          "note": "Prato da Boa Lembrança 2026. Confirme disponibilidade em janeiro de 2027. Referência informativa; confirme o valor com o estabelecimento."
+        },
+        {
+          "name": "Camarão Manary",
+          "price": 109,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardapio digital",
+            "url": "https://www.menudigital.app.br/manary/"
+          },
+          "note": "Referência informativa; confirme o valor com o estabelecimento."
+        },
+        {
+          "name": "Nhoque de banana-da-terra",
+          "price": 68,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardapio digital",
+            "url": "https://www.menudigital.app.br/manary/"
+          },
+          "note": "Opção vegana. Referência informativa; confirme o valor com o estabelecimento."
+        }
+      ]
+    },
+    {
+      "id": "reccfyric5PN3J6Wm",
+      "name": "NAU Frutos do Mar",
+      "durationMinutes": [
+        90,
+        120
+      ],
+      "description": "Restaurante especializado em peixes e frutos do mar, com canais digitais para consulta de cardápio, reservas e fila de espera.",
+      "specialties": [
+        "Camarão",
+        "Pescados",
+        "Frutos do mar"
+      ],
+      "address": "Av. Odilon Gomes de Lima, 1772, Capim Macio",
+      "phone": "(84) 3026-6333",
+      "links": [
+        {
+          "label": "Canais oficiais: cardápio e reservas",
+          "url": "https://linktr.ee/nau.natal"
+        }
+      ],
+      "notices": [
+        "Preços atuais não confirmados.",
+        "Consulte os horários especiais de fim de ano."
+      ],
+      "experience": "Opção para uma refeição em grupo com foco em gastronomia de frutos do mar.",
+      "reservation": "Reservas e fila de espera disponíveis pelos canais oficiais do estabelecimento.",
+      "practicalInfo": [
+        "Consulte o cardápio antes de escolher os pratos.",
+        "Confirme horários e disponibilidade para o grupo."
+      ]
+    },
+    {
+      "id": "rec51ZrGxZt8UajlX",
+      "name": "Mangai",
+      "durationMinutes": [
+        60,
+        90
+      ],
+      "description": "Restaurante de culinária nordestina em Ponta Negra, com buffet por peso e variedade de pratos regionais.",
+      "specialties": [
+        "Carne de sol na nata",
+        "Baião de dois",
+        "Galinha cabidela",
+        "Bode",
+        "Macaxeira",
+        "Queijo coalho",
+        "Sobremesas regionais"
+      ],
+      "address": "Rua Des. João Vicente da Costa, 8861",
+      "phone": "(84) 3026-6335",
+      "hours": "Diariamente, 11h30-22h",
+      "links": [
+        {
+          "label": "Guia gastronômico - Natal Online",
+          "url": "https://www.natalonline.com/natal/ponta-negra/gastronomia/mangai"
+        }
+      ],
+      "notices": [
+        "Valor atual do buffet por quilo não confirmado.",
+        "Confirme horários diretamente com a unidade."
+      ],
+      "experience": "Decoração inspirada no sertão nordestino, com utensílios tradicionais e mobiliário de madeira. Uma oportunidade para experimentar diferentes preparos regionais na mesma refeição.",
+      "budgetBasis": "O custo do buffet depende do peso dos alimentos. Confirme o valor do quilo e a forma de cobrança das sobremesas antes de se servir.",
+      "practicalInfo": [
+        "O buffet permite experimentar pequenas porções de diferentes especialidades.",
+        "Consulte o estabelecimento sobre pratos compartilhados.",
+        "Confirme os horários especiais de fim de ano."
+      ]
+    },
+    {
+      "id": "rec77gIxgHf3I8CoB",
+      "name": "Paçoca de Pilão",
+      "durationMinutes": [
+        60,
+        90
+      ],
+      "description": "Restaurante tradicional de Pirangi do Norte, especializado na cozinha regional potiguar, com receitas sertanejas e pratos de frutos do mar.",
+      "specialties": [
+        "Paçoca de pilão",
+        "Carneiro torrado",
+        "Carneiro no pirão",
+        "Carne de sol na nata",
+        "Galinha cabidela",
+        "Camarão no jerimum",
+        "Bacalhau a Dona Adalva",
+        "Vatapá",
+        "Cartola"
+      ],
+      "address": "Av. Deputado Márcio Marinho, 5708, Pirangi do Norte, Parnamirim/RN",
+      "phone": "(84) 3238-2088",
+      "whatsapp": "(84) 99652-8024",
+      "links": [
+        {
+          "label": "Site oficial",
+          "url": "https://pacocadepilao.com.br/"
+        },
+        {
+          "label": "Cardápio digital",
+          "url": "https://pacocadepilao.alou.io/menu"
+        },
+        {
+          "label": "História - Revista Deguste",
+          "url": "https://revistadeguste.com/noticia/pacoca-de-pilao-completa-20-anos/"
+        },
+        {
+          "label": "Horários - Abrasel",
+          "url": "https://www.brasilsabor.com.br/restaurantes-participantes/rio-grande-do-norte/parnamirim/restaurante-pacoca-de-pilao/"
+        }
+      ],
+      "notices": [
+        "Preços atuais não confirmados.",
+        "Confirme horários e reservas no período festivo."
+      ],
+      "history": "Fundado em 1990 pela família de Adalva Rodrigues, natural de Jucurutu. A paçoca de carne de sol preparada no pilão inspirou o nome do restaurante e permanece como sua principal especialidade.",
+      "experience": "Cozinha regional que combina ingredientes do sertão e do litoral potiguar. Uma opção para almoçar durante um passeio por Pirangi.",
+      "hours": "Segundo a Abrasel: domingo a quinta, das 11h às 17h; sexta e sábado, das 11h às 22h. Confirme diretamente com o restaurante.",
+      "practicalInfo": [
+        "A paçoca da casa acompanha ingredientes tradicionais como feijão verde e macaxeira.",
+        "O cardápio oferece pratos individuais.",
+        "Confirme o rendimento das porções compartilhadas.",
+        "O restaurante informa cobrança de couvert artístico quando houver apresentações."
+      ],
+      "budgetBasis": "O custo depende da escolha entre pratos individuais, refeições compartilhadas e bebidas. Consulte o cardápio digital."
+    },
+    {
+      "id": "recyrqCeS7jNtNrT1",
+      "name": "Tábua de Carne — Via Costeira",
+      "durationMinutes": [
+        90,
+        120
+      ],
+      "description": "Restaurante de culinária nordestina na Via Costeira, especializado em carne de sol, cortes de carne e acompanhamentos regionais.",
+      "specialties": [
+        "Carne de sol",
+        "Cortes bovinos",
+        "Arroz de leite",
+        "Pirão de queijo",
+        "Petiscos nordestinos"
+      ],
+      "address": "Av. Senador Dinarte Medeiros Mariz, 229, Via Costeira, Natal/RN",
+      "phone": "(84) 3202-5838",
+      "hours": "Segundo o site oficial: segunda a sábado, das 11h30 às 22h30; domingo, das 11h30 às 16h30.",
+      "links": [
+        {
+          "label": "Unidade Via Costeira e cardápio",
+          "url": "https://tabuadecarne.com.br/restaurantes/via-costeira/"
+        },
+        {
+          "label": "História institucional",
+          "url": "https://tabuadecarne.com.br/sobre/"
+        },
+        {
+          "label": "Contatos oficiais",
+          "url": "https://tabuadecarne.com.br/contato/"
+        }
+      ],
+      "notices": [
+        "Preços atuais não confirmados.",
+        "Confirme a programação musical, os horários festivos e a disponibilidade do rodízio."
+      ],
+      "history": "A marca nasceu em João Pessoa em novembro de 1990 e chegou a Natal em 1992. Segundo sua história institucional, a unidade da Via Costeira foi inaugurada em 2002. O nome remete à apresentação das carnes em tábuas de madeira.",
+      "experience": "Vista panorâmica para a praia de Areia Preta e a Ponte Newton Navarro. A unidade combina salão climatizado, gastronomia regional e programação de música ao vivo.",
+      "whatsapp": "(84) 99407-2185",
+      "reservation": "Consulte a unidade pelo WhatsApp sobre reservas e disponibilidade.",
+      "practicalInfo": [
+        "Entrada acessível e sanitários adaptados, segundo o estabelecimento.",
+        "Parquinho externo e cadeiras para bebês.",
+        "Cardápio com alternativas para restrições alimentares. Confirme necessidades específicas.",
+        "Consulte dias, horários e valores do rodízio de petiscos.",
+        "Para aproveitar a paisagem, considere uma visita durante o dia."
+      ],
+      "budgetBasis": "O custo depende da modalidade de atendimento, dos cortes escolhidos e do tamanho das porções. Compare as opções do cardápio antes de decidir pelo rodízio."
+    },
+    {
+      "id": "reclgm9X09ZRSVOX4",
+      "name": "Farofa D’água",
+      "durationMinutes": [
+        60,
+        90
+      ],
+      "description": "Restaurante tradicional de Ponta Negra que combina cozinha sertaneja, frutos do mar e grelhados, com atendimento à la carte.",
+      "specialties": [
+        "Carne de sol com farofa dágua",
+        "Camarões",
+        "Peixes",
+        "Grelhados",
+        "Cozinha regional"
+      ],
+      "address": "Av. Praia de Ponta Negra, 8952, Ponta Negra, Natal/RN",
+      "phone": "(84) 3219-0851",
+      "notices": [
+        "Preços atuais não confirmados.",
+        "Confirme os horários e as condições de atendimento durante as festas de fim de ano."
+      ],
+      "history": "Fundado em 1994 pelo casal Moisés e Ilka Medeiros, o restaurante tem raízes na culinária do Seridó. Seu nome faz referência à farofa que acompanha a tradicional carne de sol. Em 2012, passou por uma reforma que renovou seus ambientes.",
+      "experience": "Ambiente informal, com salão climatizado e espaço externo. O cardápio aproxima os sabores do interior potiguar da gastronomia de frutos do mar.",
+      "practicalInfo": [
+        "Consulte o rendimento dos pratos para compartilhar entre os participantes.",
+        "Confirme a disponibilidade de espaço infantil e outras comodidades diretamente com o restaurante.",
+        "O serviço de traslado aparece em guias antigos, mas sua disponibilidade atual não foi confirmada."
+      ],
+      "budgetBasis": "O custo varia conforme os pratos escolhidos, especialmente entre carnes regionais e frutos do mar. Não foi localizado preço atual suficientemente verificado para estimar a refeição.",
+      "links": [
+        {
+          "label": "História e estrutura - Revista Deguste",
+          "url": "https://revistadeguste.com/noticia/farofa-dagua-passa-por-reforma-e-ganha-nova-ambientacao/"
+        },
+        {
+          "label": "Guia turístico - Férias em Natal",
+          "url": "https://feriasemnatal.com.br/services/100-2/"
+        }
+      ]
+    },
+    {
+      "id": "rec66dhr1VPepLDSt",
+      "name": "Beira Mar Restaurante",
+      "durationMinutes": [
+        90,
+        120
+      ],
+      "description": "Restaurante e pizzaria na orla de Ponta Negra, com frutos do mar, carnes, massas e pizzas preparadas em forno a lenha.",
+      "specialties": [
+        "Camarão no abacaxi",
+        "Camarão Ponta Negra",
+        "Taça de polvo",
+        "Pizza nordestina",
+        "Pizzas no forno a lenha",
+        "Sobremesas artesanais"
+      ],
+      "address": "Av. Erivan França, 12, Ponta Negra, Natal/RN",
+      "phone": "(84) 99972-2216",
+      "hours": "Diariamente, das 11h às 23h, segundo reportagem de maio de 2026.",
+      "notices": [
+        "Preços históricos de julho de 2026.",
+        "Confirme valores, horários e eventual couvert antes da visita."
+      ],
+      "history": "Inaugurado em 22 de julho de 2015 pelo casal Leila e Alcione Salmória, após a mudança da família do Paraná para Natal.",
+      "experience": "Refeição de frente para a praia, com vista para o Morro do Careca. A casa possui dois ambientes e oferece música ao vivo no piso superior.",
+      "reservation": "Consulte o estabelecimento sobre reservas e disponibilidade de mesas com vista.",
+      "practicalInfo": [
+        "Localizado entre os quiosques 9 e 10 da orla.",
+        "Música ao vivo das 19h às 22h, conforme programação divulgada em maio de 2026.",
+        "Pizzas oferecidas no período noturno.",
+        "Telefone alternativo: (84) 99972-2235.",
+        "Espaço infantil divulgado em julho de 2026. Confirme disponibilidade."
+      ],
+      "menuItems": [
+        {
+          "name": "Taça de polvo",
+          "price": 44.9,
+          "unit": "portion",
+          "evidence": "historical",
+          "referenceDate": "2026-07-15",
+          "source": {
+            "label": "Come Live Natal - YouTube",
+            "url": "https://www.youtube.com/watch?v=sqnsDkjNBLA"
+          },
+          "note": "Valor divulgado em vídeo gastronômico. Preço atual não confirmado. Referência histórica; não representa uma cotação atual."
+        },
+        {
+          "name": "Camarão no abacaxi",
+          "price": 139.9,
+          "unit": "portion",
+          "evidence": "historical",
+          "referenceDate": "2026-07-15",
+          "source": {
+            "label": "Come Live Natal - YouTube",
+            "url": "https://www.youtube.com/watch?v=sqnsDkjNBLA"
+          },
+          "serves": 2,
+          "note": "Acompanha arroz de brócolis e fritas. Valor divulgado em vídeo gastronômico. Preço atual não confirmado. Referência histórica; não representa uma cotação atual."
+        },
+        {
+          "name": "Camarão Ponta Negra",
+          "price": 149.9,
+          "unit": "portion",
+          "evidence": "historical",
+          "referenceDate": "2026-07-15",
+          "source": {
+            "label": "Come Live Natal - YouTube",
+            "url": "https://www.youtube.com/watch?v=sqnsDkjNBLA"
+          },
+          "serves": 2,
+          "note": "Acompanha arroz de queijos. Valor divulgado em vídeo gastronômico. Preço atual não confirmado. Referência histórica; não representa uma cotação atual."
+        },
+        {
+          "name": "Petit gâteau",
+          "price": 29.9,
+          "unit": "item",
+          "evidence": "historical",
+          "referenceDate": "2026-07-15",
+          "source": {
+            "label": "Come Live Natal - YouTube",
+            "url": "https://www.youtube.com/watch?v=sqnsDkjNBLA"
+          },
+          "note": "Valor divulgado em vídeo gastronômico. Preço atual não confirmado. Referência histórica; não representa uma cotação atual."
+        },
+        {
+          "name": "Caipifruta de kiwi sem álcool",
+          "price": 19.9,
+          "unit": "item",
+          "evidence": "historical",
+          "referenceDate": "2026-07-15",
+          "source": {
+            "label": "Come Live Natal - YouTube",
+            "url": "https://www.youtube.com/watch?v=sqnsDkjNBLA"
+          },
+          "note": "Valor divulgado em vídeo gastronômico. Preço atual não confirmado. Referência histórica; não representa uma cotação atual."
+        },
+        {
+          "name": "Blue Margarita",
+          "price": 39.9,
+          "unit": "item",
+          "evidence": "historical",
+          "referenceDate": "2026-07-15",
+          "source": {
+            "label": "Come Live Natal - YouTube",
+            "url": "https://www.youtube.com/watch?v=sqnsDkjNBLA"
+          },
+          "note": "Valor divulgado em vídeo gastronômico. Preço atual não confirmado. Referência histórica; não representa uma cotação atual."
+        }
+      ],
+      "budgetBasis": "Como referência histórica, dois pratos compartilhados divulgados em julho de 2026 somavam R$ 289,80 para quatro pessoas, ou R$ 72,45 por pessoa, sem entradas, bebidas, sobremesas ou adicionais. Não representa cotação atual.",
+      "links": [
+        {
+          "label": "Restaurante - Revista Deguste",
+          "url": "https://revistadeguste.com/noticia/beira-mar-consolida-tradicao-gastronomica-em-ponta-negra/"
+        },
+        {
+          "label": "História do restaurante",
+          "url": "https://revistadeguste.com/noticia/restaurante-e-pizzaria-beira-mar-celebra-trajetoria-de-sucesso-em-ponta-negra/"
+        },
+        {
+          "label": "Vídeo gastronômico e referências de preços",
+          "url": "https://www.youtube.com/watch?v=sqnsDkjNBLA"
+        }
+      ]
+    },
+    {
+      "id": "recK3wDYCaVSfGxM1",
+      "name": "Churrascaria do Arnaldo Original",
+      "durationMinutes": [
+        60,
+        90
+      ],
+      "description": "Churrascaria tradicional do Tirol, com culinária seridoense, carnes na brasa, buffet, pratos à la carte e pizzaria.",
+      "specialties": [
+        "Carne de sol",
+        "Picanha",
+        "Mistão de carnes",
+        "Paçoca sertaneja",
+        "Arroz de leite",
+        "Pirão de queijo",
+        "Peixada brasileira",
+        "Pizza de carne de sol na nata"
+      ],
+      "address": "Av. Prudente de Morais, 2113, Tirol, Natal/RN",
+      "whatsapp": "(84) 99920-1819",
+      "hours": "Diariamente, das 10h30 às 22h, sem intervalo. Pizzaria a partir das 17h30, segundo reportagem de novembro de 2026.",
+      "notices": [
+        "Preços atuais não confirmados.",
+        "Confirme funcionamento no período festivo."
+      ],
+      "history": "Fundada em 1986 por Arnaldo Silva, natural de Jardim de Piranhas, a churrascaria começou no Alecrim. O negócio familiar completou 40 anos em outubro de 2026.",
+      "experience": "Ambiente familiar climatizado, com capacidade para aproximadamente 200 pessoas, segundo reportagem de novembro de 2026. O almoço privilegia carnes e acompanhamentos regionais; a pizzaria amplia as opções do jantar.",
+      "phone": "(84) 2020-3738",
+      "reservation": "Consulte disponibilidade para grupos e confraternizações pelo telefone informado.",
+      "practicalInfo": [
+        "Buffet com diferentes cortes de carne e acompanhamentos regionais.",
+        "Espaço infantil.",
+        "A pizzaria oferecia 55 sabores salgados em novembro de 2026.",
+        "Confirme horário e modalidade de cobrança do buffet antes da visita."
+      ],
+      "budgetBasis": "O custo depende da escolha entre buffet, pratos à la carte e pizzas. Não foi confirmado o valor atual do buffet nem das refeições compartilhadas.",
+      "links": [
+        {
+          "label": "História e estrutura - Revista Deguste",
+          "url": "https://revistadeguste.com/noticia/churrascaria-do-arnaldo-original-celebra-40-anos-de-tradicao-em-natal/"
+        },
+        {
+          "label": "Especialidades - Revista Deguste",
+          "url": "https://revistadeguste.com/noticia/churrascaria-e-pizzaria-do-arnaldo-original-39-anos-mantendo-tradicao-em-natal/"
+        }
+      ]
+    },
+    {
+      "id": "recgQoy4CUIZOOlaa",
+      "name": "Casa do Matuto",
+      "durationMinutes": [
+        120,
+        180
+      ],
+      "description": "Restaurante temático na Praia dos Artistas que combina gastronomia regional, música e entretenimento inspirado na cultura nordestina.",
+      "specialties": [
+        "Carne de sol com macaxeira",
+        "Paçoca de carne de sol",
+        "Galinha caipira",
+        "Baião de dois",
+        "Moqueca de peixe",
+        "Caldinhos",
+        "Queijo coalho"
+      ],
+      "address": "Av. Presidente Café Filho, 700, Praia dos Artistas, Natal/RN",
+      "hours": "Almoço e jantar diariamente, com abertura divulgada a partir das 11h. Os horários de encerramento variam entre as fontes.",
+      "links": [
+        {
+          "label": "Canais do estabelecimento",
+          "url": "https://linktr.ee/casadomatuto"
+        },
+        {
+          "label": "Experiência cultural - Viaje Natal",
+          "url": "https://viajenatal.com.br/comer-e-beber/casa-do-matuto-comida-e-cultura-nordestina-em-natal/"
+        },
+        {
+          "label": "Referência de couvert - Agendado",
+          "url": "https://agendado.ai/pt-BR/events/forro-pe-de-serra-diario-no-restaurante-casa-do-matuto-natal-19h"
+        },
+        {
+          "label": "Roteiro gastronômico de março de 2026",
+          "url": "https://compenaestrada.com.br/2026/03/11/%F0%9F%8D%A4-roteiro-gastronomico-em-natal-rn-onde-comer-bem-na-cidade-do-sol/"
+        }
+      ],
+      "notices": [
+        "Estimativa baseada em publicação de março de 2026.",
+        "Confirme couvert, reservas e programação para a data da visita."
+      ],
+      "experience": "Decoração sertaneja, personagens inspirados no cangaço, apresentações de forró e intervenções teatrais durante a refeição. A visita noturna permite combinar jantar e programação cultural.",
+      "whatsapp": "(84) 98856-2561",
+      "reservation": "Recomenda-se consultar disponibilidade de mesas e programação pelos canais oficiais.",
+      "practicalInfo": [
+        "Consulte a agenda de forró e humor antes de ir.",
+        "Apresentações noturnas podem ter couvert artístico.",
+        "Confirme os preços das bebidas e dos adicionais antes de aceitar ofertas durante a refeição.",
+        "Espaço infantil mencionado em reportagem de março de 2026; confirme disponibilidade.",
+        "O ambiente pode ser mais movimentado e ruidoso durante as apresentações."
+      ],
+      "budget": {
+        "min": 80,
+        "max": 120,
+        "currency": "BRL",
+        "type": "estimate"
+      },
+      "budgetBasis": "Referência editorial de R$ 80 a R$ 120 por pessoa baseada em roteiro gastronômico publicado em março de 2026. O gasto efetivo pode variar conforme pratos, bebidas e entretenimento. Uma programação de dezembro anunciou couvert a partir de R$ 15 por pessoa. Confirme se esse valor se aplica à data da visita."
+    },
+    {
+      "id": "recyKAmQZA6sNUfbA",
+      "name": "Gostoso Sabor",
+      "durationMinutes": [
+        45,
+        75
+      ],
+      "description": "Restaurante de comida caseira em Neópolis, com buffet de culinária regional e brasileira.",
+      "specialties": [
+        "Buffet regional",
+        "Churrasco",
+        "Peixes",
+        "Comida caseira nordestina"
+      ],
+      "address": "Av. São Miguel dos Caribes, 4448, Neópolis, Natal/RN",
+      "phone": "(84) 3217-0949",
+      "hours": "Horário indicado em diretório recente: diariamente, das 11h às 15h. Reportagens antigas também mencionavam jantar em dias úteis, atualmente não confirmado.",
+      "notices": [
+        "Preços atuais não confirmados.",
+        "Confirme funcionamento durante o período festivo."
+      ],
+      "history": "Inaugurado em 16 de agosto de 2009 por Edineide Fernandes, conhecida como Dona Neide, natural de Santana do Matos. O negócio começou no imóvel onde morava com seus filhos. Em 2015, uma reforma ampliou o restaurante.",
+      "experience": "Restaurante de bairro com proposta de comida caseira e ambiente familiar. Reportagens de 2016 e 2019 documentam a expansão do buffet e a administração familiar.",
+      "practicalInfo": [
+        "Buffet com variedade de preparações regionais.",
+        "Em 2019, a Revista Deguste registrou mais de 50 opções no buffet.",
+        "A reportagem de 2019 registrou a ampliação do estacionamento com 23 vagas.",
+        "Confirme a modalidade de cobrança, o estacionamento e os horários atuais."
+      ],
+      "budgetBasis": "Consulte o valor do buffet por peso e a disponibilidade de refeição a preço fixo. Os valores atuais não foram confirmados.",
+      "links": [
+        {
+          "label": "História e estrutura - Revista Deguste",
+          "url": "https://revistadeguste.com/noticia/restaurante-gostoso-sabor-e-sucesso-em-neopolis/"
+        },
+        {
+          "label": "Dez anos do restaurante - Revista Deguste",
+          "url": "https://revistadeguste.com/noticia/10-anos-de-gostoso-sabor-uma-historia-de-trabalho-dedicacao-e-muita-comida-boa/"
+        }
+      ]
+    },
+    {
+      "id": "recJvSzb0XaYJQ2Ne",
+      "name": "Pau Brasil Bar e Restaurante",
+      "durationMinutes": [
+        60,
+        90
+      ],
+      "description": "Bar e restaurante em Candelária, com culinária regional, carnes, peixes, camarões e pratos compartilhados.",
+      "specialties": [
+        "Carne de sol na nata",
+        "Carne de sol sertaneja",
+        "Picanha na pedra",
+        "Camarão internacional",
+        "Moqueca de peixe",
+        "Paçoca",
+        "Petiscos"
+      ],
+      "address": "Rua Zumbi, 1900, Candelária, Natal/RN",
+      "phone": "(84) 3206-3067",
+      "hours": "9h-22h15, segundo o site comercial.",
+      "links": [
+        {
+          "label": "Cardápio digital",
+          "url": "https://pau-brasil-bar-e-restaurante.ola.click/"
+        },
+        {
+          "label": "Pratos para quatro pessoas",
+          "url": "https://pau-brasil-bar-e-restaurante.ola.click/quatro-pessoas"
+        },
+        {
+          "label": "Petiscos",
+          "url": "https://pau-brasil-bar-e-restaurante.ola.click/petiscos"
+        }
+      ],
+      "notices": [
+        "Preços de referência do canal OlaClick.",
+        "Outros canais de pedidos podem apresentar valores diferentes.",
+        "Confirme os valores praticados no salão."
+      ],
+      "experience": "Opção para almoços em grupo e refeições informais. O cardápio digital separa pratos individuais e refeições para duas ou quatro pessoas.",
+      "practicalInfo": [
+        "O cardápio digital possui categorias específicas para duas e quatro pessoas.",
+        "Há opções individuais, petiscos, espetos e pratos leves.",
+        "Confirme se os valores do atendimento presencial correspondem aos valores dos pedidos online.",
+        "Consulte os horários de fim de ano."
+      ],
+      "menuItems": [
+        {
+          "name": "Carne de sol na nata",
+          "price": 115.9,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardápio de pedidos online",
+            "url": "https://pau-brasil-bar-e-restaurante.ola.click/quatro-pessoas"
+          },
+          "note": "Referência do cardápio OlaClick. Os valores podem variar entre canais de pedidos e atendimento presencial. Referência informativa; confirme o valor com o estabelecimento.",
+          "serves": 4
+        },
+        {
+          "name": "Carne de sol sertaneja",
+          "price": 117.9,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardápio de pedidos online",
+            "url": "https://pau-brasil-bar-e-restaurante.ola.click/quatro-pessoas"
+          },
+          "note": "Referência do cardápio OlaClick. Os valores podem variar entre canais de pedidos e atendimento presencial. Referência informativa; confirme o valor com o estabelecimento.",
+          "serves": 4
+        },
+        {
+          "name": "Picanha na pedra - 600 g",
+          "price": 145.9,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardápio de pedidos online",
+            "url": "https://pau-brasil-bar-e-restaurante.ola.click/quatro-pessoas"
+          },
+          "note": "Referência do cardápio OlaClick. Os valores podem variar entre canais de pedidos e atendimento presencial. Referência informativa; confirme o valor com o estabelecimento.",
+          "serves": 4
+        },
+        {
+          "name": "Mistão de carnes",
+          "price": 120.9,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardápio de pedidos online",
+            "url": "https://pau-brasil-bar-e-restaurante.ola.click/quatro-pessoas"
+          },
+          "note": "Referência do cardápio OlaClick. Os valores podem variar entre canais de pedidos e atendimento presencial. Referência informativa; confirme o valor com o estabelecimento.",
+          "serves": 4
+        },
+        {
+          "name": "Filé à parmegiana",
+          "price": 117.9,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardápio de pedidos online",
+            "url": "https://pau-brasil-bar-e-restaurante.ola.click/quatro-pessoas"
+          },
+          "note": "Referência do cardápio OlaClick. Os valores podem variar entre canais de pedidos e atendimento presencial. Referência informativa; confirme o valor com o estabelecimento.",
+          "serves": 4
+        },
+        {
+          "name": "Filé ao gorgonzola",
+          "price": 121.9,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardápio de pedidos online",
+            "url": "https://pau-brasil-bar-e-restaurante.ola.click/quatro-pessoas"
+          },
+          "note": "Referência do cardápio OlaClick. Os valores podem variar entre canais de pedidos e atendimento presencial. Referência informativa; confirme o valor com o estabelecimento.",
+          "serves": 4
+        },
+        {
+          "name": "Frango à parmegiana",
+          "price": 109.9,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardápio de pedidos online",
+            "url": "https://pau-brasil-bar-e-restaurante.ola.click/quatro-pessoas"
+          },
+          "note": "Referência do cardápio OlaClick. Os valores podem variar entre canais de pedidos e atendimento presencial. Referência informativa; confirme o valor com o estabelecimento.",
+          "serves": 4
+        },
+        {
+          "name": "Camarão internacional",
+          "price": 127.9,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardápio de pedidos online",
+            "url": "https://pau-brasil-bar-e-restaurante.ola.click/quatro-pessoas"
+          },
+          "note": "Referência do cardápio OlaClick. Os valores podem variar entre canais de pedidos e atendimento presencial. Referência informativa; confirme o valor com o estabelecimento.",
+          "serves": 4
+        },
+        {
+          "name": "Moqueca de peixe",
+          "price": 122.9,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardápio de pedidos online",
+            "url": "https://pau-brasil-bar-e-restaurante.ola.click/quatro-pessoas"
+          },
+          "note": "Referência do cardápio OlaClick. Os valores podem variar entre canais de pedidos e atendimento presencial. Referência informativa; confirme o valor com o estabelecimento.",
+          "serves": 4
+        },
+        {
+          "name": "Peixe ao molho de camarão",
+          "price": 123.9,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardápio de pedidos online",
+            "url": "https://pau-brasil-bar-e-restaurante.ola.click/quatro-pessoas"
+          },
+          "note": "Referência do cardápio OlaClick. Os valores podem variar entre canais de pedidos e atendimento presencial. Referência informativa; confirme o valor com o estabelecimento.",
+          "serves": 4
+        },
+        {
+          "name": "Casquinho de caranguejo",
+          "price": 13.9,
+          "unit": "item",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardápio de pedidos online",
+            "url": "https://pau-brasil-bar-e-restaurante.ola.click/petiscos"
+          },
+          "note": "Referência do cardápio OlaClick. Os valores podem variar entre canais de pedidos e atendimento presencial. Referência informativa; confirme o valor com o estabelecimento."
+        },
+        {
+          "name": "Carne de sol com macaxeira",
+          "price": 55.9,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardápio de pedidos online",
+            "url": "https://pau-brasil-bar-e-restaurante.ola.click/petiscos"
+          },
+          "note": "Referência do cardápio OlaClick. Os valores podem variar entre canais de pedidos e atendimento presencial. Referência informativa; confirme o valor com o estabelecimento."
+        },
+        {
+          "name": "Paçoca grande",
+          "price": 40.9,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardápio de pedidos online",
+            "url": "https://pau-brasil-bar-e-restaurante.ola.click/petiscos"
+          },
+          "note": "Referência do cardápio OlaClick. Os valores podem variar entre canais de pedidos e atendimento presencial. Referência informativa; confirme o valor com o estabelecimento."
+        },
+        {
+          "name": "Camarão ao alho e óleo com fritas",
+          "price": 66.9,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Cardápio de pedidos online",
+            "url": "https://pau-brasil-bar-e-restaurante.ola.click/petiscos"
+          },
+          "note": "Referência do cardápio OlaClick. Os valores podem variar entre canais de pedidos e atendimento presencial. Referência informativa; confirme o valor com o estabelecimento."
+        }
+      ],
+      "budgetBasis": "Os pratos selecionados para quatro pessoas custavam entre R$ 109,90 e R$ 145,90 no cardápio online consultado. Isso equivale a aproximadamente R$ 27,48 a R$ 36,48 por pessoa, considerando apenas o prato principal compartilhado. Bebidas, entradas, sobremesas e adicionais não estão incluídos."
+    },
+    {
+      "id": "recZutC3ChOlJGtEU",
+      "name": "U1000D Tião",
+      "durationMinutes": [
+        60,
+        90
+      ],
+      "description": "Boteco tradicional de Neópolis, especializado em comida regional nordestina e refeições informais.",
+      "specialties": [
+        "Carne de sol sertaneja",
+        "Paçoca com feijão verde",
+        "Arroz de leite",
+        "Macaxeira",
+        "Galinha caipira",
+        "Bisteca suína",
+        "Caldo de chambaril",
+        "Mistão de carnes"
+      ],
+      "address": "Rua Juiz de Fora, 2919, Neópolis, Natal/RN",
+      "phone": "(84) 98883-4689",
+      "notices": [
+        "Referência de preço sem vigência confirmada.",
+        "Confirme funcionamento no período festivo."
+      ],
+      "history": "Criado por Sebastião Geraldo de Souza, natural de Caraúbas, por volta de 2008. Antes de abrir seu próprio estabelecimento, Tião trabalhou durante 15 anos no restaurante Bidoca. A grafia do nome foi inspirada em um bar conhecido durante uma viagem à Bahia. Sua trajetória foi registrada pela Tribuna do Norte em janeiro de 2017.",
+      "experience": "Ambiente de boteco de bairro, com proposta informal e culinária sertaneja. A reportagem de 2017 descreve mesas externas sob mangueiras, próximas à Igreja Cristo Rei.",
+      "practicalInfo": [
+        "Ponto de referência: Igreja Cristo Rei.",
+        "Priorize uma visita no horário do almoço.",
+        "Confirme a disponibilidade de mesas cobertas.",
+        "Consulte o rendimento das porções antes de fazer pedidos para o grupo.",
+        "Os horários divulgados variam entre as fontes."
+      ],
+      "menuItems": [
+        {
+          "name": "Mistão de carnes com bisteca",
+          "price": 77,
+          "unit": "portion",
+          "evidence": "published",
+          "referenceDate": "2026-12-21",
+          "source": {
+            "label": "Telepesquisa",
+            "url": "https://telepesquisa.com/rn/ofertas/d/10485/mistao"
+          },
+          "note": "Carne, frango, linguiça e bisteca. Anúncio sem data de vigência. Confirme preço e rendimento. Referência informativa; confirme o valor com o estabelecimento."
+        }
+      ],
+      "budgetBasis": "O estabelecimento oferece pratos individuais e porções de carnes. O rendimento e os preços atuais devem ser confirmados diretamente com a casa.",
+      "links": [
+        {
+          "label": "História - Tribuna do Norte",
+          "url": "https://tribunadonorte.com.br/fim-de-semana/a-cozinha-honesta-do-u1000dtiao/"
+        },
+        {
+          "label": "Guia gastronômico - ANPEPP 2026",
+          "url": "https://www.simposio2026.anpepp.org.br/conteudo/view?ID_CONTEUDO=580"
+        },
+        {
+          "label": "Referência de preço - Telepesquisa",
+          "url": "https://telepesquisa.com/rn/ofertas/d/10485/mistao"
+        }
+      ]
+    },
+    {
+      "id": "recLE6xHJDIyDb2NT",
+      "name": "Frutos do Mar Restaurante",
+      "durationMinutes": [
+        60,
+        90
+      ],
+      "description": "Restaurante historicamente associado à gastronomia de frutos do mar em Ponta Negra. Sua identidade comercial atual precisa ser confirmada antes da visita.",
+      "notices": [
+        "Identidade comercial atual não confirmada.",
+        "Não planeje a visita sem verificar previamente o funcionamento."
+      ],
+      "experience": "Os registros comerciais anteriores descrevem um restaurante de culinária brasileira com especialidade em peixes e camarões. Não foi possível confirmar se a proposta permanece a mesma.",
+      "specialties": [
+        "Frutos do mar",
+        "Peixes",
+        "Camarões"
+      ],
+      "practicalInfo": [
+        "Há indício de mudança de nome comercial para Seu Bernardo, ainda sem confirmação oficial.",
+        "Confirme nome, endereço e funcionamento antes de incluir a visita na agenda.",
+        "O telefone (84) 3236-3313 consta em diferentes diretórios comerciais, mas sua titularidade atual não foi confirmada."
+      ],
+      "budgetBasis": "Não há referência de preços suficientemente segura para a identidade comercial atual.",
+      "links": [
+        {
+          "label": "Cadastro comercial - Tripadvisor",
+          "url": "https://www.tripadvisor.com.br/Restaurant_Review-g303518-d8228314-Reviews-Restaurante_Frutos_Do_Mar-Natal_State_of_Rio_Grande_do_Norte.html"
+        },
+        {
+          "label": "Cadastro comercial - Restaurant Guru",
+          "url": "https://restaurantguru.com.br/Frutos-do-Mar-Ponta-Negra-Natal"
+        }
+      ]
+    },
+    {
+      "id": "recFoivuaRR7MeP5b",
+      "name": "Mercado Público da Redinha",
+      "durationMinutes": [
+        60,
+        120
+      ],
+      "description": "Mercado público tradicional da zona Norte de Natal, junto à desembocadura do Rio Potengi. É um importante ponto de referência da gastronomia popular potiguar.",
+      "specialties": [
+        "Ginga com tapioca",
+        "Peixe frito",
+        "Caranguejo ao coco",
+        "Frutos do mar",
+        "Petiscos regionais"
+      ],
+      "address": "Rua Francisco Ivo, s/n, Redinha, Natal/RN",
+      "links": [
+        {
+          "label": "Horários oficiais - Prefeitura",
+          "url": "https://natal.rn.gov.br/semsur/mercados-publicos"
+        },
+        {
+          "label": "História, cultura e turismo de Natal",
+          "url": "https://natal.rn.gov.br/media/sempla/Natal_Historia_Cultura_Turismo.pdf#page=66"
+        },
+        {
+          "label": "Situação da concessão - dezembro de 2026",
+          "url": "https://natal.rn.gov.br/news/post2/46235"
+        }
+      ],
+      "notices": [
+        "Preços variam entre comerciantes.",
+        "Confirme funcionamento e horários antes da visita."
+      ],
+      "history": "Construído em 1949, o mercado surgiu ligado à atividade pesqueira da Redinha. Ao longo das décadas, tornou-se um espaço de convivência entre moradores, pescadores e visitantes. A ginga com tapioca consolidou-se como sua principal tradição gastronômica.",
+      "experience": "Gastronomia popular em um espaço coletivo, com diferentes comerciantes e paisagem marcada pelo encontro do Rio Potengi com o mar. A visita combina alimentação, cultura local e passeio pela Redinha.",
+      "hours": "A página oficial da Secretaria Municipal de Serviços Urbanos informa funcionamento diário das 7h às 17h, inclusive feriados. Confirme o horário dos comerciantes.",
+      "practicalInfo": [
+        "A ginga com tapioca combina pequenos peixes fritos com tapioca e representa uma tradição gastronômica local.",
+        "O mercado reúne comerciantes independentes; cardápios e preços podem variar.",
+        "Considere combinar a visita com um passeio pela praia da Redinha.",
+        "A Prefeitura informou em dezembro de 2026 que o processo de consulta sobre a concessão do complexo ainda estava em andamento.",
+        "Confirme quais estabelecimentos estarão funcionando na data escolhida."
+      ],
+      "budgetBasis": "Cada comerciante possui sua própria oferta. Não foi confirmado um preço atual representativo da ginga com tapioca ou das refeições no mercado."
+    },
+    {
+      "id": "recYCHtcIcbdSyGuh",
+      "name": "Peixada do Cumpadre",
+      "durationMinutes": [
+        90,
+        120
+      ],
+      "description": "Restaurante de Candelária especializado em peixes e frutos do mar preparados segundo a tradição litorânea potiguar.",
+      "specialties": [
+        "Peixada ao molho de camarão",
+        "Peixe do Cumpadre",
+        "Cioba inteira",
+        "Moqueca",
+        "Caldo de peixe",
+        "Caranguejo",
+        "Espaguete de frutos do mar"
+      ],
+      "address": "Av. Prudente de Morais, 6767, Candelária, Natal/RN",
+      "phone": "(84) 2010-9222",
+      "hours": "Reportagem de maio de 2022 informa funcionamento de terça a domingo, das 11h30 às 16h. Confirme os horários atuais.",
+      "notices": [
+        "Preços atuais não confirmados.",
+        "Confirme o rendimento dos pratos e os horários."
+      ],
+      "history": "O casal Lidianny Carvalho e João Maria Belmont iniciou o negócio durante os veraneios em Pirangi e transferiu o restaurante para Natal em 2014. Em 2022, a Revista Deguste registrou a administração por João Paulo Belmont, filho do fundador.",
+      "experience": "Cozinha tradicional de frutos do mar, com opções individuais e compartilhadas. Uma reforma documentada em 2022 renovou a decoração do ambiente interno.",
+      "reservation": "Consulte o restaurante sobre disponibilidade de mesas e reservas para grupos.",
+      "practicalInfo": [
+        "A cioba inteira ao molho de camarão, com aproximadamente 1,2 kg, foi apresentada em 2022 como prato para até quatro pessoas.",
+        "O prato acompanha arroz, pirão e salada.",
+        "Consulte a disponibilidade e o peso dos peixes inteiros no dia da visita.",
+        "Telefone alternativo constante no cadastro empresarial: (84) 3342-8900.",
+        "Confirme os horários especiais de fim de ano."
+      ],
+      "budgetBasis": "Para um grupo de quatro pessoas, vale consultar o preço da cioba inteira e comparar com as opções individuais. O rendimento foi documentado em 2022, mas o valor atual e a disponibilidade não foram confirmados.",
+      "links": [
+        {
+          "label": "Cardápio e reforma - Revista Deguste (2022)",
+          "url": "https://revistadeguste.com/noticia/peixada-do-cumpadre-renova-cardapio-apos-reforma/"
+        },
+        {
+          "label": "História - Revista Deguste (2015)",
+          "url": "https://revistadeguste.com/noticia/peixada-do-cumpadre-em-candelaria/"
+        },
+        {
+          "label": "Especialidades - Revista Deguste (2020)",
+          "url": "https://revistadeguste.com/noticia/peixada-do-cumpadre-e-sucesso-em-candelaria/"
+        }
+      ]
+    },
+    {
+      "id": "recTUipP2XyWnpmEe",
+      "name": "Toca do Caranguejo",
+      "durationMinutes": [
+        90,
+        120
+      ],
+      "description": "Restaurante de frutos do mar em Pirangi do Norte, com destaque para o caranguejo.",
+      "specialties": [
+        "Caranguejo",
+        "Frutos do mar"
+      ],
+      "notices": [
+        "Confirme endereço e telefone antes da visita.",
+        "Preços atuais não confirmados."
+      ],
+      "experience": "Uma opção de almoço durante um passeio pelo litoral sul. Diretórios comerciais indicam disponibilidade de mesas ao ar livre.",
+      "address": "Rua Manoel da Costa, 8, Pirangi do Norte, Parnamirim/RN. Endereço comercial a confirmar.",
+      "phone": "(84) 99212-3993",
+      "hours": "Segundo diretório comercial: quarta a domingo, das 10h às 16h. Segunda e terça, fechado. Confirme diretamente com o restaurante.",
+      "practicalInfo": [
+        "Dois diretórios indicam a Rua Manoel da Costa, 8.",
+        "O cadastro empresarial de nome semelhante indica outro endereço em Pirangi. A correspondência entre os registros não foi confirmada.",
+        "Telefone alternativo informado pela Solutudo: (84) 99422-8560.",
+        "Consulte o valor do caranguejo por unidade e se os acompanhamentos são cobrados separadamente.",
+        "Confirme acessibilidade e disponibilidade de mesas antes da visita."
+      ],
+      "budgetBasis": "O gasto depende da quantidade de caranguejos, acompanhamentos e bebidas. Não foi localizado cardápio com preços suficientemente verificados.",
+      "links": [
+        {
+          "label": "Endereço e horários - Restaurant Guru",
+          "url": "https://restaurantguru.com.br/Caranguejos-bar-e-restaurante-Parnamirim-2"
+        },
+        {
+          "label": "Cadastro comercial - Solutudo",
+          "url": "https://www.solutudo.com.br/empresas/rn/parnamirim/restaurantes/toca-do-caranguejo-praia-22897348"
+        }
+      ]
+    },
+    {
+      "id": "recheCWgrDJzrEIAm",
+      "name": "Carcará — Cultura, Cachaça e Comida",
+      "durationMinutes": [
+        90,
+        120
+      ],
+      "description": "Restaurante em Candelária que combina gastronomia regional nordestina, hambúrgueres artesanais e bebidas.",
+      "specialties": [
+        "Hambúrgueres artesanais",
+        "Pratos regionais",
+        "Petiscos",
+        "Cachaças",
+        "Drinks"
+      ],
+      "address": "Rua Engenheiro Luciano Luiz de Barros, 3493, Candelária, Natal/RN",
+      "notices": [
+        "Preços atuais não confirmados.",
+        "Confirme horários e benefícios promocionais."
+      ],
+      "history": "O cadastro empresarial do restaurante no endereço atual registra abertura em dezembro de 2019. Existe registro jornalístico de uma cachaçaria homônima inaugurada em 2012, mas a continuidade entre os estabelecimentos não foi confirmada.",
+      "experience": "Proposta gastronômica que aproxima a cultura sertaneja de refeições informais e hambúrgueres preparados na brasa. Uma alternativa para jantar em Candelária.",
+      "phone": "(84) 3231-0682",
+      "hours": "Segundo cadastro no Waze: segunda a sábado, das 16h às 22h; domingo, das 19h às 22h. Outros diretórios apresentam divergências.",
+      "reservation": "Consulte disponibilidade de mesas diretamente com o estabelecimento.",
+      "practicalInfo": [
+        "O Duo Gourmet anuncia benefício para assinantes na compra de prato principal individual ou hambúrguer, sujeito a regras.",
+        "O benefício possui dias e horários específicos, diferentes do horário geral do restaurante.",
+        "Contato alternativo informado pelo Duo Gourmet: (84) 98143-1409.",
+        "Confirme cardápio, funcionamento e condições promocionais antes da visita."
+      ],
+      "budgetBasis": "O custo depende da escolha entre hambúrgueres, pratos regionais, petiscos e bebidas. Não foram confirmados preços atuais do cardápio.",
+      "links": [
+        {
+          "label": "Cardápio indicado nos cadastros",
+          "url": "https://carcara.menudino.com/"
+        },
+        {
+          "label": "Condições do Duo Gourmet",
+          "url": "https://www.duogourmet.com.br/restaurantes/natal/carcara"
+        },
+        {
+          "label": "Cadastro empresarial",
+          "url": "https://casadosdados.com.br/solucao/cnpj/carcara-restaurante-ltda-35857889000102"
+        },
+        {
+          "label": "Localização e horários",
+          "url": "https://www.waze.com/pt-BR/live-map/directions/br/rn/carcara-cultura%2C-cachaca-e-comida?to=place.ChIJl1rPCddVsgcR5XgWeBJpTL8"
+        }
+      ]
+    },
+    {
+      "id": "recSYsMeChHUqCmIJ",
+      "name": "Restaurante Seridó",
+      "durationMinutes": [
+        45,
+        75
+      ],
+      "description": "Restaurante de comida brasileira no centro histórico de Natal, com refeições na modalidade de buffet por peso.",
+      "specialties": [
+        "Buffet por peso",
+        "Comida brasileira"
+      ],
+      "address": "Rua Vigário Bartolomeu, Cidade Alta, Natal/RN",
+      "phone": "(84) 3201-4933",
+      "notices": [
+        "Preço histórico de julho de 2026.",
+        "Confirme endereço, horário e valor atual."
+      ],
+      "experience": "Alternativa para almoçar durante um roteiro pela Cidade Alta, com flexibilidade para escolher a quantidade de alimentos.",
+      "hours": "Diretórios indicam atendimento diurno. Os horários divergem entre as fontes; confirme diretamente com o restaurante.",
+      "practicalInfo": [
+        "A pesquisa do Procon Natal de julho de 2026 identifica o estabelecimento no número 620.",
+        "Diretórios comerciais indicam o número 605 e o cadastro empresarial indica 623. Confirme a entrada correta antes da visita.",
+        "Pode ser combinado com um passeio pelo centro histórico.",
+        "Consulte o valor atual do buffet e os horários de fim de ano."
+      ],
+      "menuItems": [
+        {
+          "name": "Buffet por peso",
+          "price": 86.0,
+          "unit": "kg",
+          "evidence": "historical",
+          "referenceDate": "2026-07",
+          "source": {
+            "label": "Procon Natal - Pesquisa de julho de 2026",
+            "url": "https://natal.rn.gov.br/publicacoes/pesquisa-procon/arquivo/3445"
+          },
+          "note": "Registro 57 da pesquisa oficial. Valor histórico, sujeito a alterações. Referência histórica; não representa uma cotação atual."
+        }
+      ],
+      "budgetBasis": "Com base no valor histórico de R$ 86/kg, uma refeição de 350 g custaria R$ 30,10; 450 g, R$ 38,70; e 500 g, R$ 43,00. Para quatro pessoas consumindo 450 g cada, o total seria R$ 154,80, sem bebidas ou outros adicionais. Trata-se de simulação, não de cotação atual.",
+      "links": [
+        {
+          "label": "Pesquisa oficial de preços - Procon Natal",
+          "url": "https://natal.rn.gov.br/publicacoes/pesquisa-procon/arquivo/3445"
+        },
+        {
+          "label": "Contato comercial - Guia Fácil",
+          "url": "https://guiafacil.com/site/restaurante-serido/natal/rn/895218"
+        },
+        {
+          "label": "Cadastro empresarial",
+          "url": "https://casadosdados.com.br/solucao/cnpj/restaurante-serido-limitada-49787531000165"
+        }
+      ]
+    }
+  ]
+}

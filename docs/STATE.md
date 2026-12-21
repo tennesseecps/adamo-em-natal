@@ -1369,3 +1369,32 @@ Publication remains deferred until E09.3E.
 
 Next step: E09.3D - cost simulator.
 Publication remains deferred until E09.3E.
+
+## E09.5 - Gastronomy deployment candidate
+
+- Updated: 2026-12-21 17:32:54.
+- E07: live publication and user acceptance completed.
+- E09.4: deep research completed, 18/18 activities,
+  9/9 batches. Original research remains outside Git.
+- Deep research SHA256: A761F67E77B4D8BF25E1C494C248A102FFA5913FA5913144EC976956B4FD9D22.
+- E09.5.1: extended enrichment schema V3 and
+  ActivityGastronomy component implemented.
+- E09.5.2: 18/18 public candidate records processed.
+- Original V3 candidate SHA256: 0C3CB7A506F466B1B5154B24E8AAA555DF28FAE84FAD6E6D9DD8EC920877903C.
+- E09.5.3: production loader enabled; local Vite
+  enrichment middleware removed.
+- Public dataset: frontend/public/data/enrichment.json.
+- Public dataset SHA256: 27F708147DF83EF77F46087C8E6859492EB227C3CB1ACF76F36C6EC12882CE2A.
+- Public dataset: 18 activities and 32 price references.
+- Historical prices and online ordering prices are
+  informational, not current quotations.
+- Source references are included; full independent
+  verification of all editorial claims is not established.
+- Public ratings, review counts, third-party review
+  excerpts and new third-party photographs excluded.
+- Backend, database, authentication and tunnel unchanged.
+- Interactive meal simulator remains deferred.
+- Publication and live acceptance: pending.
+- NEXT: E09.5.4 - verify GitHub Pages deployment,
+  enriched cards, activity details, prices, links
+  and existing collaboration features.
