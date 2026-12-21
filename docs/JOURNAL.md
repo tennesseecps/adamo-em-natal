@@ -593,3 +593,54 @@ Decisoes de implementacao:
 
 Publicacao do frontend solicitada via push para main.
 Propagacao do GitHub Pages ainda a verificar.
+
+## E07.4 - Custos e reservas
+
+Data: 2026-12-21.
+
+### E07.4A - Backend
+
+- Inicio: 11:55:10.
+- Termino: 11:57:02.
+- Duracao: aproximadamente 1min52s.
+- Migracao aditiva e idempotente.
+- Endpoint PATCH /agenda/admin/{item_id}/details.
+- Validacao de custos, quantidade e reservas.
+- Testes isolados: 8/8 aprovados.
+- Producao preservada durante os testes.
+
+### E07.4B - Formulario e cartoes
+
+- Retomada: 13:39:48, apos interrupcao.
+- Build aprovado: 13:41:58.
+- Formulario administrativo independente do agendamento.
+- Exibicao de detalhes nos cartoes da agenda.
+- Lint sem erros ou avisos.
+
+### E07.4C - Painel financeiro
+
+- Execucao: 13:42:45 a 13:42:46.
+- Terceira aba integrada.
+- Consolidacao das atividades confirmadas.
+- Lint e build aprovados.
+
+### E07.4D - Validacao e publicacao
+
+- Backend publicado: 13:43:14 a 13:43:20.
+- Health local e publico: HTTP 200.
+- Endpoint administrativo sem autenticacao: HTTP 401.
+- Migracao real e integridade aprovadas.
+- Aceitacao visual: 8/8 confirmados pelo usuario.
+- Limpeza exclusiva do registro ficticio TESTE-E074.
+- Oito atividades confirmadas preservadas.
+- Backups preventivo e final realizados.
+- Documentacao consolidada: 2026-12-21 13:52:06.
+- Confirmacao da publicacao frontend permanece pendente.
+
+### Aprendizados
+
+- Usar stdin para scripts Python executados pelo PowerShell 5.1.
+- Preservar distincao entre custo gratuito e desconhecido.
+- Manter edicao financeira separada do agendamento.
+- Nao calcular media individual global sem participacao nominal.
+- Separar interrupcoes do tempo efetivo de engenharia.

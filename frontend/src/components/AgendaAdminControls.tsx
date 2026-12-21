@@ -5,11 +5,12 @@ interface Props {
   item: AgendaItem
   busy: boolean
   onEdit: () => void
+  onDetails: () => void
   onAction: (action: AdminAgendaAction) => void
 }
 
 export function AgendaAdminControls({
-  item, busy, onEdit, onAction,
+  item, busy, onEdit, onDetails, onAction,
 }: Props) {
   const actions: {
     action: AdminAgendaAction
@@ -66,6 +67,16 @@ export function AgendaAdminControls({
               : item.day && item.period
                 ? 'Remanejar'
                 : 'Agendar'}
+          </Button>
+        )}
+
+        {editable && (
+          <Button
+            variant="secondary"
+            disabled={busy}
+            onClick={onDetails}
+          >
+            Editar detalhes
           </Button>
         )}
 

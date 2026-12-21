@@ -2,7 +2,7 @@ from datetime import date
 from typing import Literal
 
 from fastapi import APIRouter, Depends, HTTPException
-from pydantic import BaseModel, Field, field_validator
+from pydantic import BaseModel, Field, field_validator, model_validator
 
 from app.auth import current_user, require_admin
 from app.collaboration import database, validate_activity
@@ -431,5 +431,116 @@ def admin_action(
 
         if request.action == "confirm":
             reject_alternatives(conn, item)
+
+        return agenda_row(conn, item_id)
+
+
+CostType = Literal[
+    "individual", "collective", "free", "unknown"
+]
+
+ReservationStatus = Literal[
+    "none", "pending", "booked", "unknown"
+]
+
+
+class AgendaDetailsRequest(BaseModel):
+    cost_type: CostType = "unknown"
+
+    estimated_cost_cents: int | None = Field(
+        default=None,
+        ge=0,
+        le=100000000,
+        strict=True,
+    )
+
+    participant_count: int = Field(
+        default=4,
+        ge=1,
+        le=100,
+        strict=True,
+    )
+
+    reservation_status: ReservationStatus = "unknown"
+
+    reservation_contact: str | None = Field(
+        default=None,
+        max_length=1000,
+    )
+
+    address: str | None = Field(
+        default=None,
+        max_length=500,
+    )
+
+    notes: str | None = Field(
+        default=None,
+        max_length=2000,
+    )
+
+    @field_validator("reservation_contact", "address", "notes")
+    @classmethod
+    def clean_optional_text(cls, value):
+        if value is None:
+            return None
+        return value.strip() or None
+
+    @model_validator(mode="after")
+    def validate_cost(self):
+        if self.cost_type in ("individual", "collective"):
+            if self.estimated_cost_cents is None:
+                raise ValueError("Estimated cost is required")
+
+        elif self.cost_type == "free":
+            if self.estimated_cost_cents not in (None, 0):
+                raise ValueError("Free activity must have zero cost")
+
+            self.estimated_cost_cents = 0
+
+        elif self.estimated_cost_cents is not None:
+            raise ValueError("Unknown cost must be null")
+
+        return self
+
+
+@router.patch("/admin/{item_id}/details")
+def admin_update_details(
+    item_id: int,
+    request: AgendaDetailsRequest,
+    user=Depends(require_admin),
+):
+    with database() as conn:
+        conn.execute("BEGIN IMMEDIATE")
+
+        item = agenda_row(conn, item_id)
+
+        if item["status"] not in ("proposed", "confirmed"):
+            raise HTTPException(
+                409, "Reopen item before editing details"
+            )
+
+        conn.execute(
+            """
+            UPDATE agenda SET
+                cost_type = ?,
+                estimated_cost_cents = ?,
+                participant_count = ?,
+                reservation_status = ?,
+                reservation_contact = ?,
+                address = ?,
+                notes = ?
+            WHERE id = ?
+            """,
+            (
+                request.cost_type,
+                request.estimated_cost_cents,
+                request.participant_count,
+                request.reservation_status,
+                request.reservation_contact,
+                request.address,
+                request.notes,
+                item_id,
+            ),
+        )
 
         return agenda_row(conn, item_id)

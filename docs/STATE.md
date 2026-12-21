@@ -1209,3 +1209,34 @@ Frontend preparado para publicacao via GitHub Pages.
 Confirmar propagacao do deploy antes de encerrar a publicacao.
 
 Proxima etapa: definir com o usuario as prioridades restantes.
+
+## E07.4 - Custos e reservas
+
+- Estado: implementacao concluida; publicacao frontend pendente de confirmacao.
+- Atualizacao: 2026-12-21 13:52:06.
+- Administrador pode editar custos, reservas, endereco, contato e observacoes.
+- Participantes podem consultar os detalhes.
+- Custos individuais, coletivos, gratuitos ou desconhecidos.
+- Valores armazenados em centavos.
+- Quantidade variavel de participantes por atividade, inicialmente quatro.
+- Total individual multiplicado pela quantidade de participantes.
+- Total coletivo registrado diretamente.
+- Custo desconhecido nao equivale a zero.
+- Reservas: dispensada, pendente, realizada ou a verificar.
+- Terceira aba da agenda: Custos e reservas.
+- Consolidacao exclusiva das atividades confirmadas, inclusive sem agendamento.
+- Resumo financeiro, custos por categoria e atividade, reservas pendentes e a verificar.
+- Atividades personalizadas agrupadas em categoria propria.
+- Sem media individual global, pagamentos ou divisao nominal de despesas.
+- Sem novas dependencias, tabelas ou servicos.
+- Backend publicado e migracao real validada.
+- Testes funcionais isolados: 8/8 aprovados.
+- Testes de aceitacao: 8/8 aprovados pelo usuario.
+- Lint e build aprovados.
+- Registro ficticio TESTE-E074 ausente apos limpeza.
+- Oito atividades confirmadas preservadas.
+- Integridade SQLite e chaves estrangeiras verificadas.
+- Cloudflare Tunnel preservado.
+- Publicacao dos controles administrativos E07.3 confirmada anteriormente pelo usuario.
+- Proximo passo imediato: E07.4D.4, confirmar frontend publico.
+- Depois: encerrar E07 e definir prioridades de E08.

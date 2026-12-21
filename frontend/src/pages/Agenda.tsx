@@ -16,6 +16,8 @@ import type { RankingItem } from '../lib/ranking'
 import { routeHref } from '../lib/navigation'
 import { AgendaProposalDialog } from '../components/AgendaProposal'
 import { AgendaAdminControls } from '../components/AgendaAdminControls'
+import { AgendaFinance } from '../components/AgendaFinance'
+import { AgendaDetailsDialog, AgendaDetailsSummary } from '../components/AgendaDetailsDialog'
 import {
   Button,
   Card,
@@ -24,7 +26,7 @@ import {
   Tag,
 } from '../components/ui'
 
-type Mode = 'planning' | 'official'
+type Mode = 'planning' | 'official' | 'finance'
 
 type Editor =
   | { type: 'new'; day?: string }
@@ -87,6 +89,7 @@ function AgendaContent({
 
   const [mode, setMode] = useState<Mode>('planning')
   const [editor, setEditor] = useState<Editor | null>(null)
+  const [detailsItem, setDetailsItem] = useState<AgendaItem | null>(null)
   const [ranking, setRanking] = useState<RankingItem[]>([])
   const [rankingError, setRankingError] = useState(false)
   const [revision, setRevision] = useState(0)
@@ -189,6 +192,11 @@ function AgendaContent({
           setFeedback('')
           setEditor({ type: 'edit', item })
         }}
+        onDetails={() => {
+          setFailure('')
+          setFeedback('')
+          setDetailsItem(item)
+        }}
         onAction={action => void administer(item, action)}
       />
     )
@@ -234,11 +242,12 @@ function AgendaContent({
         <div
           role="group"
           aria-label="Visualizacao da agenda"
-          className="grid grid-cols-2 gap-1 rounded-xl bg-sand/70 p-1"
+          className="grid grid-cols-3 gap-1 rounded-xl bg-sand/70 p-1"
         >
           {([
             { value: 'planning', label: 'Planejamento' },
             { value: 'official', label: 'Agenda oficial' },
+            { value: 'finance', label: 'Custos e reservas' },
           ] as const).map(option => (
             <button
               key={option.value}
@@ -274,7 +283,9 @@ function AgendaContent({
         <p className="text-sm text-muted">
           {mode === 'planning'
             ? 'Veja as propostas do grupo e as atividades confirmadas.'
-            : 'Veja somente as atividades confirmadas.'}
+            : mode === 'official'
+              ? 'Veja somente as atividades confirmadas.'
+              : 'Consulte os custos e as reservas das atividades confirmadas.'}
         </p>
 
         <div className="flex flex-wrap gap-2">
@@ -320,6 +331,19 @@ function AgendaContent({
         </Card>
       ) : (
         <>
+          {mode === 'finance' ? (
+            <AgendaFinance
+              items={items}
+              catalog={catalog}
+              isAdmin={isAdmin}
+              onEdit={item => {
+                setFailure('')
+                setFeedback('')
+                setDetailsItem(item)
+              }}
+            />
+          ) : (
+            <>
           {visible.length === 0 && (
             <EmptyState
               title={mode === 'official'
@@ -387,6 +411,7 @@ function AgendaContent({
                       {item.notes}
                     </p>
                   )}
+                  <AgendaDetailsSummary item={item} />
                   {adminControls(item)}
                 </Card>
               ))}
@@ -427,7 +452,8 @@ function AgendaContent({
                     <p className="text-xs text-muted">
                       {item.day ?? 'Data a definir'}
                     </p>
-                    {adminControls(item)}
+                    <AgendaDetailsSummary item={item} />
+                  {adminControls(item)}
                   </Card>
                 ))}
               </div>
@@ -599,7 +625,8 @@ function AgendaContent({
                                 </div>
                               )
                             )}
-                            {adminControls(item)}
+                            <AgendaDetailsSummary item={item} />
+                  {adminControls(item)}
                           </Card>
                         )
                       })}
@@ -609,7 +636,18 @@ function AgendaContent({
               </section>
             )
           })}
+            </>
+          )}
         </>
+      )}
+
+      {detailsItem && isAdmin && (
+        <AgendaDetailsDialog
+          key={detailsItem.id}
+          item={detailsItem}
+          onClose={() => setDetailsItem(null)}
+          onSaved={() => setFeedback('Detalhes salvos.')}
+        />
       )}
 
       {editor?.type === 'new' && (

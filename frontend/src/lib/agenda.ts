@@ -47,7 +47,11 @@ export interface AgendaItem extends Omit<AgendaInput, 'day' | 'period'> {
   created_at: string
   end_time: string | null
   estimated_cost_cents: number | null
-  reservation_status: string | null
+  reservation_status: ReservationStatus | null
+  cost_type: CostType
+  participant_count: number
+  reservation_contact: string | null
+  address: string | null
 }
 
 export function loadAgenda(token: string, signal?: AbortSignal) {
@@ -122,6 +126,69 @@ export function changeAgendaStatus(
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ action }),
+    },
+  )
+}
+
+
+export type CostType =
+  'individual' | 'collective' | 'free' | 'unknown'
+
+export type ReservationStatus =
+  'none' | 'pending' | 'booked' | 'unknown'
+
+export interface AgendaDetailsInput {
+  cost_type: CostType
+  estimated_cost_cents: number | null
+  participant_count: number
+  reservation_status: ReservationStatus
+  reservation_contact: string | null
+  address: string | null
+  notes: string | null
+}
+
+export const reservationLabels: Record<ReservationStatus, string> = {
+  none: 'Dispensada',
+  pending: 'Pendente',
+  booked: 'Realizada',
+  unknown: 'A verificar',
+}
+
+export function activityTotal(item: AgendaItem): number | null {
+  if (item.cost_type === 'free') return 0
+
+  if (
+    item.cost_type !== 'individual' &&
+    item.cost_type !== 'collective'
+  ) return null
+
+  if (item.estimated_cost_cents == null) return null
+
+  return item.estimated_cost_cents *
+    (item.cost_type === 'individual'
+      ? item.participant_count ?? 4
+      : 1)
+}
+
+export function formatMoney(cents: number): string {
+  return new Intl.NumberFormat('pt-BR', {
+    style: 'currency',
+    currency: 'BRL',
+  }).format(cents / 100)
+}
+
+export function saveAgendaDetails(
+  token: string,
+  id: number,
+  input: AgendaDetailsInput,
+) {
+  return authenticatedRequest<AgendaItem>(
+    token,
+    `/agenda/admin/${id}/details`,
+    {
+      method: 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(input),
     },
   )
 }

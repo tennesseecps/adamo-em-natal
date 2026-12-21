@@ -146,12 +146,49 @@ def migrate_agenda(conn):
         conn.rollback()
         raise
 
+def migrate_agenda_details(conn):
+    additions = {
+        "cost_type": (
+            "TEXT NOT NULL DEFAULT 'unknown' "
+            "CHECK(cost_type IN "
+            "('individual', 'collective', 'free', 'unknown'))"
+        ),
+        "participant_count": (
+            "INTEGER NOT NULL DEFAULT 4 "
+            "CHECK(participant_count BETWEEN 1 AND 100)"
+        ),
+        "reservation_contact": "TEXT",
+        "address": "TEXT",
+    }
+
+    conn.execute("BEGIN IMMEDIATE")
+
+    try:
+        columns = {
+            row["name"]
+            for row in conn.execute("PRAGMA table_info(agenda)")
+        }
+
+        for name, definition in additions.items():
+            if name not in columns:
+                conn.execute(
+                    f"ALTER TABLE agenda ADD COLUMN {name} {definition}"
+                )
+
+        conn.commit()
+
+    except Exception:
+        conn.rollback()
+        raise
+
+
 def initialize():
     conn = connect()
     try:
         conn.execute("PRAGMA journal_mode = WAL")
         conn.executescript(SCHEMA)
         migrate_agenda(conn)
+        migrate_agenda_details(conn)
         conn.commit()
     finally:
         conn.close()
