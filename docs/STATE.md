@@ -394,7 +394,7 @@ Ainda nao implementados:
 - Sem novas dependencias ou infraestrutura editorial.
 
 - E04.2A: enriquecimento textual de 14 praias e 3 trilhas.
-- Cobertura editorial textual acumulada: 51/182.
+- Cobertura editorial textual acumulada: 76/182.
 - Fotografias pendentes para E04.3.
 - Precos, avaliacoes, coordenadas e duracoes ainda nao confirmados.
 - Trilhas: percursos e dificuldades requerem confirmacao local.
@@ -416,6 +416,15 @@ Ainda nao implementados:
 - Algumas modalidades possuem apenas uma fonte especifica; confirmacao complementar pendente.
 - Disponibilidade, precos e requisitos individuais devem ser confirmados antes da contratacao.
 
+- E04.2D: enriquecimento de 13 passeios terrestres e 12 nauticos.
+- Restricoes sazonais de circulacao nas praias consideradas.
+- Portarias Detran/Idema registradas nas referencias.
+- Ofertas comerciais diferenciadas de propostas de roteiro.
+- Quadriciclo ate Carcara e passeios especificos em Barra do Cunhau requerem confirmacao comercial.
+- Programacao de forro independente do Auto do Potengi nao confirmada.
+- Disponibilidade, precos e autorizacoes dos trajetos devem ser confirmados antes da contratacao.
+- Formato compacto de entrada CSV delimitado adotado sem alterar o schema JSON.
+
 ## 11. Proximo passo
 
-E04.2D - Buggy, quadriciclo, barco e catamara: 25 atividades.
+E04.2E - Gastronomia e noite de danca: 22 atividades.

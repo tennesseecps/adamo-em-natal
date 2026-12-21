@@ -4251,8 +4251,8 @@
                            "name":  "Auto do Potengi",
                            "category":  "Barco ou catamarã",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Espetáculo musical realizado a bordo de um catamarã no estuário do Potengi. A apresentação combina referências à história de Natal, música e contemplação da paisagem fluvial. O operador anuncia embarque pela praia da Redinha e uma experiência cultural que se estende pelo entardecer.",
+                           "location":  "Redinha, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4268,15 +4268,41 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Teatro musical",
+                                                                "História de Natal",
+                                                                "Catamarã"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme a programação de fim de ano",
+                                                                   "O embarque pode envolver contato com a água",
+                                                                   "Verifique a acessibilidade"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Parrachos Praia Clube - Auto do Potengi",
+                                                                    "url":  "https://reservasrn.parrachos.com.br/passeio/auto-do-potengi",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Duo Gourmet - Auto do Potengi",
+                                                                    "url":  "https://www.duogourmet.com.br/experiencias/natal/auto-do-potengi-catamara",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recbF5IyfVLI9WtlQ",
                            "name":  "Barra do Cunhaú com barco e transporte",
                            "category":  "Barco ou catamarã",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de passeio de dia inteiro que combina deslocamento terrestre até Barra do Cunhaú e navegação pela região costeira. A paisagem reúne ambientes fluviais, praias e áreas de vegetação. O formato exato do passeio embarcado e a inclusão de transporte desde Natal precisam ser confirmados com um operador.",
+                           "location":  "Barra do Cunhaú, Canguaretama, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4292,15 +4318,40 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Praia e rio",
+                                                                "Passeio combinado",
+                                                                "Litoral sul"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme se existe pacote com transporte e barco",
+                                                                   "Verifique embarque e maré"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Abrace Pipa - Quadriciclo até Barra do Cunhaú",
+                                                                    "url":  "https://abracepipa.com.br/passeio/passeio-de-quadriciclo/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Compass Pipa - Passeios terrestres e náuticos",
+                                                                    "url":  "https://www.compasspipa.com.br/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rechyDbv71wFYWJOY",
                            "name":  "City tour histórico + barco no Potengi",
                            "category":  "Barco ou catamarã",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Sugestão de programação que reúne visitas terrestres ao patrimônio histórico de Natal e um passeio embarcado pelo Potengi. A navegação complementa a experiência urbana ao apresentar referências da cidade a partir do rio. As duas atividades podem ser contratadas separadamente, conforme os horários disponíveis.",
+                           "location":  "Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4316,15 +4367,40 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Patrimônio urbano",
+                                                                "Navegação fluvial",
+                                                                "Programação cultural"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Não é um pacote integrado confirmado",
+                                                                   "Organize as visitas conforme o embarque"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Parrachos Praia Clube - Auto do Potengi",
+                                                                    "url":  "https://reservasrn.parrachos.com.br/passeio/auto-do-potengi",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Duo Gourmet - Auto do Potengi",
+                                                                    "url":  "https://www.duogourmet.com.br/experiencias/natal/auto-do-potengi-catamara",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recUCFMzjrfsZYJ9U",
                            "name":  "Entardecer na Lagoa de Guaraíras",
                            "category":  "Barco ou catamarã",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Passeio embarcado pelo sistema lagunar de Guaraíras, com possibilidade de contemplar o entardecer sobre a água. Existem ofertas comerciais que associam navegação, gastronomia e paradas recreativas. A composição da experiência varia conforme a embarcação e o serviço contratado.",
+                           "location":  "Tibau do Sul e Senador Georgino Avelino, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4340,15 +4416,35 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Entardecer embarcado",
+                                                                "Paisagem estuarina",
+                                                                "Gastronomia opcional"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme ponto de embarque e serviços incluídos",
+                                                                   "Verifique as condições de navegação"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Compass Pipa - Passeios terrestres e náuticos",
+                                                                    "url":  "https://www.compasspipa.com.br/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recVWbyHJagZDK95s",
                            "name":  "Forró a bordo no Potengi",
                            "category":  "Barco ou catamarã",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Experiência de lazer que associa música regional e navegação pelo estuário. O Auto do Potengi inclui momentos de forró em sua programação cultural, constituindo uma possibilidade para quem deseja aproveitar a música durante um passeio de barco. Uma saída dedicada exclusivamente ao forró não foi confirmada.",
+                           "location":  "Rio Potengi, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4364,15 +4460,40 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Música regional",
+                                                                "Navegação",
+                                                                "Entardecer"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme a programação musical",
+                                                                   "Não presuma que seja um evento independente do Auto do Potengi"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Parrachos Praia Clube - Auto do Potengi",
+                                                                    "url":  "https://reservasrn.parrachos.com.br/passeio/auto-do-potengi",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Duo Gourmet - Auto do Potengi",
+                                                                    "url":  "https://www.duogourmet.com.br/experiencias/natal/auto-do-potengi-catamara",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recyLDfXhhWT9mSLq",
                            "name":  "Galinhos com barco e transporte",
                            "category":  "Barco ou catamarã",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Excursão que combina viagem terrestre desde Natal e navegação pela região salineira de Galinhos. Operadores anunciam visitas à vila, paisagens da península e paradas recreativas nas proximidades de Galos. É uma atividade que normalmente ocupa grande parte do dia devido ao deslocamento.",
+                           "location":  "Galinhos e Galos, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4388,15 +4509,46 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Costa Branca",
+                                                                "Paisagem salineira",
+                                                                "Passeio de barco"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Reserve um dia inteiro",
+                                                                   "Confirme dias de saída e transporte",
+                                                                   "Verifique quais serviços são cobrados separadamente"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Marazul Receptivo - Galinhos com barco",
+                                                                    "url":  "https://marazulreceptivo.com.br/passeios/galinhos/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Natal Blue - Galinhos com barco",
+                                                                    "url":  "https://natalblue.com.br/passeio/galinhos-com-barco",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Natal Mar - Galinhos com barco",
+                                                                    "url":  "https://natalmar.com.br/passeio/praia-de-galinhos-com-barco",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recnU8KKEbOMHvvIr",
                            "name":  "Passeio ecológico em Barra do Cunhaú",
                            "category":  "Barco ou catamarã",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de conhecer os ambientes naturais da região de Barra do Cunhaú, marcada pelo encontro entre paisagens fluviais e costeiras. A navegação contemplativa pode ser combinada com observação da vegetação e descanso à beira da água. O itinerário ecológico específico ainda precisa ser confirmado com prestadores locais.",
+                           "location":  "Barra do Cunhaú, Canguaretama, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4412,15 +4564,40 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Paisagem fluvial",
+                                                                "Natureza costeira",
+                                                                "Contemplação"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme a existência de passeio ecológico embarcado",
+                                                                   "Evite perturbar a fauna"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Compass Pipa - Passeios terrestres e náuticos",
+                                                                    "url":  "https://www.compasspipa.com.br/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Abrace Pipa - Quadriciclo até Barra do Cunhaú",
+                                                                    "url":  "https://abracepipa.com.br/passeio/passeio-de-quadriciclo/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recLnK33GBrC9Mj1F",
                            "name":  "Pôr do sol no Rio Potengi",
                            "category":  "Barco ou catamarã",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Navegação pelo estuário durante o final da tarde, permitindo observar o horizonte e a paisagem urbana de Natal a partir da água. O passeio pode assumir formato contemplativo ou incluir apresentações culturais, como ocorre no Auto do Potengi. A experiência depende das condições meteorológicas e da programação do operador.",
+                           "location":  "Rio Potengi, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4436,15 +4613,40 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Pôr do sol",
+                                                                "Vista fluvial",
+                                                                "Catamarã"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme se a saída é contemplativa ou cultural",
+                                                                   "Verifique o embarque e o horário"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Parrachos Praia Clube - Auto do Potengi",
+                                                                    "url":  "https://reservasrn.parrachos.com.br/passeio/auto-do-potengi",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Duo Gourmet - Auto do Potengi",
+                                                                    "url":  "https://www.duogourmet.com.br/experiencias/natal/auto-do-potengi-catamara",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recR2YkH7fXWIIjik",
                            "name":  "Roteiro interior litorâneo",
                            "category":  "Barco ou catamarã",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta autoral para explorar a transição entre as paisagens do interior potiguar e a Costa Branca. Uma excursão a Galinhos pode servir como eixo do roteiro, combinando deslocamento por municípios do interior e navegação na região costeira. O percurso oferece uma alternativa aos passeios próximos de Natal.",
+                           "location":  "Galinhos e região, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4460,15 +4662,40 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Interior potiguar",
+                                                                "Costa Branca",
+                                                                "Navegação"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Não é um pacote com esse nome confirmado",
+                                                                   "Planeje um dia inteiro"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Marazul Receptivo - Galinhos com barco",
+                                                                    "url":  "https://marazulreceptivo.com.br/passeios/galinhos/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Natal Blue - Galinhos com barco",
+                                                                    "url":  "https://natalblue.com.br/passeio/galinhos-com-barco",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rece1GfWfwUu6zOxY",
                            "name":  "Roteiro Natal histórico",
                            "category":  "Barco ou catamarã",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta autoral de combinar a memória urbana de Natal com a perspectiva oferecida pela navegação no Potengi. O passeio cultural Auto do Potengi pode complementar visitas terrestres ao centro histórico. A programação deve respeitar os horários dos monumentos e do embarque.",
+                           "location":  "Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4484,15 +4711,40 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "História urbana",
+                                                                "Patrimônio",
+                                                                "Cultura a bordo"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Não é um pacote integrado confirmado",
+                                                                   "Verifique separadamente os horários das atrações"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Parrachos Praia Clube - Auto do Potengi",
+                                                                    "url":  "https://reservasrn.parrachos.com.br/passeio/auto-do-potengi",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Duo Gourmet - Auto do Potengi",
+                                                                    "url":  "https://www.duogourmet.com.br/experiencias/natal/auto-do-potengi-catamara",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recmIYiVln09fBNCl",
                            "name":  "Roteiro natureza e gastronomia",
                            "category":  "Barco ou catamarã",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de programação centrada na paisagem de Guaraíras e na gastronomia regional. Há operadores que oferecem navegação com alimentação a bordo, permitindo combinar as duas experiências. Também é possível organizar o passeio náutico e a refeição como atividades independentes.",
+                           "location":  "Tibau do Sul, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4508,15 +4760,35 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Gastronomia",
+                                                                "Sistema lagunar",
+                                                                "Navegação"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme cardápio e serviços incluídos",
+                                                                   "Não presuma que o roteiro completo seja um pacote"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Compass Pipa - Passeios terrestres e náuticos",
+                                                                    "url":  "https://www.compasspipa.com.br/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec4NjmizB5PgNQoD",
                            "name":  "Roteiro Pipa e entardecer",
                            "category":  "Barco ou catamarã",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Sugestão de dedicar parte do dia às praias e à vila de Pipa, encerrando a programação com navegação ou contemplação do entardecer em Guaraíras. Existem passeios de lancha na região de Pipa e ofertas gastronômicas embarcadas em Tibau do Sul, que podem ser escolhidos conforme o interesse do grupo.",
+                           "location":  "Pipa e Tibau do Sul, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4532,15 +4804,35 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Praias de Pipa",
+                                                                "Guaraíras",
+                                                                "Entardecer"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Não é um pacote integrado confirmado",
+                                                                   "Reserve tempo para deslocamento até o embarque"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Compass Pipa - Passeios terrestres e náuticos",
+                                                                    "url":  "https://www.compasspipa.com.br/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recR1nn5rvxbRAF1S",
                            "name":  "Circuito das lagoas do litoral sul",
                            "category":  "Buggy e quadriciclo",
                            "subcategory":  "Buggy",
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Passeio de buggy voltado à descoberta das lagoas e paisagens arenosas do litoral sul. Há ofertas que incluem a Lagoa do Carcará como destino, combinando deslocamento terrestre e paradas recreativas. A seleção de lagoas e os caminhos utilizados variam conforme o operador e as autorizações ambientais.",
+                           "location":  "Nísia Floresta e região, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4556,15 +4848,40 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Lagoas",
+                                                                "Buggy",
+                                                                "Paradas recreativas"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme as lagoas incluídas",
+                                                                   "Exija trajetos autorizados e condutor credenciado"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Compass Pipa - Passeios terrestres e náuticos",
+                                                                    "url":  "https://www.compasspipa.com.br/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN - Portaria Conjunta Detran/Idema 01/2022",
+                                                                    "url":  "https://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220106/753786.htm",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recoBHCx9awtmPDaj",
                            "name":  "Dunas fixas de Genipabu",
                            "category":  "Buggy e quadriciclo",
                            "subcategory":  "Buggy",
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Passeio de buggy em áreas autorizadas do complexo de dunas de Jenipabu, com possibilidade de observar a lagoa e a paisagem marítima. Operadores anunciam circuitos concentrados nesse setor, que podem ocupar menos tempo do que um roteiro completo pelo litoral norte.",
+                           "location":  "APA de Jenipabu, Extremoz, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4580,15 +4897,45 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Dunas fixas",
+                                                                "Mirantes",
+                                                                "Circuito localizado"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Contrate bugueiro credenciado",
+                                                                   "Confirme os setores autorizados"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Rota Buggy - Litoral Norte com Genipabu",
+                                                                    "url":  "https://www.rotabuggy.com.br/destinos/litoral-norte-do-rn-com-genipabu",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Passeios com Kadmo - Roteiros de buggy",
+                                                                    "url":  "https://passeiosnatal.com/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN - Portaria Conjunta Detran/Idema 01/2022",
+                                                                    "url":  "https://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220106/753786.htm",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recGDTzzxx9tQaygZ",
                            "name":  "Dunas móveis de Genipabu",
                            "category":  "Buggy e quadriciclo",
                            "subcategory":  "Buggy",
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Passeio de buggy voltado às paisagens arenosas e aos setores de dunas móveis anunciados por operadores locais. Pode ser contratado como extensão de outros circuitos, dependendo da empresa. A experiência deve ocorrer exclusivamente em áreas permitidas, com condução profissional e respeito aos limites ambientais.",
+                           "location":  "Região de Genipabu, Extremoz, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4604,15 +4951,41 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Dunas móveis",
+                                                                "Passeio de aventura",
+                                                                "Fotografia"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme a localização exata do parque",
+                                                                   "Verifique taxas e autorização ambiental",
+                                                                   "Evite manobras inseguras"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Passeios com Kadmo - Roteiros de buggy",
+                                                                    "url":  "https://passeiosnatal.com/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN - Portaria Conjunta Detran/Idema 01/2022",
+                                                                    "url":  "https://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220106/753786.htm",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec7AsIlMlKQREWGM",
                            "name":  "Litoral norte + dunas móveis",
                            "category":  "Buggy e quadriciclo",
                            "subcategory":  "Buggy",
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Circuito ampliado de buggy que reúne praias, lagoas e uma etapa dedicada às dunas móveis. A programação pode incluir Genipabu, Pitangui e Jacumã, conforme o percurso contratado. A extensão às dunas móveis deve ser confirmada, pois alguns operadores tratam essa etapa como serviço adicional.",
+                           "location":  "Extremoz e Ceará-Mirim, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4628,15 +5001,45 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Praias e lagoas",
+                                                                "Dunas móveis",
+                                                                "Circuito ampliado"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme quais parques de dunas estão incluídos",
+                                                                   "Verifique taxas extras e credenciamento"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Desbravando Natal - Buggy no litoral norte",
+                                                                    "url":  "https://desbravandonatal.com.br/passeios/buggy-litoral-norte-com-genipabu/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Passeios com Kadmo - Roteiros de buggy",
+                                                                    "url":  "https://passeiosnatal.com/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN - Portaria Conjunta Detran/Idema 01/2022",
+                                                                    "url":  "https://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220106/753786.htm",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recWQeOm5SOJcgjf5",
                            "name":  "Litoral norte tradicional",
                            "category":  "Buggy e quadriciclo",
                            "subcategory":  "Buggy",
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Passeio de buggy por destinos tradicionais do litoral norte potiguar. Operadores anunciam roteiros que combinam Genipabu, Pitangui, Jacumã e outras praias da região, com paradas para contemplação e lazer. Travessias, atrações recreativas e alimentação podem envolver cobranças separadas.",
+                           "location":  "Extremoz e Ceará-Mirim, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4652,15 +5055,51 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Genipabu",
+                                                                "Pitangui e Jacumã",
+                                                                "Circuito de praias"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o roteiro completo",
+                                                                   "Verifique taxas de travessia e atrações",
+                                                                   "Contrate condutor credenciado"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Rota Buggy - Litoral Norte com Genipabu",
+                                                                    "url":  "https://www.rotabuggy.com.br/destinos/litoral-norte-do-rn-com-genipabu",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Desbravando Natal - Buggy no litoral norte",
+                                                                    "url":  "https://desbravandonatal.com.br/passeios/buggy-litoral-norte-com-genipabu/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Natal e Pipa - Buggy em Genipabu",
+                                                                    "url":  "https://natalpipa.com.br/passeio/passeio-de-buggy-em-natal-genipabu",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN - Portaria Conjunta Detran/Idema 01/2022",
+                                                                    "url":  "https://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220106/753786.htm",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recbaUwTiAXmiP0pW",
                            "name":  "Litoral sul até Pipa",
                            "category":  "Buggy e quadriciclo",
                            "subcategory":  "Buggy",
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Passeio de buggy que percorre destinos do litoral sul até a região de Pipa. A programação anunciada por operadores pode combinar mirantes, paisagens costeiras e paradas em atrativos naturais. Durante a temporada de reprodução das tartarugas, o trajeto precisa respeitar as restrições de circulação nas praias.",
+                           "location":  "Natal a Tibau do Sul, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4676,15 +5115,40 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Litoral sul",
+                                                                "Pipa",
+                                                                "Mirantes"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme um percurso autorizado para dezembro e janeiro",
+                                                                   "Verifique travessias e duração"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Passeios com Kadmo - Roteiros de buggy",
+                                                                    "url":  "https://passeiosnatal.com/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN - Portaria Conjunta Detran/Idema 01/2022",
+                                                                    "url":  "https://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220106/753786.htm",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recDrzJEYBBSZXQpF",
                            "name":  "Lagoa do Carcará",
                            "category":  "Buggy e quadriciclo",
                            "subcategory":  "Quadriciclo",
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de passeio de quadriciclo com a Lagoa do Carcará como destino recreativo. A região possui circuitos motorizados anunciados para diferentes tipos de veículos. Foi localizada oferta de buggy para Carcará, mas o circuito específico de quadriciclo até essa lagoa ainda requer confirmação comercial e ambiental.",
+                           "location":  "Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4700,15 +5164,46 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Lagoa de água doce",
+                                                                "Trilhas autorizadas",
+                                                                "Aventura terrestre"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme a oferta específica de quadriciclo",
+                                                                   "Verifique a autorização do percurso",
+                                                                   "Use equipamentos de proteção"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Compass Pipa - Passeios terrestres e náuticos",
+                                                                    "url":  "https://www.compasspipa.com.br/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Detran RN - Regulamentação dos quadriciclos",
+                                                                    "url":  "https://gaia.idema.rn.gov.br/servicos/dunas/mapas/portaria.pdf",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN - Portaria Conjunta Detran/Idema 01/2022",
+                                                                    "url":  "https://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220106/753786.htm",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec3ATvAvfqVRW7sk",
                            "name":  "Pipa, Barra do Cunhaú",
                            "category":  "Buggy e quadriciclo",
                            "subcategory":  "Quadriciclo",
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Circuito de quadriciclo que parte de Pipa e segue em direção a Barra do Cunhaú, passando por paisagens rurais e costeiras. Operadores anunciam versões ampliadas com mirantes e paradas em Sibaúma. A circulação deve respeitar as áreas permitidas e as restrições sazonais de proteção das praias.",
+                           "location":  "Tibau do Sul e Canguaretama, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4724,15 +5219,51 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Mirantes",
+                                                                "Sibaúma",
+                                                                "Circuito ampliado"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme habilitação e equipamentos",
+                                                                   "Exija trajeto autorizado",
+                                                                   "Verifique restrições de temporada"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Abrace Pipa - Quadriciclo até Barra do Cunhaú",
+                                                                    "url":  "https://abracepipa.com.br/passeio/passeio-de-quadriciclo/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Sol Trip - Quadriciclo em Pipa",
+                                                                    "url":  "https://soltrip.com.br/passeio-de-quadriciclo-praia-da-pipa/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Detran RN - Regulamentação dos quadriciclos",
+                                                                    "url":  "https://gaia.idema.rn.gov.br/servicos/dunas/mapas/portaria.pdf",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN - Portaria Conjunta Detran/Idema 01/2022",
+                                                                    "url":  "https://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220106/753786.htm",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recu9pFkRLoPeYTyb",
                            "name":  "Pipa, Cacimbinhas e pôr do sol",
                            "category":  "Buggy e quadriciclo",
                            "subcategory":  "Quadriciclo",
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de passeio de quadriciclo voltado à paisagem do setor norte de Pipa. Há roteiros anunciados que passam pela região de Cacimbinhas e seguem em direção a Guaraíras e Malembá. A possibilidade de encerrar o percurso no entardecer depende do horário contratado e das condições de acesso.",
+                           "location":  "Pipa e Tibau do Sul, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4748,15 +5279,45 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Cacimbinhas",
+                                                                "Paisagem costeira",
+                                                                "Entardecer"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme uma saída compatível com o pôr do sol",
+                                                                   "Verifique o trajeto autorizado"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Pipa Speed - Rotas de quadriciclo",
+                                                                    "url":  "https://pipaspeed.com.br/rotas/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Detran RN - Regulamentação dos quadriciclos",
+                                                                    "url":  "https://gaia.idema.rn.gov.br/servicos/dunas/mapas/portaria.pdf",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN - Portaria Conjunta Detran/Idema 01/2022",
+                                                                    "url":  "https://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220106/753786.htm",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recBPhhAKKWzdjjqF",
                            "name":  "Pipa, Chapadão e Sibaúma",
                            "category":  "Buggy e quadriciclo",
                            "subcategory":  "Quadriciclo",
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Circuito de quadriciclo por mirantes e paisagens costeiras entre Pipa e Sibaúma. Diversos operadores anunciam uma versão mais curta desse roteiro, com paradas contemplativas e possibilidade de banho conforme as condições locais. O percurso efetivo deve respeitar as normas de circulação e a proteção das falésias.",
+                           "location":  "Tibau do Sul, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4772,15 +5333,56 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Chapadão",
+                                                                "Mirantes",
+                                                                "Sibaúma"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Não circule em faixas de praia proibidas",
+                                                                   "Confirme habilitação e equipamentos",
+                                                                   "Mantenha distância das bordas das falésias"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Sol Trip - Quadriciclo em Pipa",
+                                                                    "url":  "https://soltrip.com.br/passeio-de-quadriciclo-praia-da-pipa/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Quadri Pipa Adventure - Rotas de quadriciclo",
+                                                                    "url":  "https://www.quadripipa.com.br/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Pipa Passeios - Quadriciclo",
+                                                                    "url":  "https://pipapasseios.com/produto/quadriciclo/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN - Portaria Conjunta Detran/Idema 01/2022",
+                                                                    "url":  "https://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220106/753786.htm",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Detran RN - Regulamentação dos quadriciclos",
+                                                                    "url":  "https://gaia.idema.rn.gov.br/servicos/dunas/mapas/portaria.pdf",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "receS8FlNkScPqqvp",
                            "name":  "Pipa, Dunas de Malembá",
                            "category":  "Buggy e quadriciclo",
                            "subcategory":  "Quadriciclo",
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Passeio de quadriciclo anunciado em direção ao setor norte de Pipa, com travessia de Guaraíras e visita à região de dunas de Malembá. O roteiro combina paisagens estuarinas e arenosas. A travessia e a circulação motorizada dependem das condições operacionais e das autorizações aplicáveis.",
+                           "location":  "Tibau do Sul e região de Malembá, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4796,15 +5398,46 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Guaraíras",
+                                                                "Dunas de Malembá",
+                                                                "Travessia"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o percurso permitido na temporada",
+                                                                   "Verifique condições da balsa",
+                                                                   "Não aceite circulação em praias interditadas"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Pipa Speed - Rotas de quadriciclo",
+                                                                    "url":  "https://pipaspeed.com.br/rotas/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN - Portaria Conjunta Detran/Idema 01/2022",
+                                                                    "url":  "https://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220106/753786.htm",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Detran RN - Regulamentação dos quadriciclos",
+                                                                    "url":  "https://gaia.idema.rn.gov.br/servicos/dunas/mapas/portaria.pdf",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recdbK5iOtsuqRyIK",
                            "name":  "Pirangi, quatro lagoas",
                            "category":  "Buggy e quadriciclo",
                            "subcategory":  "Quadriciclo",
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Circuito ampliado de quadriciclo com saída da região de Pirangi. A Costa Potiguar anuncia uma versão que inclui Alcaçuz, Amarela, Juventude e Lagoa do Peixe, percorrendo caminhos rurais em grupo acompanhado. A atividade combina condução recreativa e paradas nas lagoas.",
+                           "location":  "Pirangi e Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4820,15 +5453,46 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Quatro lagoas",
+                                                                "Comboio guiado",
+                                                                "Circuito ampliado"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme requisitos de habilitação",
+                                                                   "Verifique seguro e equipamentos",
+                                                                   "Utilize somente caminhos autorizados"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Costa Potiguar - Quadriciclo nível II",
+                                                                    "url":  "https://costapotiguar.com.br/quadriculo-nivel-ii",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Detran RN - Regulamentação dos quadriciclos",
+                                                                    "url":  "https://gaia.idema.rn.gov.br/servicos/dunas/mapas/portaria.pdf",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN - Portaria Conjunta Detran/Idema 01/2022",
+                                                                    "url":  "https://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220106/753786.htm",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recImXXcIaqWS1kQL",
                            "name":  "Pirangi, três lagoas",
                            "category":  "Buggy e quadriciclo",
                            "subcategory":  "Quadriciclo",
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Passeio de quadriciclo em grupo acompanhado por guia, percorrendo estradas rurais e vilarejos do litoral sul. Operadores anunciam circuitos com as lagoas de Alcaçuz, Amarela e Juventude. A versão de três lagoas oferece uma alternativa mais curta ao circuito ampliado de quatro lagoas.",
+                           "location":  "Pirangi e Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4844,7 +5508,48 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Três lagoas",
+                                                                "Comboio guiado",
+                                                                "Circuito rural"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme habilitação e treinamento inicial",
+                                                                   "Verifique seguro e equipamentos",
+                                                                   "Respeite os trajetos autorizados"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Costa Potiguar - Quadriciclo nível I",
+                                                                    "url":  "https://costapotiguar.com.br/quadriciclo-nivel-i-pirangi",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Passeio de Buggy Natal - Quadriciclo Adventure",
+                                                                    "url":  "https://passeiodebuggy.com.br/passeio/quadriciclo-adventure/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Natal Mares - Quadriciclo em Pirangi",
+                                                                    "url":  "https://natalmares.com.br/quadriciclo-em-pirangi",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Detran RN - Regulamentação dos quadriciclos",
+                                                                    "url":  "https://gaia.idema.rn.gov.br/servicos/dunas/mapas/portaria.pdf",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN - Portaria Conjunta Detran/Idema 01/2022",
+                                                                    "url":  "https://diariooficial.rn.gov.br/dei/dorn3/documentos/00000001/20220106/753786.htm",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec81IfkUDNRr4tZV",

@@ -223,3 +223,20 @@
 - SHA256 atual: C9DC7E6E311234B13F248807BAE7B37AFB1DE321767691C1882F24A6725A2C8F
 - Cobertura editorial textual acumulada: 51/182.
 - Proximo passo: E04.2D.
+
+## E04.2D - Passeios terrestres e nauticos
+
+- Pesquisa editorial realizada em 2026-12-21.
+- 6 passeios de buggy, 7 de quadriciclo e 12 nauticos enriquecidos.
+- Descricoes, localizacoes, destaques e dicas praticas.
+- Referencias comerciais e normas oficiais de circulacao.
+- Restricoes ambientais sazonais explicitadas.
+- Ofertas nao confirmadas apresentadas com ressalvas.
+- Atividades com fonte unica: 3.
+- 157 atividades fora do lote preservadas.
+- Fotografias reservadas para E04.3.
+- Lint e build aprovados.
+- SHA256 anterior: C9DC7E6E311234B13F248807BAE7B37AFB1DE321767691C1882F24A6725A2C8F
+- SHA256 atual: DECE56213238FA36D488BFD07F679FC0D67BBF305758E2226E82DF310907127F
+- Cobertura editorial textual acumulada: 76/182.
+- Proximo passo: E04.2E.
