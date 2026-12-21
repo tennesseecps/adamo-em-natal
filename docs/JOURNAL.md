@@ -1,0 +1,21 @@
+# Adamo em Natal - Journal
+
+## 2026-12-21 | E01.1
+
+- Git 2.52.0 e GitHub CLI 2.89.0 verificados.
+- Autenticacao GitHub confirmada: tennesseecps.
+- Repositorio publico adamo-em-natal criado.
+- Clone local em E:\git\adamo-em-natal.
+- Branch main publicada.
+- Commit inicial: 00dd6c1.
+- Working tree limpa.
+- Mensagens stderr do Git nao representaram falhas.
+
+## 2026-12-21 | E01.2
+
+- Estrutura inicial de diretorios criada.
+- Regras de exclusao e normalizacao Git definidas.
+- STATE.md e JOURNAL.md inicializados.
+- Arquitetura, roadmap e regras de trabalho persistidos.
+- Regra imperativa PowerShell incorporada.
+- Proximo passo: E01.3 - inicializar frontend.

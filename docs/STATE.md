@@ -1,0 +1,282 @@
+# Adamo em Natal - Estado do projeto
+
+## 1. Identificacao
+
+- Projeto: Adamo em Natal - Verao 2026/2027.
+- Repositorio: https://github.com/tennesseecps/adamo-em-natal
+- Branch unica: main.
+- Diretorio local: E:\git\adamo-em-natal
+- Visibilidade do repositorio: publica.
+- Desenvolvedor: unico.
+- Natureza: projeto pessoal de curta duracao.
+
+## 2. Objetivo
+
+Criar um guia turistico responsivo, mobile-first,
+para apresentar experiencias turisticas em Natal
+e arredores e organizar colaborativamente a visita.
+
+Periodo da visita: 29/12/2026 a 08/01/2027.
+Dias completos de atividades: 30/12 a 07/01.
+
+Inventario inicial:
+- 15 categorias pesquisadas.
+- 182 opcoes especificas.
+- 8 atividades previamente decididas.
+
+## 3. Fonte dos dados turisticos
+
+Airtable:
+- Base: Visita do Adamo - 2026/2027.
+- Base ID: appWu40pogfBTz367.
+- Tabela: Programacao.
+- Table ID: tblpG98SG7d2HT6gv.
+
+O Airtable e a fonte inicial do catalogo e da agenda.
+Nao utilizar Airtable para persistencia de engenharia.
+
+O catalogo publico pode ser exportado para JSON.
+Informacoes privadas nao devem entrar no repositorio
+publico nem nos arquivos estaticos publicados.
+
+## 4. Arquitetura
+
+- Frontend: React, Vite e TypeScript.
+- Estilizacao: Tailwind CSS.
+- Hospedagem frontend: GitHub Pages.
+- Backend: Python e FastAPI.
+- Banco colaborativo: SQLite.
+- Execucao backend: Docker Compose.
+- Hospedagem backend: maquina local.
+- Acesso externo: Cloudflare Named Tunnel existente.
+- Deploy frontend: GitHub Actions.
+- Deploy backend: PowerShell e Docker Compose.
+
+Manter uma unica aplicacao backend.
+Nao introduzir infraestrutura adicional sem necessidade.
+
+O catalogo publico deve continuar acessivel quando
+o backend local estiver indisponivel.
+
+## 5. Ferramentas e responsabilidades
+
+- ChatGPT Instant: desenvolvimento assistido.
+- Conector GitHub: exclusivamente leitura.
+- PowerShell: criacao, alteracao e execucao de arquivos.
+- Git CLI: versionamento, commit e push.
+- GitHub CLI: administracao do repositorio.
+- VS Code: edicao e inspecao manual.
+- Docker Compose: operacao do backend.
+- GitHub Actions: publicacao automatizada.
+
+Nao utilizar o conector GitHub para escrever arquivos,
+realizar commits ou modificar o repositorio.
+
+## 6. Regras obrigatorias de trabalho
+
+### 6.1. Simplicidade
+
+Projeto pessoal, de um unico desenvolvedor.
+
+- Trabalhar exclusivamente na branch main.
+- Priorizar entregas funcionais.
+- Evitar gates e aprovacoes intermediarias.
+- Nao criar checkpoints documentais independentes.
+- Nao gerar relatorios extensos sem necessidade.
+- Nao criar estruturas adicionais de governanca.
+- Nao introduzir microservicos ou Kubernetes.
+- Realizar testes proporcionais a cada alteracao.
+- Corrigir problemas concretos, sem antecipar
+  complexidade desnecessaria.
+
+### 6.2. PowerShell - regra imperativa
+
+Todo comando PowerShell entregue ao desenvolvedor deve:
+
+1. Estar integralmente dentro de um bloco & { ... }.
+2. Possuir tratamento de excecoes.
+3. Capturar a saida dos comandos executados.
+4. Registrar tanto sucesso quanto falha.
+5. Exibir o resultado completo no terminal.
+6. Copiar automaticamente o resultado para a area
+   de transferencia, inclusive quando houver falha.
+7. Verificar LASTEXITCODE de executaveis externos.
+8. Nao interpretar automaticamente stderr como falha.
+9. Nao expor tokens, senhas ou outros segredos.
+
+Utilizar try, catch e finally.
+A copia para o clipboard deve ocorrer no finally.
+
+Evitar entregar comandos avulsos fora desse padrao.
+
+### 6.3. Persistencia de engenharia
+
+A fonte unica da verdade e o repositorio GitHub.
+
+Arquivos canonicos:
+- docs/STATE.md: estado vigente, regras e roadmap.
+- docs/JOURNAL.md: historico cronologico resumido.
+
+Atualizar ambos junto aos commits de implementacao,
+quando houver mudanca relevante de estado.
+
+Preservar as entradas anteriores do JOURNAL.
+
+Nao duplicar logs, codigo ou historico do Git.
+Nao persistir estado de engenharia em Airtable,
+memoria do ChatGPT ou outros sistemas como fonte oficial.
+
+### 6.4. Retomada de trabalho
+
+Ao iniciar nova conversa:
+1. Ler docs/STATE.md pelo conector GitHub.
+2. Identificar estado atual e proximo passo.
+3. Consultar apenas os arquivos relevantes.
+4. Ler JOURNAL.md somente quando necessario.
+
+Nao reler integralmente o repositorio a cada interacao.
+
+### 6.5. Fluxo de desenvolvimento
+
+Definir funcionalidade -> gerar implementacao ->
+executar localmente -> testar -> corrigir se necessario ->
+atualizar estado -> commit -> push -> deploy.
+
+Agrupar operacoes sempre que isso reduzir trabalho.
+
+### 6.6. Seguranca minima
+
+- Credenciais exclusivamente fora do repositorio.
+- Autenticacao para dados privados e operacoes de escrita.
+- CORS restrito ao frontend autorizado.
+- SQLite em armazenamento persistente.
+- Backup simples dos dados colaborativos.
+- Fotografias com direitos de uso adequados.
+
+Nao criar uma frente independente de seguranca.
+Incorporar os cuidados ao desenvolvimento.
+
+## 7. Roadmap
+
+### E01 - Inicializacao
+
+- [x] E01.1 Criar repositorio e clone local.
+- [x] E01.2 Criar estrutura e documentacao.
+- [ ] E01.3 Inicializar frontend.
+- [ ] E01.4 Configurar GitHub Actions e Pages.
+- [ ] E01.5 Realizar primeiro deploy.
+
+### E02 - Dados e Airtable
+
+- [ ] Importar inventario turistico.
+- [ ] Estruturar categorias e atributos.
+- [ ] Exportar catalogo publico.
+- [ ] Criar mecanismo simples de sincronizacao.
+- [ ] Identificar lacunas de informacao.
+
+### E03 - Frontend e experiencia visual
+
+- [ ] Definir identidade visual.
+- [ ] Criar interface mobile-first.
+- [ ] Implementar pagina inicial e navegacao.
+- [ ] Implementar catalogo, pesquisa e filtros.
+- [ ] Criar paginas individuais das experiencias.
+
+### E04 - Enriquecimento editorial
+
+- [ ] Fotografias.
+- [ ] Descricoes e comentarios editoriais.
+- [ ] Avaliacoes com fontes.
+- [ ] Links oficiais e complementares.
+- [ ] Mapas e localizacao.
+- [ ] Destaques editoriais.
+
+### E05 - Backend e infraestrutura
+
+- [ ] API FastAPI.
+- [ ] SQLite e persistencia.
+- [ ] Docker Compose.
+- [ ] Cloudflare Named Tunnel.
+- [ ] Autenticacao simples.
+- [ ] Integracao frontend/backend.
+
+### E06 - Colaboracao
+
+- [ ] Identificacao dos participantes.
+- [ ] Votos e preferencias.
+- [ ] Favoritos.
+- [ ] Comentarios por experiencia.
+- [ ] Ranking de interesses comuns.
+
+### E07 - Programacao da viagem
+
+- [ ] Agenda diaria.
+- [ ] Distribuicao das atividades decididas.
+- [ ] Propostas colaborativas.
+- [ ] Controle de orcamento.
+- [ ] Controle de reservas.
+- [ ] Interface administrativa.
+
+### E08 - Refinamentos opcionais
+
+- [ ] Sugestoes de roteiros geograficos.
+- [ ] Previsao meteorologica.
+- [ ] Consulta de mares.
+- [ ] Notificacoes.
+- [ ] Album compartilhado.
+- [ ] Diario da viagem.
+
+## 8. Marcos de entrega
+
+- MVP 1: E01-E03 - guia turistico publicado.
+- MVP 2: E04 - enriquecimento editorial.
+- MVP 3: E05-E06 - plataforma colaborativa.
+- MVP 4: E07 - planejamento completo.
+- E08: evolucao opcional.
+
+As etapas nao sao gates rigidos.
+Priorizar a disponibilizacao rapida do catalogo,
+da agenda e das funcionalidades de votacao.
+
+Nao bloquear a colaboracao pelo enriquecimento
+editorial integral das 182 opcoes.
+
+## 9. Scripts previstos
+
+- scripts/dev.ps1: iniciar ambiente local.
+- scripts/deploy.ps1: publicar alteracoes.
+- scripts/sync.ps1: sincronizar catalogo.
+- scripts/backup.ps1: backup do SQLite.
+
+Criar esses scripts somente quando forem necessarios.
+
+## 10. Estado atual
+
+Data: 2026-12-21.
+
+- E01.1 concluida.
+- Repositorio publico criado.
+- Clone local realizado.
+- Branch main publicada.
+- Commit inicial: 00dd6c1.
+- E01.2: estrutura e documentacao inicializadas
+  pelo commit que introduz este documento.
+
+Ainda nao implementados:
+- Frontend.
+- Backend.
+- Banco de dados.
+- Sincronizacao Airtable.
+- GitHub Pages.
+- Configuracao do tunnel para esta aplicacao.
+
+## 11. Proximo passo
+
+E01.3 - Inicializar frontend React + Vite +
+TypeScript + Tailwind CSS.
+
+Verificar Node.js e npm e inicializar o frontend
+com uma pagina provisoria funcional.
+
+Prosseguir para E01.4 e E01.5 sem burocracia
+intermediaria desnecessaria.
