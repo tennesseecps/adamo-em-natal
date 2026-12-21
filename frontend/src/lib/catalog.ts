@@ -5,6 +5,8 @@ export interface PhotoCredit {
   licenseUrl?: string
   sourceUrl: string
   alt?: string
+  modifications?: string
+  credit?: string
 }
 
 export interface EditorialRating {

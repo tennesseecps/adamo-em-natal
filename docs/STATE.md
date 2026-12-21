@@ -490,15 +490,49 @@ Ainda nao implementados:
 - E04.2 encerrada quanto a cobertura textual.
 - Validacao editorial complementar permanece prevista em E04.4 e E04.5.
 
+### E04.3A - Piloto fotografico concluido
+
+Status: CONCLUIDO E APROVADO.
+
+- Catalogo preservado: 182 atividades e 15 categorias.
+- Cobertura fotografica: 14/14 praias; 14/182 atividades.
+- 14 arquivos WebP locais; 1150082 bytes no total.
+- Autoria, licencas e fontes revalidadas na aplicacao.
+- Creditos e modificacoes apresentados no frontend.
+- Pipeline Python reutilizavel em scripts/enrich-photos.py.
+- Consultas progressivas, categorias Wikimedia Commons,
+  backoff, cache e diagnostico de filtros.
+- Classificador de relevancia geografica integrado.
+- Selecao editorial visual obrigatoria antes da aplicacao.
+- Cartoes integralmente clicaveis em lista e grade,
+  preservando links externos e navegacao por teclado.
+- Validacao fotografica, lint, build e conferencia
+  funcional aprovados.
+
+Limitacoes:
+
+- Confianca geografica automatica nao equivale a
+  confirmacao visual da localidade.
+- Coordenadas dos atrativos nao estavam disponiveis
+  para a comparacao GPS no piloto.
+- Genipabu possui autoria presumida nos metadados.
+- Pitangui foi selecionada editorialmente entre
+  candidatos de confianca media.
+- Controles interativos futuros devem permanecer
+  acima da camada do link expandido dos cartoes.
+
+
 ## 11. Proximo passo
 
-E04.3 - Fotografias autorizadas e creditadas.
+E04.3B - Enriquecimento fotografico das outras
+65 atividades prioritarias.
 
-- Priorizar 79 atividades de praia, gastronomia, lagoa, atividades aquaticas, buggy e por do sol.
-- Utilizar fotografias locais em frontend/public/images/activities/.
-- Preferir WebP, ate 960 px e aproximadamente 80 a 150 KB.
-- Registrar autoria, licenca e URL de origem.
-- Reutilizar imagens somente quando representarem corretamente o atrativo.
-- Nao utilizar imagens sem autorizacao ou licenca verificavel.
-- Manter fallback visual para atividades sem fotografia.
-- Nao bloquear E05 pela ausencia de cobertura fotografica integral.
+Reutilizar o pipeline validado na E04.3A.
+Executar descoberta, revisao editorial, aplicacao,
+validacao e consolidacao em lotes controlados.
+Nao aplicar fotografias sem aprovacao editorial.
+Preservar as 14 fotografias ja incorporadas.
+
+E04.3C: atividades complementares.
+E04.3D: validacao fotografica consolidada.
+A cobertura integral nao bloqueia a E05.

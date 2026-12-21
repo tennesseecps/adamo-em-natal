@@ -387,8 +387,8 @@ export function Explore({
               key={activity.id}
               className={
                 filters.view === 'grid'
-                  ? 'flex min-w-0 flex-col gap-3 p-3 md:p-4'
-                  : 'flex min-w-0 items-start gap-4 p-4'
+                  ? 'relative isolate cursor-pointer transition-colors hover:border-turquoise hover:bg-sand/30 focus-within:ring-2 focus-within:ring-turquoise flex min-w-0 flex-col gap-3 p-3 md:p-4'
+                  : 'relative isolate cursor-pointer transition-colors hover:border-turquoise hover:bg-sand/30 focus-within:ring-2 focus-within:ring-turquoise flex min-w-0 items-start gap-4 p-4'
               }
             >
               <ActivityMedia
@@ -397,8 +397,8 @@ export function Explore({
                 compact
                 className={
                   filters.view === 'grid'
-                    ? 'aspect-[16/10] w-full'
-                    : 'h-16 w-20 shrink-0'
+                    ? 'aspect-[16/10] w-full [&_a]:relative [&_a]:z-20'
+                    : 'h-16 w-20 shrink-0 [&_a]:relative [&_a]:z-20'
                 }
               />
 
@@ -409,7 +409,7 @@ export function Explore({
                       ...filters,
                       activityId: activity.id,
                     })}
-                    className="hover:underline"
+                    className="hover:underline after:absolute after:inset-0 after:z-10 after:rounded-2xl after:content-['']"
                   >
                     {activity.name}
                   </a>
@@ -440,7 +440,7 @@ export function Explore({
                     activityId: activity.id,
                   })}
                   aria-label={`Ver detalhes de ${activity.name}`}
-                  className="inline-flex min-h-11 items-center text-xs font-semibold text-petroleum hover:underline"
+                  className="relative z-20 inline-flex min-h-11 items-center text-xs font-semibold text-petroleum hover:underline"
                 >
                   Ver detalhes →
                 </a>
