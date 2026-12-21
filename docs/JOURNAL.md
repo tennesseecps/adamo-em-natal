@@ -174,3 +174,19 @@
 - Nenhuma informacao turistica adicionada nesta etapa.
 - Nenhuma dependencia adicional.
 - Proximo passo: E04.2, primeiro lote de pesquisa.
+
+## E04.2A - Praias e trilhas
+
+- Pesquisa editorial realizada em 2026-12-21.
+- 14 praias e 3 trilhas enriquecidas.
+- Descricoes autorais, localizacoes, destaques e dicas praticas.
+- Referencias registradas individualmente no catalogo.
+- Fontes oficiais e guias turisticos consultados.
+- Dados nao confirmados permaneceram nulos.
+- Fotografias reservadas para E04.3.
+- 165 atividades fora do lote preservadas.
+- Lint sem avisos e sem erros; build aprovado.
+- SHA256 anterior: 54062051DD79298A1AD04B944FA59CB7A271ABE18A41DE2C0D9DE1F99E63BE99
+- SHA256 atual: 11C4CF7063CAD737C5DC3FAD42DBF4CC2CAA0CB22A9065ED9B2F545E6F4E513A
+- Cobertura editorial textual acumulada: 17/182.
+- Proximo passo: validacao visual e E04.2B.

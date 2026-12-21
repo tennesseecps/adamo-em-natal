@@ -23,8 +23,8 @@
                            "name":  "Búzios",
                            "category":  "Praia",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Praia do litoral sul potiguar, conhecida pelo ambiente de mar aberto e pela presença de surfistas. É uma alternativa para quem prefere observar as ondas, caminhar pela orla e conhecer diferentes paisagens costeiras. Pode integrar um roteiro pela Rota do Sol, combinando a visita com outras praias de Nísia Floresta.",
+                           "location":  "Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -39,15 +39,44 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Mar aberto",
+                                                                "Surfe",
+                                                                "Circuito do litoral sul"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Avalie as condições do mar antes de entrar na água."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura de Nísia Floresta — Praias",
+                                                                    "url":  "https://nisiafloresta.rn.gov.br/praias-2/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Governo do RN — PDITS Costa das Dunas",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=148",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Guia de turismo — Litoral Sul do RN",
+                                                                    "url":  "https://bahia.ws/guia-de-turismo-do-litoral-sul-do-rio-grande-do-norte/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recQHvuW1j9dCbDGL",
                            "name":  "Camurupim",
                            "category":  "Praia",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Uma extensa formação de recifes caracteriza a paisagem de Camurupim e favorece a formação de piscinas naturais conforme o nível da maré. É uma opção interessante para um passeio contemplativo e para quem procura trechos de água mais protegidos das ondas. O cenário muda consideravelmente ao longo do dia.",
+                           "location":  "Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -62,15 +91,40 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Piscinas naturais",
+                                                                "Recifes",
+                                                                "Paisagem dependente da maré"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte a tábua de marés antes da visita.",
+                                                                   "Evite pisar nos recifes."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura de Nísia Floresta — Praias",
+                                                                    "url":  "https://nisiafloresta.rn.gov.br/praias-2/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Governo do RN — PDITS Costa das Dunas",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=148",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recfnGuR0r9DLk9f0",
                            "name":  "Cotovelo",
                            "category":  "Praia",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Situada ao sul de Natal, Cotovelo é uma praia que combina paisagem litorânea e acesso pelo corredor turístico da Rota do Sol. As falésias fazem parte do cenário costeiro da região. É uma alternativa para conhecer o litoral de Parnamirim sem precisar seguir até os destinos mais distantes do litoral sul.",
+                           "location":  "Parnamirim, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -85,15 +139,44 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Paisagem costeira",
+                                                                "Falésias",
+                                                                "Proximidade de Natal"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Mantenha distância das bordas e bases de falésias."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Viagem e Turismo — Praias de Natal e arredores",
+                                                                    "url":  "https://viagemeturismo.abril.com.br/brasil/9-praias-para-conhecer-em-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura do Natal — Mapas temáticos",
+                                                                    "url":  "https://natal.rn.gov.br/media/sempla/Mapas_Tematicos.pdf#page=59",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Guia de turismo — Litoral Sul do RN",
+                                                                    "url":  "https://bahia.ws/guia-de-turismo-do-litoral-sul-do-rio-grande-do-norte/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recg2dSAU83BuRe7P",
                            "name":  "Genipabu",
                            "category":  "Praia",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Um dos destinos mais conhecidos do litoral norte, Genipabu reúne praia e grandes dunas em uma paisagem característica do Rio Grande do Norte. A visita pode ser combinada com passeios de buggy autorizados e paradas para contemplação. É uma boa oportunidade para conhecer a transição entre os ambientes de areia e o litoral.",
+                           "location":  "Extremoz, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -108,15 +191,44 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Dunas",
+                                                                "Paisagem costeira",
+                                                                "Passeios de buggy"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Respeite as áreas protegidas e contrate operadores autorizados."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Maracajaú Turismo — Arredores de Maracajaú",
+                                                                    "url":  "https://www.maracajauturismo.com/arredores-de-maracajau",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Governo do RN — PDITS Costa das Dunas",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=148",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Governo do RN — PDITS Costa das Dunas, lagoas",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=159",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec98wjZDSMI8yET8",
                            "name":  "Jacumã",
                            "category":  "Praia",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Praia do litoral norte inserida em uma região que reúne ambientes marinhos, dunas e lagoas. A Lagoa de Jacumã é um atrativo distinto da praia e costuma integrar roteiros turísticos pela região. A combinação permite organizar um passeio com momentos de contemplação do litoral e atividades recreativas opcionais.",
+                           "location":  "Ceará-Mirim, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -131,15 +243,44 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Praia do litoral norte",
+                                                                "Lagoa nas proximidades",
+                                                                "Circuito de dunas"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme separadamente o acesso e a operação das atrações da lagoa."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Governo do RN — PDITS Costa das Dunas",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=148",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Governo do RN — PDITS Costa das Dunas, lagoas",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=159",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Maracajaú Turismo — Arredores de Maracajaú",
+                                                                    "url":  "https://www.maracajauturismo.com/arredores-de-maracajau",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recfvxRi0Vo9iSe9M",
                            "name":  "Maracajaú",
                            "category":  "Praia",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Destino conhecido pelos parrachos, formações recifais marinhas visitadas em passeios embarcados. Além de aproveitar a praia, é possível planejar atividades de observação da vida marinha em áreas autorizadas. Os recifes integram uma unidade de conservação estadual, com regras específicas para visitação e proteção dos ecossistemas.",
+                           "location":  "Maxaranguape, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -154,15 +295,45 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Parrachos",
+                                                                "Mergulho recreativo",
+                                                                "Biodiversidade marinha"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme maré, disponibilidade e autorização do operador.",
+                                                                   "Não toque nem retire organismos marinhos."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Idema — Monitoramento da visitação nos recifes de corais",
+                                                                    "url":  "https://www.idema.rn.gov.br/materia/idema-realiza-monitoramento-piloto-da-visitacao-turistica-na-area-de-protecao-ambiental-dos-recifes-de-corais/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN — Regulamentação da visitação nos parrachos",
+                                                                    "url":  "https://webdisk.diariooficial.rn.gov.br/Jornal/12019-02-07.pdf#page=10",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Viaje na Viagem — Parrachos do RN",
+                                                                    "url":  "https://www.viajenaviagem.com/destino/natal/parrachos/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec481prWHfCZnwok",
                            "name":  "Perobas / Rio do Fogo",
                            "category":  "Praia",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "A região reúne destinos costeiros associados a passeios para recifes e piscinas naturais em alto-mar. A visita oferece oportunidades de contemplação da paisagem e observação da vida marinha, conforme as condições ambientais. Perobas e Rio do Fogo não são a mesma praia: o local de embarque deve ser confirmado ao escolher o passeio.",
+                           "location":  "Touros e Rio do Fogo, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -177,15 +348,45 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Piscinas naturais",
+                                                                "Passeios embarcados",
+                                                                "Recifes protegidos"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o ponto exato de embarque.",
+                                                                   "Verifique as condições de maré e as regras de visitação."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Idema — Monitoramento da visitação nos recifes de corais",
+                                                                    "url":  "https://www.idema.rn.gov.br/materia/idema-realiza-monitoramento-piloto-da-visitacao-turistica-na-area-de-protecao-ambiental-dos-recifes-de-corais/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Diário Oficial do RN — Regulamentação da visitação nos parrachos",
+                                                                    "url":  "https://webdisk.diariooficial.rn.gov.br/Jornal/12019-02-07.pdf#page=10",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Viaje na Viagem — Parrachos do RN",
+                                                                    "url":  "https://www.viajenaviagem.com/destino/natal/parrachos/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recTSuMT4TUuHr0EC",
                            "name":  "Pipa",
                            "category":  "Praia",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Destino turístico que reúne praias, falésias e opções de gastronomia e lazer. A região permite combinar diferentes experiências em uma mesma visita, desde a contemplação das paisagens costeiras até caminhadas e refeições na vila. O Chapadão é um dos pontos conhecidos pela vista elevada sobre o litoral.",
+                           "location":  "Tibau do Sul, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -200,15 +401,40 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Falésias",
+                                                                "Chapadão",
+                                                                "Gastronomia e vila turística"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte a maré antes de caminhar entre praias.",
+                                                                   "Evite áreas próximas a falésias instáveis."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Governo do RN — Turismo",
+                                                                    "url":  "https://www.rn.gov.br/postagem/turismo/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Guia de turismo — Litoral Sul do RN",
+                                                                    "url":  "https://bahia.ws/guia-de-turismo-do-litoral-sul-do-rio-grande-do-norte/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recLQ2r22WzwP4sRu",
                            "name":  "Pirangi",
                            "category":  "Praia",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "A região de Pirangi compreende praias em lados distintos da desembocadura do rio, com Pirangi do Norte em Parnamirim e Pirangi do Sul em Nísia Floresta. O passeio pode combinar lazer à beira-mar com uma visita ao conhecido Cajueiro de Pirangi, localizado no lado norte.",
+                           "location":  "Parnamirim e Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -223,15 +449,44 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Praias de veraneio",
+                                                                "Cajueiro de Pirangi",
+                                                                "Litoral sul"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Defina se a visita será em Pirangi do Norte ou do Sul."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Viagem e Turismo — Praias de Natal e arredores",
+                                                                    "url":  "https://viagemeturismo.abril.com.br/brasil/9-praias-para-conhecer-em-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura de Nísia Floresta — Praias",
+                                                                    "url":  "https://nisiafloresta.rn.gov.br/praias-2/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura do Natal — Mapas temáticos",
+                                                                    "url":  "https://natal.rn.gov.br/media/sempla/Mapas_Tematicos.pdf#page=59",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recxLw1o08c9EuULC",
                            "name":  "Pitangui",
                            "category":  "Praia",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Praia do litoral norte que pode ser visitada em conjunto com outros destinos costeiros de Extremoz. A região também é conhecida pela Lagoa de Pitangui, um atrativo separado da faixa de praia. Essa proximidade permite combinar uma visita ao mar com momentos de lazer em ambiente de água doce.",
+                           "location":  "Extremoz, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -246,15 +501,44 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Praia do litoral norte",
+                                                                "Lagoa próxima",
+                                                                "Roteiro combinado"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte as condições de acesso e eventuais cobranças na lagoa."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura do Natal — Mapas temáticos",
+                                                                    "url":  "https://natal.rn.gov.br/media/sempla/Mapas_Tematicos.pdf#page=59",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Governo do RN — PDITS Costa das Dunas",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=148",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Governo do RN — PDITS Costa das Dunas, lagoas",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=159",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recGWoQiSXnSnZhLG",
                            "name":  "Ponta Negra",
                            "category":  "Praia",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Principal referência turística da orla de Natal, Ponta Negra reúne praia urbana, restaurantes e serviços voltados aos visitantes. Sua paisagem é marcada pelo Morro do Careca, monumento natural protegido. É uma opção para caminhar, aproveitar a gastronomia local e contemplar um dos símbolos mais reconhecidos da cidade.",
+                           "location":  "Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -269,15 +553,39 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Morro do Careca",
+                                                                "Orla urbana",
+                                                                "Gastronomia"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "O acesso ao Morro do Careca é restrito para preservação."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Visite Natal — Praias",
+                                                                    "url":  "https://visit.natal.br/conheca/praias",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Governo do RN — Turismo",
+                                                                    "url":  "https://www.rn.gov.br/postagem/turismo/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "reco1hIOXr8YpydUp",
                            "name":  "Praia do Forte",
                            "category":  "Praia",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Praia urbana que reúne paisagem marítima e referências importantes da história de Natal. A Fortaleza dos Reis Magos e a Ponte Newton Navarro compõem o cenário da região. A formação de uma piscina natural é outro atrativo, permitindo combinar a contemplação da orla com um roteiro pelo patrimônio histórico da capital.",
+                           "location":  "Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -292,15 +600,39 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Fortaleza dos Reis Magos",
+                                                                "Ponte Newton Navarro",
+                                                                "Piscina natural"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte a maré e os horários de visitação da fortaleza."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Visite Natal — Praias",
+                                                                    "url":  "https://visit.natal.br/conheca/praias",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura do Natal — Mapas temáticos",
+                                                                    "url":  "https://natal.rn.gov.br/media/sempla/Mapas_Tematicos.pdf#page=59",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recQxOhLSqrsdy2sQ",
                            "name":  "São Miguel do Gostoso / Tourinhos",
                            "category":  "Praia",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Destino do litoral norte reconhecido pelos ventos favoráveis aos esportes náuticos e pela oferta de restaurantes e hospedagens. A Praia de Tourinhos complementa a visita com uma paisagem costeira procurada para contemplar o entardecer. É uma opção para combinar gastronomia, praia e pôr do sol em um roteiro mais amplo.",
+                           "location":  "São Miguel do Gostoso, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -315,15 +647,39 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Pôr do sol em Tourinhos",
+                                                                "Esportes de vento",
+                                                                "Gastronomia"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Planeje o deslocamento de retorno após o entardecer."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Governo do RN — Turismo",
+                                                                    "url":  "https://www.rn.gov.br/postagem/turismo/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Governo do RN — PDITS Costa das Dunas",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=148",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recrjVJYSFhn55fCt",
                            "name":  "Tabatinga",
                            "category":  "Praia",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Praia marcada pela presença de falésias e por diferentes ambientes costeiros ao longo da orla. O Mirante dos Golfinhos permite observar a paisagem do alto, sendo um ponto interessante para fotografias. A eventual presença de golfinhos acrescenta interesse à visita, embora o avistamento não possa ser garantido.",
+                           "location":  "Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -338,7 +694,31 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Falésias",
+                                                                "Mirante dos Golfinhos",
+                                                                "Fotografia de paisagem"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Não se aproxime de bordas instáveis das falésias."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura de Nísia Floresta — Praias",
+                                                                    "url":  "https://nisiafloresta.rn.gov.br/praias-2/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Viagem e Turismo — Praias de Natal e arredores",
+                                                                    "url":  "https://viagemeturismo.abril.com.br/brasil/9-praias-para-conhecer-em-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recnLY60EuuSzjyO3",
@@ -575,7 +955,7 @@
                            "name":  "Grutas",
                            "category":  "Trilha",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "A Trilha das Grutas integra as opções de caminhada do Parque Estadual da Pedra da Boca, unidade de conservação situada na região do Curimataú paraibano. O parque protege formações geológicas, ambientes de Caatinga e patrimônio arqueológico. O percurso específico e as condições de acesso às cavidades precisam ser confirmados antes da visita.",
                            "location":  "Parque Estadual Pedra da Boca, Araruna (PB)",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -591,14 +971,43 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Formações rochosas",
+                                                                "Caatinga",
+                                                                "Patrimônio natural"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme percurso, dificuldade e necessidade de acompanhamento local."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Sudema — Conhecendo as UCs: Pedra da Boca",
+                                                                    "url":  "https://sudema.pb.gov.br/noticias/conhecendo-as-ucs-pedra-da-boca-alia-aventura-paisagem-singular-e-conservacao-no-curimatau-paraibano/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Governo da Paraíba — Pedra da Boca e Plano de Uso Público",
+                                                                    "url":  "https://qa.site-padrao.portais.rke.codatahml.pb.gov.br/noticias/pedra-da-boca-completa-26-anos-e-sera-o-primeiro-parque-da-paraiba-com-plano-de-uso-publico/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Sudema — Caminho das Ararunas",
+                                                                    "url":  "https://sudema.pb.gov.br/noticias/cop-30-iniciativa-apoiada-pela-sudema-caminho-das-ararunas-integra-catalogo-conheca-o-brasil-lancado-na-cop30",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recviOnQ8ypsJkPHA",
                            "name":  "Integração",
                            "category":  "Trilha",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "A Trilha da Integração é uma das rotas identificadas no Parque Estadual da Pedra da Boca. A experiência está inserida em uma área protegida que reúne vegetação de Caatinga e formações rochosas de interesse paisagístico. A extensão, o trajeto e o grau de dificuldade devem ser confirmados com a administração ou condutores locais.",
                            "location":  "Parque Estadual Pedra da Boca, Araruna (PB)",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -614,14 +1023,39 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Caminhada em área protegida",
+                                                                "Caatinga",
+                                                                "Paisagem geológica"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Leve água, proteção solar e calçados adequados.",
+                                                                   "Confirme as condições do percurso."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Sudema — Conhecendo as UCs: Pedra da Boca",
+                                                                    "url":  "https://sudema.pb.gov.br/noticias/conhecendo-as-ucs-pedra-da-boca-alia-aventura-paisagem-singular-e-conservacao-no-curimatau-paraibano/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Governo da Paraíba — Pedra da Boca e Plano de Uso Público",
+                                                                    "url":  "https://qa.site-padrao.portais.rke.codatahml.pb.gov.br/noticias/pedra-da-boca-completa-26-anos-e-sera-o-primeiro-parque-da-paraiba-com-plano-de-uso-publico/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec8t94vPV1qXMdMF",
                            "name":  "Pedra da Boca",
                            "category":  "Trilha",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Trilha situada em uma unidade de conservação conhecida por grandes formações rochosas modeladas por processos naturais ao longo de milhões de anos. O Parque Estadual da Pedra da Boca protege paisagens geológicas, vegetação de Caatinga e registros arqueológicos. A caminhada oferece uma alternativa de ecoturismo ao roteiro predominantemente litorâneo da viagem.",
                            "location":  "Parque Estadual Pedra da Boca, Araruna (PB)",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -637,7 +1071,37 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Formações geológicas",
+                                                                "Ecoturismo",
+                                                                "Caatinga"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme a dificuldade e as condições de visitação.",
+                                                                   "Não danifique rochas, vegetação ou registros arqueológicos."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Sudema — Conhecendo as UCs: Pedra da Boca",
+                                                                    "url":  "https://sudema.pb.gov.br/noticias/conhecendo-as-ucs-pedra-da-boca-alia-aventura-paisagem-singular-e-conservacao-no-curimatau-paraibano/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Governo da Paraíba — Pedra da Boca e Plano de Uso Público",
+                                                                    "url":  "https://qa.site-padrao.portais.rke.codatahml.pb.gov.br/noticias/pedra-da-boca-completa-26-anos-e-sera-o-primeiro-parque-da-paraiba-com-plano-de-uso-publico/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Sudema — Caminho das Ararunas",
+                                                                    "url":  "https://sudema.pb.gov.br/noticias/cop-30-iniciativa-apoiada-pela-sudema-caminho-das-ararunas-integra-catalogo-conheca-o-brasil-lancado-na-cop30",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recW8CNjA7eam3DNs",

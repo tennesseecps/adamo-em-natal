@@ -393,9 +393,15 @@ Ainda nao implementados:
 - Um commit por lote validado.
 - Sem novas dependencias ou infraestrutura editorial.
 
+- E04.2A: enriquecimento textual de 14 praias e 3 trilhas.
+- Cobertura editorial textual acumulada: 17/182.
+- Fotografias pendentes para E04.3.
+- Precos, avaliacoes, coordenadas e duracoes ainda nao confirmados.
+- Trilhas: percursos e dificuldades requerem confirmacao local.
+- Identidades e campos originais preservados.
+- Validacao visual do primeiro lote pendente.
+
 ## 11. Proximo passo
 
-E04.2 - Pesquisa e enriquecimento basico do primeiro lote.
-Priorizar praias e atividades de alta relevancia.
-Validar visualmente a apresentacao editorial com dados reais
-no primeiro lote publicado.
+Validar a apresentacao editorial do primeiro lote publicado.
+E04.2B - Lagoas e por do sol: 18 atividades.
