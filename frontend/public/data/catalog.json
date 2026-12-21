@@ -725,8 +725,8 @@
                            "name":  "Alcaçuz",
                            "category":  "Lagoa",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Lagoa de água doce situada no conjunto de atrativos naturais do litoral sul potiguar. Suas águas claras e a paisagem arenosa tornam o local interessante para relaxamento e fotografia. A visita pode integrar circuitos turísticos que percorrem diferentes lagoas e dunas de Nísia Floresta, com opções de lazer oferecidas por empreendimentos locais.",
+                           "location":  "Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -741,15 +741,39 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Águas claras",
+                                                                "Paisagem natural",
+                                                                "Circuito das lagoas"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme as condições da estrada e a estrutura disponível no ponto de acesso escolhido."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Noz Tour - Lagoas de Natal",
+                                                                    "url":  "https://noztour.com.br/blog/lagoas-de-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Tribuna do Norte - Turismo em Nísia Floresta",
+                                                                    "url":  "https://blog.tribunadonorte.com.br/eturismo/nisia-floresta-avanca-no-turismo-com-praias-e-lagoas/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec9Y3zsrozKbtjk1",
                            "name":  "Arituba",
                            "category":  "Lagoa",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Uma das lagoas mais estruturadas do litoral sul, adequada para quem deseja combinar descanso, alimentação e atividades recreativas. O ambiente de água doce oferece uma alternativa ao banho de mar. Nas margens existem estabelecimentos turísticos e serviços de lazer, cuja disponibilidade pode variar conforme a temporada e o operador.",
+                           "location":  "Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -764,15 +788,39 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Estrutura turística",
+                                                                "Lazer aquático",
+                                                                "Restaurantes"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte preços de acesso e aluguel de equipamentos antes da visita."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Jornal de Turismo - Lagoas de Nísia Floresta",
+                                                                    "url":  "https://www.jornaldeturismo.tur.br/destinos/89647-escape-para-o-paraiso-descubra-as-encantadoras-lagoas-de-nisia-floresta",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Tribuna do Norte - Turismo em Nísia Floresta",
+                                                                    "url":  "https://blog.tribunadonorte.com.br/eturismo/nisia-floresta-avanca-no-turismo-com-praias-e-lagoas/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec9I1Y7zCmGk4AMw",
                            "name":  "Bonfim",
                            "category":  "Lagoa",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Uma das grandes lagoas do litoral oriental potiguar, com uma ampla superfície de água que se destaca na paisagem regional. Diferentemente dos atrativos organizados em pequenos complexos recreativos, Bonfim oferece uma experiência mais voltada à contemplação. A infraestrutura e as possibilidades de acesso variam conforme o trecho de margem escolhido.",
+                           "location":  "Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -787,15 +835,40 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Amplo espelho d\u0027água",
+                                                                "Contemplação",
+                                                                "Paisagem lacustre"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme um ponto de acesso autorizado.",
+                                                                   "Não presuma que todas as margens sejam abertas à visitação."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Governo do RN - PDITS Costa das Dunas",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=159",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Noz Tour - Lagoas de Natal",
+                                                                    "url":  "https://noztour.com.br/blog/lagoas-de-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recuAQ1v2y0DaKxop",
                            "name":  "Carcará",
                            "category":  "Lagoa",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Lagoa conhecida pela transparência da água e pelas tonalidades que variam conforme a profundidade e a iluminação. É procurada para descanso, fotografia e atividades recreativas, como caiaque e stand up paddle. Seu acesso pode envolver caminhos arenosos, especialmente quando a visita faz parte de roteiros pelas lagoas do litoral sul.",
+                           "location":  "Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -810,15 +883,39 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Águas transparentes",
+                                                                "Caiaque",
+                                                                "Relaxamento"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o acesso adequado ao veículo utilizado e a disponibilidade dos equipamentos."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Tribuna do Norte - Turismo em Nísia Floresta",
+                                                                    "url":  "https://blog.tribunadonorte.com.br/eturismo/nisia-floresta-avanca-no-turismo-com-praias-e-lagoas/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Noz Tour - Lagoas de Natal",
+                                                                    "url":  "https://noztour.com.br/blog/lagoas-de-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec6p5sT8NP3AIi7y",
                            "name":  "Coca-Cola",
                            "category":  "Lagoa",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Também chamada Lagoa Araraquara, distingue-se pela coloração escura da água, que motivou seu apelido popular. Está inserida na Reserva da Mata Estrela, em um ambiente protegido de Mata Atlântica. A visita pode integrar um roteiro de natureza por Baía Formosa, combinando paisagens florestais e costeiras.",
+                           "location":  "Reserva da Mata Estrela, Baía Formosa, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -833,15 +930,40 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Água de coloração escura",
+                                                                "Mata Atlântica",
+                                                                "Unidade de conservação"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme as regras de visitação da reserva e as condições de acesso.",
+                                                                   "Não atribua propriedades terapêuticas à água sem evidência científica."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura de Baía Formosa - Lagoa Araraquara",
+                                                                    "url":  "https://baiaformosa.rn.gov.br/turismo/destinos/6",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "SETUR RN - Diagnóstico do Turismo",
+                                                                    "url":  "https://setur.rn.gov.br/doc/planoseprojetos/planodemarketing/PRODUTO-3-DIAGN%C3%93STICO-DO-TURISMO-DO-RN.pdf#page=109",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "reconYRnSlBVUISTu",
                            "name":  "Genipabu",
                            "category":  "Lagoa",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Lagoa situada entre as dunas da área de proteção ambiental de Jenipabu. A combinação de areia, vegetação e água forma uma paisagem característica do litoral norte. O principal interesse turístico é contemplativo, podendo integrar um passeio autorizado pelas dunas. Documentos oficiais registram restrições ao banho em suas águas.",
+                           "location":  "APA de Jenipabu, Extremoz, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -856,15 +978,40 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Lagoa entre dunas",
+                                                                "Fotografia",
+                                                                "Área protegida"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Planeje a visita como contemplação, não como banho.",
+                                                                   "Respeite a sinalização e as normas ambientais vigentes."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Governo do RN - PDITS Costa das Dunas",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=159",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Noz Tour - Lagoas de Natal",
+                                                                    "url":  "https://noztour.com.br/blog/lagoas-de-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec11hJIFSaralpsi",
                            "name":  "Guaraíras",
                            "category":  "Lagoa",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Sistema lagunar conectado ao oceano, influenciado pelas marés e associado a manguezais. Diferentemente das lagoas de água doce do litoral potiguar, Guaraíras apresenta características estuarinas. A região oferece paisagens naturais, pesca artesanal e possibilidades de passeios embarcados, além de experiências gastronômicas nas proximidades de Tibau do Sul.",
+                           "location":  "Tibau do Sul e região, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -879,15 +1026,45 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Estuário",
+                                                                "Manguezais",
+                                                                "Passeios embarcados"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte a maré e evite entrar em canais sem orientação.",
+                                                                   "Respeite os manguezais."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "UERN - Capítulos de Geografia do RN",
+                                                                    "url":  "https://www.uern.br/controledepaginas/pp3197-capitulos-da-geografia/arquivos/6097capitulos_geografia_rn_vol._1_ed._2_2020.pdf#page=36",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Pipa.tur.br - Águas, manguezal e comunidade",
+                                                                    "url":  "https://pipa.tur.br/lagoa-guarairas/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Pipa.com.br - Lagoa de Guaraíras",
+                                                                    "url":  "https://pipa.com.br/lagoa-guarairas/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rechn0nkTb26SQ1bD",
                            "name":  "Jacumã",
                            "category":  "Lagoa",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Lagoa do litoral norte conhecida por integrar circuitos turísticos de buggy. A paisagem de dunas permite a oferta de atividades recreativas que utilizam o desnível do terreno, incluindo modalidades de descida em direção à água. Também é possível visitar o local apenas para contemplação, sem participar das atrações de aventura.",
+                           "location":  "Ceará-Mirim, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -902,15 +1079,39 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Circuito de buggy",
+                                                                "Aerobunda",
+                                                                "Dunas"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme as atrações em funcionamento, as restrições de participação e as condições de segurança."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Governo do RN - PDITS Costa das Dunas",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=159",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura do Natal - História, Cultura e Turismo",
+                                                                    "url":  "https://www.prefeitura.natal.br/storage/app/media/sempla/Natal_Historia_Cultura_Turismo.pdf#page=175",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recMEXj2Me66av8NA",
                            "name":  "Juventude",
                            "category":  "Lagoa",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Lagoa de perfil mais rústico, incluída em roteiros de natureza pelo litoral sul. A experiência privilegia a paisagem e o contato com um ambiente menos urbanizado do que o de outros atrativos lacustres da região. O acesso pode exigir deslocamento por caminhos de areia, tornando importante o planejamento prévio.",
+                           "location":  "Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -925,15 +1126,40 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Ambiente rústico",
+                                                                "Natureza",
+                                                                "Circuito off-road"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o trajeto e o veículo adequado.",
+                                                                   "Leve água e não dependa de serviços comerciais no local."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Noz Tour - Lagoas de Natal",
+                                                                    "url":  "https://noztour.com.br/blog/lagoas-de-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Tribuna do Norte - Turismo em Nísia Floresta",
+                                                                    "url":  "https://blog.tribunadonorte.com.br/eturismo/nisia-floresta-avanca-no-turismo-com-praias-e-lagoas/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recf5wKXm2dYFljib",
                            "name":  "Pitangui",
                            "category":  "Lagoa",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Lagoa de água doce próxima ao litoral de Extremoz, tradicionalmente incluída nos passeios pelo litoral norte. A presença de estabelecimentos turísticos em suas margens permite combinar contemplação, alimentação e lazer aquático. É um atrativo distinto da Praia de Pitangui e pode funcionar como parada de descanso durante um roteiro mais amplo.",
+                           "location":  "Extremoz, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -948,7 +1174,36 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Estrutura de lazer",
+                                                                "Água doce",
+                                                                "Proximidade do mar"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme as condições de acesso, cobranças e serviços disponíveis."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Governo do RN - PDITS Costa das Dunas",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=159",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura do Natal - História, Cultura e Turismo",
+                                                                    "url":  "https://www.prefeitura.natal.br/storage/app/media/sempla/Natal_Historia_Cultura_Turismo.pdf#page=175",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Noz Tour - Lagoas de Natal",
+                                                                    "url":  "https://noztour.com.br/blog/lagoas-de-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recaxxlgCdN43B5Mv",
@@ -1108,8 +1363,8 @@
                            "name":  "Catamarã pelo Rio Potengi",
                            "category":  "Pôr do sol",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Passeio embarcado que permite observar o entardecer sobre o estuário do Potengi e conhecer Natal por uma perspectiva diferente. A navegação pode incluir vistas da Ponte Newton Navarro, da Fortaleza dos Reis Magos e da Redinha. Alguns operadores associam o percurso a música, apresentações culturais ou serviços de bar.",
+                           "location":  "Rio Potengi, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1124,15 +1379,45 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Pôr do sol embarcado",
+                                                                "Patrimônio histórico",
+                                                                "Programação cultural opcional"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Reserve com antecedência.",
+                                                                   "Confirme o ponto de embarque e os serviços incluídos."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Parrachos Praia Clube - Auto do Potengi",
+                                                                    "url":  "https://reservasrn.parrachos.com.br/passeio/auto-do-potengi",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Luck Receptivo - Entardecer no Potengi",
+                                                                    "url":  "https://luckreceptivo.com.br/passeio/natal/entardecer-a-bordo-no-rio-potengi",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Viaje Natal - Pôr do sol no Potengi",
+                                                                    "url":  "https://viajenatal.com.br/o-que-fazer/por-do-sol-no-rio-potengi-em-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recTmLuCzMSHxOa2a",
                            "name":  "Dunas de Búzios",
                            "category":  "Pôr do sol",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "O conjunto de dunas de Búzios oferece uma alternativa para contemplar o entardecer no litoral sul. A paisagem elevada de areia favorece a observação das mudanças de luz e a fotografia. Operadores turísticos incluem paradas para o pôr do sol em roteiros que percorrem lagoas e caminhos arenosos da região.",
+                           "location":  "Nísia Floresta, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1147,15 +1432,40 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Horizonte aberto",
+                                                                "Fotografia",
+                                                                "Circuito de veículos 4x4"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Utilize somente acessos autorizados.",
+                                                                   "Confirme o retorno após o entardecer."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Noz Tour - Pôr do sol no RN",
+                                                                    "url":  "https://noztour.com.br/blog/por-do-sol-em-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Tribuna do Norte - Turismo em Nísia Floresta",
+                                                                    "url":  "https://blog.tribunadonorte.com.br/eturismo/nisia-floresta-avanca-no-turismo-com-praias-e-lagoas/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec4V12si1aD0Jjhw",
                            "name":  "Dunas de Genipabu",
                            "category":  "Pôr do sol",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "A paisagem de dunas do litoral norte permite observar a transformação das cores da areia e do céu no final da tarde. A experiência pode complementar um passeio pela região, desde que realizada em pontos permitidos da área de proteção ambiental. A escolha do local deve considerar o acesso e a orientação do horizonte.",
+                           "location":  "APA de Jenipabu, Extremoz, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1170,15 +1480,40 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Dunas",
+                                                                "Fotografia ao entardecer",
+                                                                "Paisagem protegida"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme se o roteiro autorizado permite permanecer até o pôr do sol.",
+                                                                   "Não circule fora das áreas permitidas."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Midiamax - Turismo em Genipabu",
+                                                                    "url":  "https://midiamax.com.br/trends/2026/07/26/um-deserto-a-beira-mar-com-dunas-moveis-e-passeios-de-buggy-a-famosa-vila-potiguar-a-poucos-quilometros-de-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Governo do RN - PDITS Costa das Dunas",
+                                                                    "url":  "https://www.governocidadao.rn.gov.br/smiv3/site/conteudos/midias/36e9013effb5c323e077aad90084f42e.pdf#page=159",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recFnyZlkurGl5Q1n",
                            "name":  "Imediações do Forte dos Reis Magos",
                            "category":  "Pôr do sol",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "A região da Fortaleza dos Reis Magos oferece uma paisagem que reúne a desembocadura do Potengi, o oceano e referências históricas da cidade. O interesse está em observar o entardecer a partir de pontos externos permitidos, aproveitando os diferentes enquadramentos do rio, da fortaleza e da Ponte Newton Navarro.",
+                           "location":  "Praia do Forte, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1193,15 +1528,40 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Patrimônio histórico",
+                                                                "Foz do Potengi",
+                                                                "Fotografia"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme os acessos externos e horários do monumento.",
+                                                                   "Não permaneça em áreas isoladas ou de acesso restrito."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Noz Tour - Pôr do sol no RN",
+                                                                    "url":  "https://noztour.com.br/blog/por-do-sol-em-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Viaje Natal - Pôr do sol no Potengi",
+                                                                    "url":  "https://viajenatal.com.br/o-que-fazer/por-do-sol-no-rio-potengi-em-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recpjdFvc5Lhug3NP",
                            "name":  "Lagoa de Guaraíras",
                            "category":  "Pôr do sol",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "O entardecer sobre Guaraíras é uma experiência de contemplação que pode ser aproveitada a partir das margens, mirantes ou estabelecimentos voltados para o sistema lagunar. A extensão da água e a presença de manguezais criam diferentes enquadramentos para fotografias. Também existem experiências gastronômicas e embarcadas associadas à paisagem.",
+                           "location":  "Tibau do Sul, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1216,15 +1576,40 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Reflexos sobre a água",
+                                                                "Mirantes",
+                                                                "Gastronomia"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Escolha previamente um ponto com vista para o poente.",
+                                                                   "Confirme reservas em estabelecimentos, se necessário."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Pipa.com.br - Lagoa de Guaraíras",
+                                                                    "url":  "https://pipa.com.br/lagoa-guarairas/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Sebrae RN - Lazer e gastronomia em Guaraíras",
+                                                                    "url":  "https://rn.agenciasebrae.com.br/cultura-empreendedora/balsa-alia-lazer-e-gastronomia-na-paradisiaca-lagoa-de-guarairas-em-tibau-do-sul-rn/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recJpKZxjqXwZTGTl",
                            "name":  "Mercado da Redinha",
                            "category":  "Pôr do sol",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "A região do Mercado da Redinha está situada junto ao estuário do Potengi e integra a paisagem tradicional da zona norte de Natal. O passeio pode combinar a observação do rio com referências da cultura gastronômica local. A possibilidade de utilizar as instalações internas depende da situação operacional do complexo turístico.",
+                           "location":  "Redinha, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1239,15 +1624,45 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Paisagem do Potengi",
+                                                                "Cultura local",
+                                                                "Gastronomia tradicional"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme se o mercado estará aberto na data da visita.",
+                                                                   "Verifique os pontos externos com vista para o entardecer."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Fecomércio RN - Clipping sobre o Mercado da Redinha",
+                                                                    "url":  "https://fecomerciorn.com.br/wp-content/uploads/2026/02/19.02.2026_clipping-fecomercio.pdf#page=100",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Viaje Natal - Pôr do sol no Potengi",
+                                                                    "url":  "https://viajenatal.com.br/o-que-fazer/por-do-sol-no-rio-potengi-em-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Luck Receptivo - Entardecer no Potengi",
+                                                                    "url":  "https://luckreceptivo.com.br/passeio/natal/entardecer-a-bordo-no-rio-potengi",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recEjTjK8M4jAhNoF",
                            "name":  "Pedra do Rosário",
                            "category":  "Pôr do sol",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Monumento situado junto ao Rio Potengi, associado à tradição religiosa de Nossa Senhora da Apresentação, padroeira de Natal. Além do significado histórico, o local permite observar a paisagem fluvial durante o entardecer. É uma opção para combinar fotografia, memória urbana e contemplação em um roteiro pelo centro histórico.",
+                           "location":  "Cidade Alta, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1262,15 +1677,40 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Vista do Potengi",
+                                                                "Memória religiosa",
+                                                                "Patrimônio histórico"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Verifique as condições de acesso e segurança do entorno.",
+                                                                   "Prefira horários com circulação de visitantes."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura do Natal - Anuário 2009",
+                                                                    "url":  "https://natal.rn.gov.br/media/sempla/Anuario_2009.pdf#page=119",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Ministério do Turismo - PDITS Natal",
+                                                                    "url":  "https://antigo.turismo.gov.br/sites/default/turismo/DPROD/PDITS/RIO_GRANDE_DO_NORTE/PDITS_MUNICIPIO_DE_NATAL.pdf#page=150",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recIoyAKQ5qivGOoL",
                            "name":  "Praia de Tourinhos",
                            "category":  "Pôr do sol",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Praia procurada para encerrar passeios pela região de São Miguel do Gostoso com a contemplação do entardecer. Sua posição costeira favorece enquadramentos do horizonte que diferem daqueles encontrados na maior parte da orla de Natal. A experiência pode complementar um dia dedicado às praias e à gastronomia do município.",
+                           "location":  "São Miguel do Gostoso, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -1285,7 +1725,32 @@
                            "sources":  [
 
                                        ],
-                           "notes":  null
+                           "notes":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Pôr do sol",
+                                                                "Horizonte costeiro",
+                                                                "Fotografia"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Planeje o retorno após o anoitecer.",
+                                                                   "Confirme as condições do acesso e a previsão de nebulosidade."
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Marazul - São Miguel do Gostoso e Tourinhos",
+                                                                    "url":  "https://loja.marazulreceptivo.com.br/passeio/sao-miguel-do-gostoso",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                },
+                                                                {
+                                                                    "title":  "Noz Tour - Pôr do sol no RN",
+                                                                    "url":  "https://noztour.com.br/blog/por-do-sol-em-natal/",
+                                                                    "checkedAt":  "2026-12-21"
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recSafKu3fEFUMlI1",

@@ -190,3 +190,19 @@
 - SHA256 atual: 11C4CF7063CAD737C5DC3FAD42DBF4CC2CAA0CB22A9065ED9B2F545E6F4E513A
 - Cobertura editorial textual acumulada: 17/182.
 - Proximo passo: validacao visual e E04.2B.
+
+## E04.2B - Lagoas e por do sol
+
+- Pesquisa editorial realizada em 2026-12-21.
+- Apresentacao editorial do lote anterior aprovada.
+- 10 lagoas e 8 atividades de por do sol enriquecidas.
+- Referencias oficiais, academicas, jornalisticas e comerciais.
+- Descricoes, localizacoes, destaques e dicas praticas.
+- 164 atividades fora do lote preservadas.
+- Restricoes ambientais e incertezas operacionais registradas.
+- Fotografias reservadas para E04.3.
+- Lint e build aprovados.
+- SHA256 anterior: 11C4CF7063CAD737C5DC3FAD42DBF4CC2CAA0CB22A9065ED9B2F545E6F4E513A
+- SHA256 atual: D63E43CC33212BDA6404A818D01EE8D0B04099293CEC5BD5D3FF36E14FCE2FFD
+- Cobertura editorial textual acumulada: 35/182.
+- Proximo passo: E04.2C.

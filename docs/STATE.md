@@ -394,14 +394,21 @@ Ainda nao implementados:
 - Sem novas dependencias ou infraestrutura editorial.
 
 - E04.2A: enriquecimento textual de 14 praias e 3 trilhas.
-- Cobertura editorial textual acumulada: 17/182.
+- Cobertura editorial textual acumulada: 35/182.
 - Fotografias pendentes para E04.3.
 - Precos, avaliacoes, coordenadas e duracoes ainda nao confirmados.
 - Trilhas: percursos e dificuldades requerem confirmacao local.
 - Identidades e campos originais preservados.
-- Validacao visual do primeiro lote pendente.
+- Validacao visual do primeiro lote aprovada pelo desenvolvedor.
+
+- E04.2B: enriquecimento de 10 lagoas e 8 atividades de por do sol.
+- Lagoa Coca-Cola localizada em Baia Formosa.
+- Guarairas identificada como sistema estuarino.
+- Restricoes ambientais de Jenipabu consideradas.
+- Funcionamento do Mercado da Redinha requer confirmacao.
+- Horarios, precos e disponibilidade para as datas da viagem ainda nao confirmados.
+- Compatibilidade do ConvertFrom-Json com Windows PowerShell 5.1 preservada.
 
 ## 11. Proximo passo
 
-Validar a apresentacao editorial do primeiro lote publicado.
-E04.2B - Lagoas e por do sol: 18 atividades.
+E04.2C - Atividades aquaticas: 16 atividades.
