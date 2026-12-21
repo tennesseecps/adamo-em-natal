@@ -644,3 +644,21 @@ Data: 2026-12-21.
 - Manter edicao financeira separada do agendamento.
 - Nao calcular media individual global sem participacao nominal.
 - Separar interrupcoes do tempo efetivo de engenharia.
+
+## E09.2D.1-D.3 - Persistencia incremental
+
+Data: 2026-12-21 14:16:19.
+
+- Confirmacao final da publicacao E07 registrada.
+- Inventario gastronomico: 18 atividades.
+- Pesquisa intermediaria: 12 fichas, lotes 1 e 2.
+- Persistencia em JSON local fora do repositorio.
+- Arquivo: E:\backups\adamo-em-natal\enrichment-research.json
+- SHA256: 8C0DDC4DF30868FEC62EFB4B9C66331D1781DC51DF857DD7D81101929B143648
+- Validacao estrutural e vinculo ao catalogo: 12/12.
+- Seis atividades pendentes identificadas.
+- Restricoes de reutilizacao verificadas nos termos do Google Maps Platform, Tripadvisor e Restaurant Guru.
+- Decisao conservadora: nao publicar notas, contagens ou sinteses derivadas sem revisar permissao.
+- Nenhuma alteracao no catalogo, frontend, backend ou SQLite.
+- Dados reconstruidos dos relatorios aprovados; fontes nao reabertas nesta operacao.
+- Proximo passo: E09.2E.

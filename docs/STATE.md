@@ -1240,3 +1240,26 @@ Proxima etapa: definir com o usuario as prioridades restantes.
 - Publicacao dos controles administrativos E07.3 confirmada anteriormente pelo usuario.
 - Proximo passo imediato: E07.4D.4, confirmar frontend publico.
 - Depois: encerrar E07 e definir prioridades de E08.
+
+## E09 - Enriquecimento do catalogo
+
+- E07 definitivamente encerrada; publicacao confirmada pelo usuario.
+- E08 permanece planejada, sem nova implementacao.
+- E09.1 aprovada: profundidade intermediaria.
+- E09.2A: inventario concluido, 18 atividades gastronomicas.
+- E09.2B/C: lote 1 pesquisado e aprovado.
+- E09.2D: lote 2 pesquisado; persistencia incremental autorizada.
+- Pesquisa acumulada: 12/18 atividades.
+- Arquivo local: E:\backups\adamo-em-natal\enrichment-research.json
+- SHA256: 8C0DDC4DF30868FEC62EFB4B9C66331D1781DC51DF857DD7D81101929B143648
+- Tamanho: 73897 bytes.
+- Identificadores vinculados ao catalogo: 12/12.
+- Precos classificados como oficiais, historicos, estimados ou desconhecidos.
+- Avaliacoes de plataformas mantidas separadamente.
+- Pesquisa qualitativa, sem amostragem estatistica.
+- Dados coletados nao autorizados para publicacao automatica.
+- JSON de pesquisa fora do Git e do GitHub Pages.
+- Fontes e ressalvas preservadas; referencias diretas incompletas devem ser recuperadas.
+- Proximo passo: E09.2E, pesquisar as seis atividades restantes.
+- Depois: consolidacao E09.2F e definicao dos dados publicaveis antes da E09.3.
+- Atualizado: 2026-12-21 14:16:19.
