@@ -891,10 +891,10 @@ Tempos:
 
 Data: 2026-12-21.
 
-Status: IMPLEMENTADO.
+Status: CONCLUIDO E APROVADO.
 Backend publicado e testado.
-Frontend com lint e build aprovados.
-Validacao visual em producao pendente.
+Frontend publicado no commit 525d221.
+Oito verificacoes visuais aprovadas pelo usuario.
 
 Criterio aprovado:
 - Soma dos pontos como classificacao principal.
@@ -938,24 +938,169 @@ Frontend:
 Tempos:
 - E06.2A: 27s; estimativa 5-10min.
 - E06.2B: 1min33s; estimativa 10-15min.
-- E06.2C: em andamento; estimativa 5-10min.
+- E06.2C: aproximadamente 3min14s; estimativa 5-10min.
 - Estimativa total: 20-35min.
+
+### Balanco consolidado E05-E06
+
+Data: 2026-12-21.
+
+Todas as entregas originalmente previstas para
+21/12 foram concluidas e aprovadas em producao.
+
+Commits funcionais:
+- E05.1: 562a3bd.
+- E05.2: f53dd61.
+- E06.1: 70a2bce.
+- E06.2: 525d221.
+
+Estimativa original versus tempo real aproximado:
+- E05.1: 65-100min / 19min10s.
+- E05.2: 30-50min / 14min33s.
+- E06.1: 30-50min / 11min20s.
+- E06.2: 20-35min / 5min14s.
+
+Total estimado: 125-200min.
+Total acumulado: 50min17s.
+Tempo corrido: 51min34s.
+Inicio: 10:01:41.
+Encerramento: 10:53:15.
+Reducao frente ao minimo estimado: 59,8%.
+
+Os tempos incluem validacoes e excluem os
+intervalos entre entregas no total acumulado.
+Horarios de aprovacao visual sao aproximados.
+
+Validacoes:
+- Autenticacao: 18/18.
+- Colaboracao: 13/13.
+- Ranking: 11/11.
+- Verificacoes visuais: 27/27.
+- Lint e build aprovados.
+- Catalogo: 182 atividades, 15 categorias.
+- Fotografias: 14.
+- Participantes ativos: 4.
+- Nenhum segredo versionado.
+
+### Aprendizados de engenharia acumulados
+
+As diretrizes abaixo complementam as regras
+existentes e devem orientar as proximas etapas.
+
+1. Proporcionalidade
+
+- Projeto pessoal, um desenvolvedor.
+- Evitar arquitetura e governanca corporativas
+  desproporcionais ao problema.
+- Preferir solucoes simples e reversiveis.
+- Reutilizar infraestrutura existente.
+- Nao criar novos servicos sem necessidade.
+
+2. Fluxo de trabalho
+
+- Definir, implementar, testar, corrigir,
+  persistir, publicar e validar.
+- Agrupar operacoes tecnicamente relacionadas.
+- Evitar checkpoints artificiais.
+- Nao pedir aprovacao para escolhas triviais.
+- Marcar DECISAO ABERTA quando houver escolha
+  relevante de produto, arquitetura ou escopo.
+- Preservar autonomia tecnica dentro das
+  decisoes ja aprovadas.
+
+3. Scripts e correcoes
+
+- Todo PowerShell deve ser autocontido em & { }.
+- Manter compatibilidade com Windows PowerShell 5.1.
+- Capturar sucesso e falha.
+- Copiar toda a saida para o clipboard no finally.
+- Verificar LASTEXITCODE de comandos externos.
+- Nao interpretar stderr isoladamente como falha.
+- Usar UTF-8 explicitamente.
+- Em correcoes, entregar o script integral
+  corrigido, nunca exigir edicao manual.
+- Nao imprimir credenciais, tokens ou segredos.
+
+4. Testes
+
+- Priorizar o happy path e riscos relevantes.
+- Validar persistencia e permissoes quando aplicavel.
+- Evitar matrizes exaustivas sem beneficio claro.
+- Usar dados temporarios ou bancos em memoria.
+- Preservar dados reais dos participantes.
+- Confirmar funcionamento em producao.
+- Lint e build antes da publicacao do frontend.
+
+5. Estimativas
+
+- Usar os tempos observados como referencia.
+- Evitar repetir estimativas superdimensionadas.
+- Considerar implementacao, execucao, correcoes,
+  publicacao e validacao.
+- Registrar inicio, fim e duracao por subetapa.
+- Distinguir tempo acumulado de tempo corrido.
+- Nao tratar os tempos anteriores como garantia
+  de desempenho para funcionalidades mais complexas.
+
+6. Comunicacao
+
+- Durante execucao, mensagens sucintas.
+- Informar objetivo, comando e resultado esperado.
+- Em decisoes relevantes, explicar alternativas.
+- Evitar repeticao de contexto ja consolidado.
+- Nao reler todo o JOURNAL a cada interacao.
+
+7. Persistencia
+
+- Git permanece a fonte canonica.
+- STATE representa o estado ativo.
+- JOURNAL preserva o historico acumulado.
+- Atualizar ambos junto aos commits funcionais.
+- Nao criar arquivos adicionais de governanca.
+- Commit exclusivamente documental permitido
+  excepcionalmente no encerramento de uma jornada
+  para transferencia a uma nova conversa.
 
 ## 11. Proximo passo
 
-1. Confirmar deploy e validar ranking no navegador.
-2. E07.1 - Agenda semicolaborativa.
-3. E07.2 - Importacao das oito atividades decididas.
-4. E07.3 - Confirmacao administrativa.
-5. E07.4 - Reservas, custos e observacoes.
+E07.1 - Agenda semicolaborativa.
 
-Votacao, favoritos e comentarios disponiveis.
-E04 fotografica permanece suspensa.
-Preservar as 182 atividades, 15 categorias e
-14 fotografias existentes.
+Antes de implementar:
+- Discutir a dinamica funcional da agenda.
+- Definir as subetapas e estimativas recalibradas.
+- Preservar o modelo semicolaborativo aprovado.
+- Considerar backup SQLite como prioridade,
+  pois a votacao ja esta disponivel em producao.
 
-Backup SQLite permanece pendente.
+Entregas restantes:
+- E07.1: agenda semicolaborativa.
+- E07.2: importar oito atividades ja decididas.
+- E07.3: confirmacao administrativa.
+- E07.4: reservas, custos e observacoes.
+- Backup SQLite.
+- E04.3B fotografica permanece suspensa.
+
+Modelo de colaboracao:
+- Todos podem votar, favoritar e comentar.
+- Todos podem propor atividades para a agenda.
+- Todos podem consultar a programacao.
+- Administrador confirma e altera a agenda oficial.
+- Administrador tambem participa normalmente.
 
 Prazo:
 - Chegada: 29/12/2026.
 - Dias completos: 30/12/2026 a 07/01/2027.
+- Encerramento da viagem: 08/01/2027.
+
+Nao retomar enriquecimento fotografico.
+Nao alterar funcionalidades aprovadas sem motivo.
+Nao reiniciar o tunnel Cloudflare.
+Nao criar novas estruturas de governanca.
+
+Retomada:
+- Repositorio tennesseecps/adamo-em-natal.
+- Branch main.
+- Local E:\git\adamo-em-natal.
+- Ler STATE antes de qualquer implementacao.
+- Consultar JOURNAL somente quando necessario.
+- Iniciar pela discussao funcional da E07.1.
