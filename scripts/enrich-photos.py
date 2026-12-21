@@ -219,7 +219,337 @@ def api(params, refresh=False):
         time.sleep(delay)
 
 
+
+# E04.3B BATCH PROFILES
+# Profiles use catalog IDs, not ambiguous display names.
+
+BATCHES = {
+    "B1": (
+        "recnLY60EuuSzjyO3",
+        "rec9Y3zsrozKbtjk1",
+        "rec9I1Y7zCmGk4AMw",
+        "recuAQ1v2y0DaKxop",
+        "rec6p5sT8NP3AIi7y",
+        "reconYRnSlBVUISTu",
+        "rec11hJIFSaralpsi",
+        "rechn0nkTb26SQ1bD",
+        "recMEXj2Me66av8NA",
+        "recf5wKXm2dYFljib",
+        "recaxxlgCdN43B5Mv",
+        "recviOnQ8ypsJkPHA",
+        "rec8t94vPV1qXMdMF",
+        "recW8CNjA7eam3DNs",
+        "recTmLuCzMSHxOa2a",
+        "rec4V12si1aD0Jjhw",
+        "recFnyZlkurGl5Q1n",
+        "recpjdFvc5Lhug3NP",
+        "recJpKZxjqXwZTGTl",
+        "recEjTjK8M4jAhNoF",
+        "recIoyAKQ5qivGOoL",
+    )
+}
+
+# aliases, municipality, state, subject, search queries
+
+B1_PROFILES = {
+    "recnLY60EuuSzjyO3": (
+        ("alcacuz",), "nisia floresta", "RN", "lagoon",
+        ("Lagoa de Alcaçuz Nísia Floresta", "Alcaçuz lagoon RN")
+    ),
+    "rec9Y3zsrozKbtjk1": (
+        ("arituba",), "nisia floresta", "RN", "lagoon",
+        ("Lagoa de Arituba", "Arituba Nísia Floresta")
+    ),
+    "rec9I1Y7zCmGk4AMw": (
+        ("bonfim", "bom fim"), "nisia floresta", "RN", "lagoon",
+        ("Lagoa do Bonfim Rio Grande do Norte", "Lagoa Bonfim Nísia Floresta")
+    ),
+    "recuAQ1v2y0DaKxop": (
+        ("carcara",), "nisia floresta", "RN", "lagoon",
+        ("Lagoa do Carcará", "Carcará Nísia Floresta lagoa")
+    ),
+    "rec6p5sT8NP3AIi7y": (
+        ("coca cola", "araraquara"), "baia formosa", "RN", "lagoon",
+        ("Lagoa Coca-Cola Baía Formosa", "Lagoa Araraquara Mata Estrela")
+    ),
+    "reconYRnSlBVUISTu": (
+        ("genipabu", "jenipabu"), "extremoz", "RN", "lagoon",
+        ("Lagoa de Genipabu", "Lagoa de Jenipabu")
+    ),
+    "rec11hJIFSaralpsi": (
+        ("guarairas",), "tibau do sul", "RN", "lagoon",
+        ("Lagoa de Guaraíras", "Guaraíras lagoon")
+    ),
+    "rechn0nkTb26SQ1bD": (
+        ("jacuma",), "ceara mirim", "RN", "lagoon",
+        ("Lagoa de Jacumã Rio Grande do Norte", "Jacumã Ceará-Mirim lagoa")
+    ),
+    "recMEXj2Me66av8NA": (
+        ("juventude",), "nisia floresta", "RN", "lagoon",
+        ("Lagoa da Juventude Nísia Floresta", "Lagoa Juventude RN")
+    ),
+    "recf5wKXm2dYFljib": (
+        ("pitangui",), "extremoz", "RN", "lagoon",
+        ("Lagoa de Pitangui", "Pitangui Extremoz lagoon")
+    ),
+    "recaxxlgCdN43B5Mv": (
+        ("pedra da boca",), "araruna", "PB", "cave",
+        ("Trilha das Grutas Pedra da Boca", "Pedra da Boca Araruna gruta", "Parque Estadual Pedra da Boca")
+    ),
+    "recviOnQ8ypsJkPHA": (
+        ("pedra da boca",), "araruna", "PB", "trail",
+        ("Trilha da Integração Pedra da Boca", "Pedra da Boca Araruna trilha", "Parque Estadual Pedra da Boca")
+    ),
+    "rec8t94vPV1qXMdMF": (
+        ("pedra da boca",), "araruna", "PB", "trail",
+        ("Parque Estadual Pedra da Boca", "Pedra da Boca Araruna Paraíba")
+    ),
+    "recW8CNjA7eam3DNs": (
+        ("potengi",), "natal", "RN", "boat",
+        ("Rio Potengi catamarã pôr do sol", "Potengi Natal sunset boat", "Rio Potengi Natal")
+    ),
+    "recTmLuCzMSHxOa2a": (
+        ("buzios",), "nisia floresta", "RN", "dunes",
+        ("Dunas de Búzios Nísia Floresta", "Búzios RN dunas pôr do sol")
+    ),
+    "rec4V12si1aD0Jjhw": (
+        ("genipabu", "jenipabu"), "extremoz", "RN", "dunes",
+        ("Dunas de Genipabu pôr do sol", "Genipabu dunes", "Dunas de Jenipabu")
+    ),
+    "recFnyZlkurGl5Q1n": (
+        ("forte dos reis magos", "fortaleza dos reis magos"), "natal", "RN", "fort",
+        ("Forte dos Reis Magos pôr do sol", "Fortaleza dos Reis Magos Natal")
+    ),
+    "recpjdFvc5Lhug3NP": (
+        ("guarairas",), "tibau do sul", "RN", "lagoon",
+        ("Lagoa de Guaraíras pôr do sol", "Guaraíras sunset", "Lagoa de Guaraíras")
+    ),
+    "recJpKZxjqXwZTGTl": (
+        ("redinha",), "natal", "RN", "market",
+        ("Mercado da Redinha Natal", "Mercado Público da Redinha", "Redinha Potengi sunset")
+    ),
+    "recEjTjK8M4jAhNoF": (
+        ("pedra do rosario",), "natal", "RN", "monument",
+        ("Pedra do Rosário Natal", "Pedra do Rosário Rio Potengi")
+    ),
+    "recIoyAKQ5qivGOoL": (
+        ("tourinhos",), "sao miguel do gostoso", "RN", "beach",
+        ("Praia de Tourinhos pôr do sol", "Tourinhos sunset", "Praia de Tourinhos")
+    ),
+}
+
+SUBJECT_TERMS = {
+    "lagoon": ("lagoa", "lagoon", "lake", "lago", "estuario", "estuary"),
+    "cave": ("gruta", "grutas", "caverna", "cave", "caves"),
+    "trail": ("trilha", "trail", "hiking", "rocha", "rock", "parque"),
+    "boat": ("barco", "boat", "catamara", "catamaran", "embarcacao"),
+    "dunes": ("duna", "dunas", "dune", "dunes"),
+    "fort": ("forte", "fortaleza", "fort", "fortress"),
+    "market": ("mercado", "market"),
+    "monument": ("monumento", "monument", "rosario", "santuario"),
+    "beach": ("praia", "beach", "coast", "litoral"),
+}
+
+SUNSET_TERMS = (
+    "por do sol", "sunset", "entardecer", "dusk",
+    "crepusculo", "twilight"
+)
+
+def batch_relevance(activity, page):
+    aliases, municipality, state, subject, queries = B1_PROFILES[activity["id"]]
+
+    info = (page.get("imageinfo") or [{}])[0]
+    ext = info.get("extmetadata") or {}
+
+    def field(key):
+        return clean(str(ext.get(key, {}).get("value", "") or ""))
+
+    raw_title = page.get("title", "")
+    raw_description = field("ImageDescription")
+    raw_categories = field("Categories")
+
+    title = normalize(raw_title)
+    description = normalize(raw_description)
+    categories = normalize(raw_categories)
+    combined = " ".join((title, description, categories))
+    direct = " ".join((title, description))
+
+    def has(text, terms):
+        return any(geo_contains(text, term) for term in terms)
+
+    score = 0
+    reasons = []
+    conflicts = []
+
+    def add(points, reason):
+        nonlocal score
+        score += points
+        reasons.append({"points": points, "reason": reason})
+
+    title_match = has(title, aliases)
+    description_match = has(description, aliases)
+    category_match = has(categories, aliases)
+
+    if title_match:
+        add(45, "atrativo no titulo")
+    if description_match:
+        add(25, "atrativo na descricao")
+    if category_match:
+        add(25, "atrativo nas categorias")
+
+    attraction = title_match or description_match or category_match
+
+    state_name = "paraiba" if state == "PB" else "rio grande do norte"
+
+    state_match = geo_contains(combined, state_name)
+
+    if re.search(
+        r"(?:[-/,]\s*|\(\s*|\b)" + state + r"(?=\s|[).,/_-]|$)",
+        raw_title
+    ):
+        state_match = True
+
+    municipality_match = geo_contains(combined, municipality)
+
+    if state_match:
+        add(25, "estado compativel")
+    if municipality_match:
+        add(30, "municipio compativel")
+
+    # Conflicts in title or description are stronger than
+    # incidental references in broad Commons categories.
+
+    foreign_places = (
+        "pernambuco", "bahia", "alagoas", "sergipe",
+        "espirito santo", "santa catarina", "rio de janeiro",
+        "sao paulo", "portugal", "cabo verde",
+        "armacao dos buzios", "estado do ceara",
+        "paraiba", "rio grande do norte"
+    )
+
+    for place in foreign_places:
+        if place != state_name and geo_contains(direct, place):
+            conflicts.append(place)
+
+    for code in (
+        "RN", "PB", "PE", "CE", "BA", "AL", "SE", "ES",
+        "RJ", "SP", "SC", "PR", "RS", "MA", "PI", "PA", "AM", "MG"
+    ):
+        if code == state:
+            continue
+
+        pattern = r"(?:[-/,]\s*|\(\s*)" + code + r"(?=\s|[).,/_-]|$)"
+
+        if re.search(pattern, raw_title):
+            conflicts.append("UF " + code)
+
+    subject_direct = has(direct, SUBJECT_TERMS[subject])
+    subject_category = has(categories, SUBJECT_TERMS[subject])
+    subject_match = subject_direct or subject_category
+
+    if subject_direct:
+        add(35, "objeto compativel no titulo ou descricao")
+    elif subject_category:
+        add(15, "objeto compativel nas categorias")
+
+    if subject == "lagoon":
+        if has(title, ("praia", "beach")) and not subject_direct:
+            conflicts.append("praia em vez de lagoa")
+
+    if has(title, ("brasao", "bandeira", "logo", "mapa", "flag", "coat of arms")):
+        conflicts.append("objeto nao fotografico ou inadequado")
+
+    sunset = has(direct, SUNSET_TERMS)
+
+    if activity["category"] == "Pôr do sol":
+        if sunset:
+            add(25, "entardecer identificado")
+        else:
+            reasons.append({
+                "points": 0,
+                "reason": "paisagem de contexto; entardecer nao comprovado"
+            })
+
+    # GPS is optional; never infer coordinates from a name.
+    expected = geo_coordinates(activity.get("coordinates"))
+    observed = geo_coordinates({
+        "lat": field("GPSLatitude"),
+        "lon": field("GPSLongitude"),
+    })
+
+    distance = None
+
+    if expected is not None and observed is not None:
+        distance = geo_distance_km(expected, observed)
+        if distance <= 10:
+            add(35, "GPS compativel")
+        elif distance > 30:
+            conflicts.append("GPS distante mais de 30 km")
+
+    geographic_support = (
+        municipality_match or state_match
+        or (distance is not None and distance <= 10)
+    )
+
+    if conflicts or not attraction:
+        confidence = "low"
+    elif geographic_support and subject_match and score >= 85:
+        confidence = "high"
+    elif score >= 35:
+        confidence = "medium"
+    else:
+        confidence = "low"
+
+    # Park photographs do not establish the exact trail.
+    context_only = False
+
+    if activity["name"] == "Grutas":
+        context_only = not has(direct, ("trilha das grutas",))
+
+    if activity["name"] == "Integração":
+        context_only = not has(direct, ("trilha da integracao",))
+
+    if activity["category"] == "Pôr do sol" and not sunset:
+        context_only = True
+
+    if not subject_match:
+        context_only = True
+
+    if context_only and confidence == "high":
+        confidence = "medium"
+
+    return {
+        "score": score,
+        "confidence": confidence,
+        "distanceKm": round(distance, 2) if distance is not None else None,
+        "reasons": reasons,
+        "conflicts": conflicts,
+        "contextOnly": context_only,
+        "subjectMatch": subject_match,
+        "sunsetMatch": sunset,
+    }
+
+def batch_activities(catalog, batch):
+    ids = BATCHES[batch]
+    index = {a["id"]: a for a in catalog["activities"]}
+
+    if len(ids) != len(set(ids)):
+        raise RuntimeError("IDs duplicados no lote")
+
+    if any(i not in index for i in ids):
+        raise RuntimeError("ID ausente no catalogo")
+
+    selected = [index[i] for i in ids]
+
+    if any(a.get("images") for a in selected):
+        raise RuntimeError("Lote contem atividade ja ilustrada")
+
+    return selected
+
+
 def query_for(activity):
+    if activity["id"] in B1_PROFILES:
+        return B1_PROFILES[activity["id"]][4][0]
     name = normalize(activity["name"])
 
     if activity["category"] == "Praia":
@@ -753,7 +1083,10 @@ def search_legacy(activity):
                 queries.extend(variants[key])
                 break
 
-    queries.append(query_for(activity))
+    if activity["id"] in B1_PROFILES:
+        queries.extend(B1_PROFILES[activity["id"]][4])
+    else:
+        queries.append(query_for(activity))
 
     queries = list(dict.fromkeys(queries))
 
@@ -1014,7 +1347,8 @@ def search_legacy(activity):
 # E04.3A.4 GEO INTEGRATION
 
 def search(activity):
-    if activity.get("category") != "Praia":
+    is_batch = activity["id"] in B1_PROFILES
+    if activity.get("category") != "Praia" and not is_batch:
         return search_legacy(activity)
 
     pages = {}
@@ -1051,7 +1385,10 @@ def search(activity):
         if not candidate:
             continue
 
-        result = geographic_relevance(activity, page)
+        result = (
+            batch_relevance(activity, page) if is_batch
+            else geographic_relevance(activity, page)
+        )
         confidence = result["confidence"]
 
         counts[confidence] += 1
@@ -1063,6 +1400,10 @@ def search(activity):
         candidate["relevanceScore"] = result["score"]
         candidate["geographicReasons"] = result["reasons"]
         candidate["distanceKm"] = result["distanceKm"]
+        if is_batch:
+            candidate["contextOnly"] = result["contextOnly"]
+            candidate["subjectMatch"] = result["subjectMatch"]
+            candidate["sunsetMatch"] = result["sunsetMatch"]
 
         eligible.append(candidate)
 
@@ -1146,10 +1487,12 @@ def discover(args):
         if a["category"] == args.category and not a.get("images")
     ]
 
+    if args.batch:
+        activities = batch_activities(catalog, args.batch)
     if args.limit:
         activities = activities[:args.limit]
 
-    if args.category == "Praia" and not args.limit:
+    if not args.batch and args.category == "Praia" and not args.limit:
         assert len(activities) == 14, "Quantidade inesperada de praias"
 
     folder = CACHE / ("review-" + digest(args.category)[:12])
@@ -1165,6 +1508,7 @@ def discover(args):
             "id": activity["id"],
             "name": activity["name"],
             "location": activity.get("location"),
+            "activityCategory": activity["category"],
             "query": query_for(activity),
             "candidates": [],
         }
@@ -1223,6 +1567,9 @@ def discover(args):
                 f'<p>{esc(candidate["title"])}</p>'
                 f'<p>{esc(candidate["author"])} | {esc(candidate["license"])}</p>'
                 f'<p>{esc(candidate["description"][:400])}</p>'
+                f'<p>Confianca: {esc(candidate.get("geographicConfidence", "n/a"))}'
+                f' | Score: {esc(candidate.get("relevanceScore", ""))}</p>'
+                f'<p>Contexto apenas: {esc(candidate.get("contextOnly", False))}</p>'
                 f'<a href="{esc(candidate["sourceUrl"])}" target="_blank" '
                 'rel="noopener noreferrer">Conferir fonte e licença</a>'
                 '</article>'
@@ -1480,11 +1827,16 @@ def main():
 
     parser.add_argument("--category", default="Praia")
     parser.add_argument("--limit", type=int, default=0)
+    parser.add_argument("--batch", choices=sorted(BATCHES))
 
     args = parser.parse_args()
 
     CACHE.mkdir(parents=True, exist_ok=True)
 
+    if args.batch:
+        if args.mode != "discover":
+            parser.error("--batch permitido apenas em discover")
+        args.category = "batch-" + args.batch
     if args.mode == "discover":
         discover(args)
     elif args.mode == "apply":

@@ -158,6 +158,33 @@ atualizar estado -> commit -> push -> deploy.
 
 Agrupar operacoes sempre que isso reduzir trabalho.
 
+### 6.5.1. Continuidade e proporcionalidade
+
+- GitHub e a fonte canonica do estado de engenharia.
+- Em novas conversas, consultar primeiro STATE.md.
+- Consultar JOURNAL.md e codigo apenas quando relevantes.
+- Nao transportar historicos extensos entre conversas.
+- Evitar releituras integrais e repetitivas do repositorio.
+- Agrupar operacoes relacionadas em um unico comando.
+- Reutilizar scripts, ambientes e infraestrutura existentes.
+- Preservar implementacoes previamente validadas.
+- Executar testes proporcionais ao escopo alterado.
+- Evitar aprovacoes intermediarias para operacoes triviais.
+- Usar DECISAO ABERTA somente para escolhas relevantes.
+- Nao antecipar complexidade sem necessidade concreta.
+- Persistir codigo e estado no mesmo commit funcional.
+- Evitar commits exclusivamente burocraticos.
+- Nao repetir testes caros quando os artefatos testados
+  permanecem comprovadamente inalterados.
+- Quando uma dependencia externa estiver indisponivel,
+  preservar o trabalho aproveitavel e avancar em
+  frentes independentes.
+- Distinguir implementacao, validacao local, publicacao
+  e verificacao funcional em producao.
+- Nao declarar uma etapa concluida sem evidencia.
+- Priorizar o produto utilizavel e o prazo da viagem.
+- Manter o estado de retomada explicito no STATE.md.
+
 ### 6.6. Seguranca minima
 
 - Credenciais exclusivamente fora do repositorio.
@@ -521,18 +548,181 @@ Limitacoes:
 - Controles interativos futuros devem permanecer
   acima da camada do link expandido dos cartoes.
 
+### E04.3B - Suspensao temporaria
+
+Status: IMPLEMENTACAO PARCIAL PRESERVADA.
+
+- Selecao editorial de 65 atividades aprovada.
+- Divisao em quatro lotes aprovada.
+- B1: 21 atividades de natureza e paisagens.
+- B2: 12 experiencias aquaticas.
+- B3: 18 atividades historicas e cientificas.
+- B4: 14 passeios terrestres e nauticos.
+
+E04.3B.1:
+- Selecao por IDs implementada para B1.
+- 21 perfis de pesquisa e relevancia implementados.
+- Classificacao geografica e tematica integrada.
+- Distincao entre fotografia especifica e contextual.
+- Perfis da Pedra da Boca aceitam Paraiba.
+- Testes sinteticos aprovados.
+- Validacao das 14 fotografias existentes aprovada.
+- Descoberta interrompida por instabilidade do Commons,
+  com ocorrencias de cirrussearch-too-busy-error.
+- Nao houve aplicacao de novas fotografias.
+- Nao houve manifesto B1 concluido.
+- Diretorio local de revisao B1 vazio no diagnostico.
+- Catalogo e frontend preservados.
+- Adaptacao Python preservada para retomada posterior.
+
+Limitacoes:
+- Classificador B1 ainda nao validado sobre uma
+  amostra real completa de fotografias.
+- Perfis B2, B3 e B4 ainda nao implementados.
+- Aplicacao de lotes mistos e reutilizacao direta
+  de fotografias existentes ainda pendentes.
+- Antes de retomar B1, tratar o diretorio de revisao
+  vazio existente sem apagar o cache de consultas.
+- Avaliar interrupcao antecipada de consultas quando
+  a API apresentar indisponibilidade persistente.
+
+### Selecao fotografica aprovada
+
+B1 - Natureza e paisagens (21):
+
+Lagoas:
+Alcacuz; Arituba; Bonfim; Carcara; Coca-Cola;
+Genipabu; Guarairas; Jacuma; Juventude; Pitangui.
+
+Trilhas:
+Grutas; Integracao; Pedra da Boca.
+
+Por do sol:
+Catamara pelo Rio Potengi; Dunas de Buzios;
+Dunas de Genipabu; Imediacoes do Forte dos Reis Magos;
+Lagoa de Guarairas; Mercado da Redinha;
+Pedra do Rosario; Praia de Tourinhos.
+
+B2 - Experiencias aquaticas (12):
+
+Aula de kitesurf em Maracajau;
+Aula de surfe em Ponta Negra;
+Aula de wingfoil em Pirangi;
+Caiaque na Redinha;
+Caiaque ou pedalinho na Arituba;
+Canoa havaiana em Ponta Negra;
+Mergulho com cilindro em Maracajau;
+Snorkel em Maracajau;
+Snorkel em Perobas;
+Snorkel em Pirangi;
+Stand-up paddle em Pitangui;
+Stand-up paddle em Ponta Negra.
+
+B3 - Historia e ciencia (18):
+
+Historico e cultural:
+Beco da Lama;
+Centro de Turismo de Natal;
+Complexo Cultural Rampa;
+Forte dos Reis Magos;
+Igreja do Galo;
+Instituto Historico e Geografico do RN;
+Ludovicus - Instituto Camara Cascudo;
+Museu Cafe Filho;
+Museu Camara Cascudo da UFRN;
+Museu de Cultura Popular Djalma Maranhao;
+Pinacoteca Potiguar;
+Teatro Alberto Maranhao.
+
+Turismo cientifico:
+Cajueiro de Pirangi;
+Centro de Cultura Espacial da Barreira do Inferno;
+Museu Camara Cascudo;
+Museu de Ciencias Morfologicas da UFRN;
+Parque das Ciencias da UFRN;
+Planetario de Parnamirim.
+
+B4 - Passeios terrestres e nauticos (14):
+
+Buggy e quadriciclo:
+Dunas fixas de Genipabu;
+Dunas moveis de Genipabu;
+Litoral norte + dunas moveis;
+Litoral norte tradicional;
+Lagoa do Carcara;
+Pipa, Cacimbinhas e por do sol;
+Pipa, Chapadao e Sibauma;
+Pipa, Dunas de Malemba.
+
+Barco ou catamara:
+Auto do Potengi;
+Barra do Cunhau com barco e transporte;
+Entardecer na Lagoa de Guarairas;
+Galinhos com barco e transporte;
+Passeio ecologico em Barra do Cunhau;
+Por do sol no Rio Potengi.
+
+A selecao acima corresponde aos registros existentes
+no catalogo, identificados por categoria e nome.
+Resolver os IDs canonicos antes de implementar
+os perfis dos lotes B2, B3 e B4.
+
+### Repriorizacao do roadmap
+
+Decisao aprovada em 2026-12-21:
+
+- E01, E02 e E03: concluidas.
+- E04.1, E04.2 e E04.3A: concluidas.
+- E04.3B: suspensa temporariamente.
+- E04.3C, E04.3D, E04.4 e E04.5: adiadas.
+- E05: proxima frente ativa.
+- E06 e E07: prioritarias antes da viagem.
+- E08: opcional.
+
+O enriquecimento fotografico nao bloqueia o backend,
+a colaboracao ou a agenda.
+
+Cobertura fotografica vigente: 14/182 atividades.
+Cobertura textual vigente: 182/182 atividades.
+
+A sincronizacao do commit fotografico com GitHub
+foi confirmada. A publicacao dessa versao no Pages
+ainda requer verificacao funcional.
 
 ## 11. Proximo passo
 
-E04.3B - Enriquecimento fotografico das outras
-65 atividades prioritarias.
+E05.1 - Planejamento e inicializacao do backend.
 
-Reutilizar o pipeline validado na E04.3A.
-Executar descoberta, revisao editorial, aplicacao,
-validacao e consolidacao em lotes controlados.
-Nao aplicar fotografias sem aprovacao editorial.
-Preservar as 14 fotografias ja incorporadas.
+Objetivo:
+Disponibilizar persistencia compartilhada para
+participantes, preferencias, votos, favoritos,
+comentarios e agenda da viagem.
 
-E04.3C: atividades complementares.
-E04.3D: validacao fotografica consolidada.
-A cobertura integral nao bloqueia a E05.
+Arquitetura aprovada:
+- Python e FastAPI.
+- SQLite persistente.
+- Docker Compose.
+- Hospedagem local.
+- Cloudflare Named Tunnel existente.
+- Frontend estatico no GitHub Pages.
+
+Primeira operacao:
+Inspecionar a estrutura atual do repositorio,
+definir o modelo minimo de dados e os contratos
+da API necessarios para E06 e E07.
+
+Priorizar uma unica aplicacao backend simples.
+Nao criar microservicos ou infraestrutura adicional.
+Nao introduzir dados privados no repositorio publico.
+Nao depender da disponibilidade do backend para
+a navegacao no catalogo turistico.
+
+Prazo de referencia:
+Adamo chega em 29/12/2026.
+Nove dias completos de atividades:
+30/12/2026 a 07/01/2027.
+
+Retomada fotografica:
+Voltar a E04.3B.1 quando oportuno, reutilizando
+o script e o cache existentes, sem repetir o piloto
+das 14 praias.

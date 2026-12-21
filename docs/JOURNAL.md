@@ -341,3 +341,25 @@ Piloto fotografico E04.3A concluido.
 
 Limitacoes registradas no STATE.md.
 Proxima etapa: E04.3B, outras 65 atividades prioritarias.
+
+## E04.3B.1 - Suspensao e transicao para E05
+
+Data: 2026-12-21 09:20:00
+
+- Selecao de 65 atividades prioritarias aprovada.
+- Quatro lotes definidos: B1=21, B2=12, B3=18, B4=14.
+- Pipeline adaptado para selecao por IDs e perfis B1.
+- Classificacao geografica e tematica implementada.
+- Testes sinteticos e validacao fotografica aprovados.
+- Descoberta interrompida por instabilidade do Commons.
+- Nenhuma fotografia nova aplicada.
+- Script adaptado preservado.
+- Diretorio de revisao B1 vazio, sem manifesto.
+- Catalogo permanece com 182 atividades e 14 fotos.
+- Regras de continuidade e proporcionalidade consolidadas.
+- E04 restante adiada por decisao do desenvolvedor.
+- E05 definida como proxima frente ativa.
+- E06 e E07 priorizadas para entrega antes da viagem.
+
+Retomada: consultar STATE.md e iniciar E05.1.
+A expansao fotografica permanece recuperavel.
