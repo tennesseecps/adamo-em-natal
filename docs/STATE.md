@@ -305,7 +305,7 @@ Ainda nao implementados:
 - E02.1: inspecao concluida, 206 registros.
 - E02.2: modelo de dados aprovado.
 - E02.3A: 51 atividades, 5 categorias importadas.
-- E02.3B: 70 atividades, pendente.
+- E02.3B: 70 atividades importadas; acumulado 121/182.
 - E02.3C: 61 atividades, pendente.
 - Catalogo: frontend/public/data/catalog.json.
 - Enriquecimento editorial reservado para E04.
@@ -313,5 +313,5 @@ Ainda nao implementados:
 
 ## 11. Proximo passo
 
-E02.3B - Importar o segundo lote de 70 atividades,
-preservando as 51 atividades existentes.
+E02.3C - Importar o lote final de 61 atividades,
+preservando as 121 atividades existentes.

@@ -57,3 +57,12 @@
 - Registros privados e administrativos excluidos.
 - Corrigida colisao entre funcao Git e git.exe.
 - Proximo passo: E02.3B.
+
+## E02.3B - Segundo lote do catalogo
+
+- 70 novas atividades em 5 categorias.
+- Acumulado: 121 atividades em 10 categorias.
+- Registros anteriores preservados integralmente.
+- Datas publicas de eventos mantidas em eventDate.
+- Precos e links importados, sujeitos a revisao editorial.
+- Proximo passo: E02.3C.

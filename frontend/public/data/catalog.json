@@ -2,9 +2,14 @@
     "schemaVersion":  1,
     "categories":  [
                        "Atividades aquáticas",
+                       "Comprinhas",
+                       "Gastronomia",
+                       "Histórico e cultural",
                        "Lagoa",
+                       "Noite de dança",
                        "Pôr do sol",
                        "Praia",
+                       "Programação cultural",
                        "Trilha"
                    ],
     "activities":  [
@@ -1180,6 +1185,1686 @@
 
                                        ],
                            "notes":  null
+                       },
+                       {
+                           "id":  "recHgPKtwvfb7VtXI",
+                           "name":  "Antigo Shopping do Artesanato Potiguar",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recECnX7ZbraBQeff",
+                           "name":  "Centrinho de Pipa",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recKlyTzvsyYM3RXp",
+                           "name":  "Centro de Artesanato da Praia dos Artistas",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recfbtTBrnDkVmg6F",
+                           "name":  "Centro de Turismo de Natal",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recyvyEdlOJEuljmm",
+                           "name":  "Comércio do Alecrim",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recDyCnygc08kaVrb",
+                           "name":  "Feirinha de Ponta Negra",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recKi4E8QeRewJHoy",
+                           "name":  "Feirinha do Cajueiro de Pirangi",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recT9R0w3JTEHh77f",
+                           "name":  "Mercado Cultural de Petrópolis",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recjR89vaJGJgzFqe",
+                           "name":  "Mercado de Ponta Negra",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recdUiQPM6tyyNiPl",
+                           "name":  "Midway Mall",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recOjaPK5Bej7os6v",
+                           "name":  "Natal Shopping",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recd9wUAyPtPrhzDV",
+                           "name":  "Praia Shopping",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recewdENplPctZ5bE",
+                           "name":  "Roteiro compras e cultura",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recLSXvqUg0CedvH6",
+                           "name":  "Roteiro compras em Pipa",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recXPIFfflctcm1EH",
+                           "name":  "Roteiro compras noturnas",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recW4eH58FGbbKW0m",
+                           "name":  "Roteiro sabores potiguares",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rechQR3yCJzi9YPhD",
+                           "name":  "Vilarte",
+                           "category":  "Comprinhas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec66dhr1VPepLDSt",
+                           "name":  "Beira Mar Restaurante",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Frutos do mar",
+                           "description":  null,
+                           "location":  "Ponta Negra, Av. Erivan França, 12",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recLE6xHJDIyDb2NT",
+                           "name":  "Frutos do Mar Restaurante",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Frutos do mar",
+                           "description":  null,
+                           "location":  "Ponta Negra, Rua Poeta Jorge Fernandes, 654",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recl80oT012Q92Jo9",
+                           "name":  "Manary Gastronomia \u0026 Arte",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Frutos do mar",
+                           "description":  null,
+                           "location":  "Ponta Negra",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recFoivuaRR7MeP5b",
+                           "name":  "Mercado Público da Redinha",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Frutos do mar",
+                           "description":  null,
+                           "location":  "Redinha",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "reccfyric5PN3J6Wm",
+                           "name":  "NAU Frutos do Mar",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Frutos do mar",
+                           "description":  null,
+                           "location":  "Cidade Jardim",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recYCHtcIcbdSyGuh",
+                           "name":  "Peixada do Cumpadre",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Frutos do mar",
+                           "description":  null,
+                           "location":  "Candelária",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recTUipP2XyWnpmEe",
+                           "name":  "Toca do Caranguejo",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Frutos do mar",
+                           "description":  null,
+                           "location":  "Pirangi",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recheCWgrDJzrEIAm",
+                           "name":  "Carcará — Cultura, Cachaça e Comida",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Potiguar e sertaneja",
+                           "description":  null,
+                           "location":  "Candelária",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recgQoy4CUIZOOlaa",
+                           "name":  "Casa do Matuto",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Potiguar e sertaneja",
+                           "description":  null,
+                           "location":  "Praia dos Artistas",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recK3wDYCaVSfGxM1",
+                           "name":  "Churrascaria do Arnaldo Original",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Potiguar e sertaneja",
+                           "description":  null,
+                           "location":  "Tirol",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "reclgm9X09ZRSVOX4",
+                           "name":  "Farofa D’água",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Potiguar e sertaneja",
+                           "description":  null,
+                           "location":  "Ponta Negra",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recyKAmQZA6sNUfbA",
+                           "name":  "Gostoso Sabor",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Potiguar e sertaneja",
+                           "description":  null,
+                           "location":  "Neópolis",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec51ZrGxZt8UajlX",
+                           "name":  "Mangai",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Potiguar e sertaneja",
+                           "description":  null,
+                           "location":  "Ponta Negra",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec77gIxgHf3I8CoB",
+                           "name":  "Paçoca de Pilão",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Potiguar e sertaneja",
+                           "description":  null,
+                           "location":  "Pirangi do Norte",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recJvSzb0XaYJQ2Ne",
+                           "name":  "Pau Brasil Bar e Restaurante",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Potiguar e sertaneja",
+                           "description":  null,
+                           "location":  "Candelária",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recSYsMeChHUqCmIJ",
+                           "name":  "Restaurante Seridó",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Potiguar e sertaneja",
+                           "description":  null,
+                           "location":  "Cidade Alta",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recyrqCeS7jNtNrT1",
+                           "name":  "Tábua de Carne — Via Costeira",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Potiguar e sertaneja",
+                           "description":  null,
+                           "location":  "Via Costeira",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recZutC3ChOlJGtEU",
+                           "name":  "U1000D Tião",
+                           "category":  "Gastronomia",
+                           "subcategory":  "Potiguar e sertaneja",
+                           "description":  null,
+                           "location":  "Neópolis",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recmLIz619jB94eNq",
+                           "name":  "Beco da Lama",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recSWNydjSijPJIxs",
+                           "name":  "Centro de Turismo de Natal",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec669HILWXf99Cf5",
+                           "name":  "Complexo Cultural Rampa",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recYZJhzWS06Q0AWa",
+                           "name":  "Forte dos Reis Magos",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rectDJyNY6YtpIJk7",
+                           "name":  "Igreja do Galo",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "rec4XREyvjYcxCO6p",
+                           "name":  "Instituto Histórico e Geográfico do RN",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recwhpJlQn0SnZ1of",
+                           "name":  "Ludovicus – Instituto Câmara Cascudo",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "reco3dMOkggsiPgCm",
+                           "name":  "Museu Café Filho",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recFYrkDPbYzjIF18",
+                           "name":  "Museu Câmara Cascudo da UFRN",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recVDMJoA1rT1q5dx",
+                           "name":  "Museu de Cultura Popular Djalma Maranhão",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recdMj1X3jeLNSvU5",
+                           "name":  "Pinacoteca Potiguar",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recAZUzRdRHylaU6G",
+                           "name":  "Roteiro A — História militar",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recatH21k4NrQ79YA",
+                           "name":  "Roteiro B — Natal colonial",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recTx1CYcYsenBGiH",
+                           "name":  "Roteiro C — Cultura potiguar",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recXeiVwQzftIMLSF",
+                           "name":  "Roteiro D — Ribeira histórica",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "reczzp6KTsZSupELB",
+                           "name":  "Roteiro E — Ciência e história natural",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "reclqsy911v9KBvcA",
+                           "name":  "Teatro Alberto Maranhão",
+                           "category":  "Histórico e cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recI0zG8fqBflRlDx",
+                           "name":  "Forró do Figa",
+                           "category":  "Noite de dança",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recGa1ou9dzNIMBqE",
+                           "name":  "Quinta Que Te Quero Samba",
+                           "category":  "Noite de dança",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recm2wcvLTLKreiYH",
+                           "name":  "Segunda de Vagabundo",
+                           "category":  "Noite de dança",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recvTEFzqUtRclKO4",
+                           "name":  "Seu Jerimum",
+                           "category":  "Noite de dança",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null,
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recNjWGto9ktqXUTn",
+                           "name":  "Apaixona Natal",
+                           "category":  "Programação cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Neópolis, Natal",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  33,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+                                         "https://www.outgo.com.br/apaixona-natal"
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+                                           "https://www.outgo.com.br/apaixona-natal"
+                                       ],
+                           "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
+                           "eventDate":  "2027-01-05"
+                       },
+                       {
+                           "id":  "recmTAxIAjKU1nku2",
+                           "name":  "Cave Summer — Lu \u0026 Robertinho, DJ Porps e Gota Elétrica",
+                           "category":  "Programação cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Casa Jardim, Pirangi do Norte, Parnamirim",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+                                         "https://www.evenyx.com/cave-summer"
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+                                           "https://www.evenyx.com/cave-summer"
+                                       ],
+                           "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
+                           "eventDate":  "2027-01-05"
+                       },
+                       {
+                           "id":  "rec9KSRXusvtt2QZz",
+                           "name":  "Exposição Gestos Populares",
+                           "category":  "Programação cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Complexo Cultural Rampa, Natal",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  0,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+                                         "https://www.sympla.com.br/evento/exposicao-gestos-populares/3657841"
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+                                           "https://www.sympla.com.br/evento/exposicao-gestos-populares/3657841"
+                                       ],
+                           "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "recMgGc5ie6ga6BTt",
+                           "name":  "Festa de Santos Reis",
+                           "category":  "Programação cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Bairro Santos Reis, Natal",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+                                         "https://voyagevoyage.com.br/festa-de-santos-reis-natal/"
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+                                           "https://voyagevoyage.com.br/festa-de-santos-reis-natal/"
+                                       ],
+                           "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
+                           "eventDate":  "2027-01-06"
+                       },
+                       {
+                           "id":  "recKO8udjt19ffGBs",
+                           "name":  "Fóbica do Jubila",
+                           "category":  "Programação cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Polo Mirassol, Natal",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  0,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+                                         "https://agorarn.com.br/natal/polo-mirassol-shows-janeiro-natal/"
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+                                           "https://agorarn.com.br/natal/polo-mirassol-shows-janeiro-natal/"
+                                       ],
+                           "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
+                           "eventDate":  "2027-01-03"
+                       },
+                       {
+                           "id":  "recgWhfKdp8EcAAAW",
+                           "name":  "Let\u0027s Pipa — Nattan, Zé Vaqueiro e GBR",
+                           "category":  "Programação cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Pipa, Tibau do Sul",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+                                         "https://baladapp.com.br/eventos/a/8871"
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+                                           "https://baladapp.com.br/eventos/a/8871"
+                                       ],
+                           "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
+                           "eventDate":  "2026-12-30"
+                       },
+                       {
+                           "id":  "recAhDxV4RVdwepNF",
+                           "name":  "Natal em Natal — música e atrações do Polo Mirassol",
+                           "category":  "Programação cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Espaço Cultural Marilene Dantas, Mirassol, Natal",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  0,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+                                         "https://natal.rn.gov.br/news/post2/46247"
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+                                           "https://natal.rn.gov.br/news/post2/46247"
+                                       ],
+                           "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
+                           "eventDate":  null
+                       },
+                       {
+                           "id":  "reclCLfahC5cKUdrR",
+                           "name":  "Rastapé — Kátia \u0026 Aduílio e Forró no Ponto",
+                           "category":  "Programação cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Rastapé Casa de Forró, Ponta Negra, Natal",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  44,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+                                         "https://www.outgo.com.br/primeiro-forro-do-ano-com-katia-e-aduillio-no-rastape"
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+                                           "https://www.outgo.com.br/primeiro-forro-do-ano-com-katia-e-aduillio-no-rastape"
+                                       ],
+                           "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
+                           "eventDate":  "2027-01-02"
+                       },
+                       {
+                           "id":  "receKS3DYubBDN8Om",
+                           "name":  "Redação Praia — Éric Land, Lipe Lucena e Gustavo Godoy",
+                           "category":  "Programação cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Av. Deputado Márcio Marinho, 125, Pirangi do Norte, Parnamirim",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+                                         "https://www.outgo.com.br/redacao-praia-2027-eric-land-lipe-lucena-gustavo-godoy"
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+                                           "https://www.outgo.com.br/redacao-praia-2027-eric-land-lipe-lucena-gustavo-godoy"
+                                       ],
+                           "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
+                           "eventDate":  "2027-01-05"
+                       },
+                       {
+                           "id":  "recwVB1R9ZEfxRoRE",
+                           "name":  "Redação Praia — Jonas Esticado, Núzio Medeiros, Math Gomes e Daniel Donato",
+                           "category":  "Programação cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Av. Deputado Márcio Marinho, 125, Pirangi do Norte, Parnamirim",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+                                         "https://www.outgo.com.br/redacao-praia-2027-jonas-nuzio-math-gomes-daniel-nonato"
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+                                           "https://www.outgo.com.br/redacao-praia-2027-jonas-nuzio-math-gomes-daniel-nonato"
+                                       ],
+                           "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
+                           "eventDate":  "2027-01-02"
+                       },
+                       {
+                           "id":  "recStdzUWNeh47OsO",
+                           "name":  "Shows públicos de Réveillon",
+                           "category":  "Programação cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Ponta Negra e Redinha, Natal",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  0,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+                                         "https://tribunadonorte.com.br/natal/prefeitura-de-natal-anuncia-atracoes-do-reveillon-na-redinha-e-em-ponta-negra-nesta-segunda-feira/"
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+                                           "https://tribunadonorte.com.br/natal/prefeitura-de-natal-anuncia-atracoes-do-reveillon-na-redinha-e-em-ponta-negra-nesta-segunda-feira/"
+                                       ],
+                           "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
+                           "eventDate":  "2026-12-31"
+                       },
+                       {
+                           "id":  "recQwgy6cJTuR2eoa",
+                           "name":  "Solana Beach Club — Astral",
+                           "category":  "Programação cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Lagoa Restaurante, Tibau do Sul",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+                                         "https://baladapp.com.br/pt-BR/eventos/solana-beach-club/9822"
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+                                           "https://baladapp.com.br/pt-BR/eventos/solana-beach-club/9822"
+                                       ],
+                           "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
+                           "eventDate":  "2026-12-30"
+                       },
+                       {
+                           "id":  "reclS1OUSFKS6KX7X",
+                           "name":  "Solana Beach Club — Festa de verão",
+                           "category":  "Programação cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Lagoa Restaurante, Tibau do Sul",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+                                         "https://baladapp.com.br/pt-BR/eventos/solana-beach-club/9822"
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+                                           "https://baladapp.com.br/pt-BR/eventos/solana-beach-club/9822"
+                                       ],
+                           "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
+                           "eventDate":  "2027-01-01"
+                       },
+                       {
+                           "id":  "recP7PprLYOdZUClA",
+                           "name":  "Solana Beach Club — Pedrinho Z",
+                           "category":  "Programação cultural",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Lagoa Restaurante, Tibau do Sul",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+                                         "https://baladapp.com.br/pt-BR/eventos/solana-beach-club/9822"
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+                                           "https://baladapp.com.br/pt-BR/eventos/solana-beach-club/9822"
+                                       ],
+                           "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
+                           "eventDate":  "2027-01-02"
                        }
                    ]
 }
