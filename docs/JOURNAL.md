@@ -29,3 +29,11 @@
 - Build e lint aprovados.
 - Regra imperativa de comunicacao incorporada.
 - Proximo passo: E01.4.
+
+## 2026-12-21 | E01.4
+
+- GitHub Pages habilitado.
+- Workflow de build, lint e deploy criado.
+- Publicacao automatica configurada na branch main.
+- Primeiro deploy acionado pelo push.
+- Proximo passo: E01.5.
