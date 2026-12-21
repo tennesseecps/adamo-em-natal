@@ -326,8 +326,8 @@ Ainda nao implementados:
 - Paleta: petroleo, turquesa, areia, marfim e coral.
 - Tipografia nativa, sem fontes externas.
 - Componentes: Button, Card, Tag, SectionHeading e EmptyState.
-- E03.2: navegacao e pagina inicial implementadas; validacao visual pendente.
-- E03.3: catalogo, pesquisa e filtros.
+- E03.2: navegacao e pagina inicial implementadas e aprovadas visualmente.
+- E03.3: catalogo, pesquisa e filtros implementados; validacao funcional pendente.
 - E03.4: detalhes das atividades.
 - E03.5: responsividade, testes e publicacao.
 
@@ -338,7 +338,14 @@ Ainda nao implementados:
 - Agenda, Mapa e Favoritos com telas provisorias.
 - Fotografias definitivas reservadas para E04.
 
+- E03.3: lista como visualizacao padrao, com alternativa em grade.
+- Pesquisa instantanea normalizada e por multiplos termos.
+- Filtros combinaveis de categoria e subcategoria.
+- Ordenacao original, alfabetica e por categoria.
+- Parametros de pesquisa e visualizacao preservados na URL.
+- Filtros dependentes de enriquecimento editorial adiados para E04.
+
 ## 11. Proximo passo
 
-Validar visualmente a E03.2 apos o deploy.
-Em seguida, E03.3 - Refinar catalogo, pesquisa e filtros.
+Validar funcionalmente E03.3 apos o deploy.
+Em seguida, E03.4 - Paginas individuais das atividades.

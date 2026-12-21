@@ -1,8 +1,32 @@
+import { useEffect, useMemo, useState } from 'react'
 import type { Catalog } from '../lib/catalog'
-import { categoryIcons, normalizeSearch } from '../lib/catalog'
-import type { Route } from '../lib/navigation'
+import {
+  categoryIcons,
+  categoryOrder,
+  normalizeSearch,
+} from '../lib/catalog'
+import type {
+  ExploreParams,
+  Route,
+  SortOrder,
+  ViewMode,
+} from '../lib/navigation'
 import { routeHref } from '../lib/navigation'
-import { Card, EmptyState, SectionHeading, Tag } from '../components/ui'
+import {
+  Button,
+  Card,
+  EmptyState,
+  SectionHeading,
+  Tag,
+} from '../components/ui'
+
+const collator = new Intl.Collator('pt-BR', {
+  sensitivity: 'base',
+  numeric: true,
+})
+
+const fieldClass =
+  'min-h-11 w-full rounded-xl border border-black/10 bg-white px-3 py-2 text-sm text-ink'
 
 export function Explore({
   catalog,
@@ -11,84 +35,353 @@ export function Explore({
   catalog: Catalog
   route: Route
 }) {
-  const query = normalizeSearch(route.query)
+  const [filters, setFilters] = useState<ExploreParams>(() => ({
+    category: route.category,
+    subcategory: route.subcategory,
+    query: route.query,
+    sort: route.sort,
+    view: route.view,
+  }))
 
-  const activities = catalog.activities.filter(activity => {
-    const categoryMatches =
-      !route.category || activity.category === route.category
+  useEffect(() => {
+    setFilters({
+      category: route.category,
+      subcategory: route.subcategory,
+      query: route.query,
+      sort: route.sort,
+      view: route.view,
+    })
+  }, [route])
 
-    const searchMatches = !query || normalizeSearch(
-      [
+  function updateFilters(patch: Partial<ExploreParams>) {
+    const next = { ...filters, ...patch }
+
+    setFilters(next)
+
+    // Keep the URL synchronized without reloading the page,
+    // moving the scroll position or creating a history entry
+    // for every character typed.
+    window.history.replaceState(
+      window.history.state,
+      '',
+      routeHref('explorar', next),
+    )
+  }
+
+  const categories = useMemo(() => [
+    ...categoryOrder.filter(c => catalog.categories.includes(c)),
+    ...catalog.categories.filter(c => !categoryOrder.includes(c)),
+  ], [catalog])
+
+  const subcategories = useMemo(() => {
+    const values = catalog.activities
+      .filter(activity =>
+        !filters.category || activity.category === filters.category,
+      )
+      .map(activity => activity.subcategory)
+      .filter((value): value is string => Boolean(value))
+
+    return [...new Set(values)].sort(collator.compare)
+  }, [catalog, filters.category])
+
+  const searchIndex = useMemo(() =>
+    catalog.activities.map(activity => ({
+      activity,
+      text: normalizeSearch([
         activity.name,
         activity.category,
         activity.subcategory,
         activity.location,
         activity.description,
-      ].filter(Boolean).join(' '),
-    ).includes(query)
+      ].filter(Boolean).join(' ')),
+    })),
+  [catalog])
 
-    return categoryMatches && searchMatches
-  })
+  const activities = useMemo(() => {
+    const terms = normalizeSearch(filters.query)
+      .split(/\s+/)
+      .filter(Boolean)
+
+    const result = searchIndex
+      .filter(({ activity, text }) =>
+        (!filters.category || activity.category === filters.category) &&
+        (!filters.subcategory || activity.subcategory === filters.subcategory) &&
+        terms.every(term => text.includes(term)),
+      )
+      .map(({ activity }) => activity)
+
+    if (filters.sort === 'name-asc') {
+      result.sort((a, b) => collator.compare(a.name, b.name))
+    }
+
+    if (filters.sort === 'name-desc') {
+      result.sort((a, b) => collator.compare(b.name, a.name))
+    }
+
+    if (filters.sort === 'category') {
+      result.sort((a, b) =>
+        collator.compare(a.category, b.category) ||
+        collator.compare(a.name, b.name),
+      )
+    }
+
+    return result
+  }, [searchIndex, filters])
+
+  const activeFilters = Boolean(
+    filters.query ||
+    filters.category ||
+    filters.subcategory ||
+    filters.sort !== 'original',
+  )
+
+  function clearFilters() {
+    updateFilters({
+      query: '',
+      category: '',
+      subcategory: '',
+      sort: 'original',
+    })
+  }
 
   return (
     <div className="space-y-6">
       <SectionHeading
-        title={route.category || 'Explorar experiências'}
-        subtitle={`${activities.length} experiências encontradas`}
+        title="Explorar experiências"
+        subtitle={`${catalog.activities.length} possibilidades para sua viagem.`}
       />
 
-      {route.query && (
-        <p className="text-sm text-muted">
-          Busca: <strong>{route.query}</strong>
-        </p>
-      )}
-
-      <div className="flex flex-wrap gap-2">
-        <a
-          href={routeHref('explorar')}
-          className={`rounded-full px-4 py-2 text-sm font-semibold ${
-            !route.category ? 'bg-petroleum text-white' : 'bg-sand text-petroleum'
-          }`}
-        >
-          Todas
-        </a>
-        {catalog.categories.map(category => (
-          <a
-            key={category}
-            href={routeHref('explorar', { category, query: route.query })}
-            className={`rounded-full px-4 py-2 text-sm font-semibold ${
-              route.category === category
-                ? 'bg-petroleum text-white'
-                : 'bg-sand text-petroleum'
-            }`}
+      <Card className="space-y-4 p-4 md:p-6">
+        <div className="space-y-2">
+          <label
+            htmlFor="catalog-search"
+            className="text-sm font-semibold text-petroleum"
           >
-            {category}
-          </a>
-        ))}
+            Buscar experiências
+          </label>
+
+          <div className="flex items-center gap-2 rounded-xl border border-black/10 bg-white px-3">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              width="20"
+              height="20"
+              fill="none"
+              stroke="currentColor"
+              strokeWidth="1.8"
+              className="shrink-0 text-muted"
+            >
+              <circle cx="10.5" cy="10.5" r="6.5" />
+              <path d="m16 16 5 5" />
+            </svg>
+
+            <input
+              id="catalog-search"
+              type="search"
+              value={filters.query}
+              onChange={event =>
+                updateFilters({ query: event.target.value })
+              }
+              placeholder="Passeio, lugar ou atividade"
+              className="min-h-12 min-w-0 flex-1 bg-transparent text-sm"
+            />
+          </div>
+        </div>
+
+        <div className="grid grid-cols-1 gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <label className="space-y-2">
+            <span className="text-xs font-semibold text-petroleum">
+              Categoria
+            </span>
+
+            <select
+              value={filters.category}
+              onChange={event => updateFilters({
+                category: event.target.value,
+                subcategory: '',
+              })}
+              className={fieldClass}
+            >
+              <option value="">Todas as categorias</option>
+              {categories.map(category => (
+                <option key={category} value={category}>
+                  {category}
+                </option>
+              ))}
+            </select>
+          </label>
+
+          <label className="space-y-2">
+            <span className="text-xs font-semibold text-petroleum">
+              Subcategoria
+            </span>
+
+            <select
+              value={filters.subcategory}
+              disabled={subcategories.length === 0}
+              onChange={event =>
+                updateFilters({ subcategory: event.target.value })
+              }
+              className={`${fieldClass} disabled:opacity-50`}
+            >
+              <option value="">
+                {subcategories.length
+                  ? 'Todas as subcategorias'
+                  : 'Não disponível'}
+              </option>
+
+              {subcategories.map(subcategory => (
+                <option key={subcategory} value={subcategory}>
+                  {subcategory}
+                </option>
+              ))}
+            </select>
+          </label>
+
+          <label className="space-y-2 sm:col-span-2 lg:col-span-1">
+            <span className="text-xs font-semibold text-petroleum">
+              Ordenação
+            </span>
+
+            <select
+              value={filters.sort}
+              onChange={event =>
+                updateFilters({ sort: event.target.value as SortOrder })
+              }
+              className={fieldClass}
+            >
+              <option value="original">Ordem original</option>
+              <option value="name-asc">Nome: A–Z</option>
+              <option value="name-desc">Nome: Z–A</option>
+              <option value="category">Por categoria</option>
+            </select>
+          </label>
+        </div>
+
+        {activeFilters && (
+          <div className="flex flex-wrap items-center gap-2">
+            {filters.category && <Tag>{filters.category}</Tag>}
+            {filters.subcategory && <Tag>{filters.subcategory}</Tag>}
+            {filters.query && <Tag>Busca: {filters.query}</Tag>}
+
+            <Button variant="ghost" onClick={clearFilters}>
+              Limpar filtros
+            </Button>
+          </div>
+        )}
+      </Card>
+
+      <div className="flex flex-wrap items-center justify-between gap-3">
+        <p
+          role="status"
+          aria-live="polite"
+          className="text-sm font-medium text-muted"
+        >
+          {activities.length} de {catalog.activities.length} experiências
+        </p>
+
+        <div
+          role="group"
+          aria-label="Modo de visualização"
+          className="flex rounded-xl bg-sand/70 p-1"
+        >
+          {([
+            { value: 'list', label: 'Lista' },
+            { value: 'grid', label: 'Grade' },
+          ] as { value: ViewMode; label: string }[]).map(item => (
+            <button
+              key={item.value}
+              type="button"
+              aria-pressed={filters.view === item.value}
+              onClick={() => updateFilters({ view: item.value })}
+              className={`flex min-h-11 items-center gap-2 rounded-lg px-3 text-xs font-semibold ${
+                filters.view === item.value
+                  ? 'bg-petroleum text-white'
+                  : 'text-petroleum'
+              }`}
+            >
+              <svg
+                viewBox="0 0 24 24"
+                width="17"
+                height="17"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="1.8"
+                strokeLinecap="round"
+                aria-hidden="true"
+              >
+                {item.value === 'list' ? (
+                  <path d="M8 5h13M8 12h13M8 19h13M3 5h1M3 12h1M3 19h1" />
+                ) : (
+                  <path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z" />
+                )}
+              </svg>
+
+              {item.label}
+            </button>
+          ))}
+        </div>
       </div>
 
       {activities.length === 0 ? (
-        <EmptyState
-          title="Nenhuma experiência encontrada"
-          description="Experimente outra categoria ou termo de busca."
-        />
+        <div className="space-y-3 text-center">
+          <EmptyState
+            title="Nenhuma experiência encontrada"
+            description="Tente outro termo de busca ou remova os filtros."
+          />
+
+          <Button variant="secondary" onClick={clearFilters}>
+            Ver todas as experiências
+          </Button>
+        </div>
       ) : (
-        <div className="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div className={
+          filters.view === 'grid'
+            ? 'grid grid-cols-2 gap-3 md:grid-cols-3 lg:grid-cols-4'
+            : 'grid grid-cols-1 gap-3 lg:grid-cols-2'
+        }>
           {activities.map(activity => (
-            <Card key={activity.id} className="flex items-start gap-4 p-4">
-              <span
+            <Card
+              key={activity.id}
+              className={
+                filters.view === 'grid'
+                  ? 'flex min-w-0 flex-col gap-3 p-3 md:p-4'
+                  : 'flex min-w-0 items-start gap-4 p-4'
+              }
+            >
+              <div
                 aria-hidden="true"
-                className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl bg-sand text-2xl"
+                className={
+                  filters.view === 'grid'
+                    ? 'flex aspect-[16/10] items-center justify-center rounded-xl bg-sand text-4xl'
+                    : 'flex h-14 w-14 shrink-0 items-center justify-center rounded-xl bg-sand text-2xl'
+                }
               >
                 {categoryIcons[activity.category] ?? '✨'}
-              </span>
-              <div className="min-w-0 space-y-2">
-                <h2 className="font-semibold leading-snug text-petroleum">
+              </div>
+
+              <div className="min-w-0 flex-1 space-y-2">
+                <h2 className="break-words font-semibold leading-snug text-petroleum">
                   {activity.name}
                 </h2>
-                <Tag>{activity.subcategory || activity.category}</Tag>
+
+                <div className="flex flex-wrap gap-1">
+                  <Tag>{activity.category}</Tag>
+                  {activity.subcategory && (
+                    <Tag>{activity.subcategory}</Tag>
+                  )}
+                </div>
+
                 {activity.location && (
-                  <p className="text-xs text-muted">{activity.location}</p>
+                  <p className="break-words text-xs text-muted">
+                    {activity.location}
+                  </p>
+                )}
+
+                {activity.description && (
+                  <p className="line-clamp-2 text-sm leading-relaxed text-muted">
+                    {activity.description}
+                  </p>
                 )}
               </div>
             </Card>

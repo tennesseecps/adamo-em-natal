@@ -110,3 +110,16 @@
 - Lint e build aprovados.
 - Catalogo original preservado e validado por SHA256.
 - Proximo passo: validacao visual e E03.3.
+
+## E03.3 - Catalogo, pesquisa e filtros
+
+- Validacao visual da E03.2 aprovada pelo desenvolvedor.
+- Pesquisa instantanea, normalizada e por multiplos termos.
+- Filtros combinaveis e contagem dinamica de resultados.
+- Ordenacao com quatro opcoes.
+- Lista como padrao e grade alternativa.
+- Parametros preservados na URL sem recarregar a pagina.
+- Nenhuma dependencia adicional.
+- Lint e build aprovados.
+- Catalogo preservado por SHA256.
+- Proximo passo: validacao funcional e E03.4.

@@ -1,9 +1,17 @@
 export type Page = 'inicio' | 'explorar' | 'agenda' | 'mapa' | 'favoritos'
+export type SortOrder = 'original' | 'name-asc' | 'name-desc' | 'category'
+export type ViewMode = 'list' | 'grid'
 
-export interface Route {
-  page: Page
+export interface ExploreParams {
   category: string
+  subcategory: string
   query: string
+  sort: SortOrder
+  view: ViewMode
+}
+
+export interface Route extends ExploreParams {
+  page: Page
 }
 
 const pages: Page[] = [
@@ -14,21 +22,32 @@ const pages: Page[] = [
   'favoritos',
 ]
 
+const sortOrders: SortOrder[] = [
+  'original',
+  'name-asc',
+  'name-desc',
+  'category',
+]
+
 export function readRoute(): Route {
   const hash = window.location.hash.replace(/^#\/?/, '')
   const [path, search = ''] = hash.split('?')
   const params = new URLSearchParams(search)
+  const sort = params.get('ordem') as SortOrder
 
   return {
     page: pages.includes(path as Page) ? path as Page : 'inicio',
     category: params.get('categoria') ?? '',
+    subcategory: params.get('subcategoria') ?? '',
     query: params.get('q') ?? '',
+    sort: sortOrders.includes(sort) ? sort : 'original',
+    view: params.get('visual') === 'grade' ? 'grid' : 'list',
   }
 }
 
 export function routeHref(
   page: Page,
-  params?: { category?: string; query?: string },
+  params?: Partial<ExploreParams>,
 ) {
   const search = new URLSearchParams()
 
@@ -36,8 +55,20 @@ export function routeHref(
     search.set('categoria', params.category)
   }
 
+  if (params?.subcategory) {
+    search.set('subcategoria', params.subcategory)
+  }
+
   if (params?.query) {
     search.set('q', params.query)
+  }
+
+  if (params?.sort && params.sort !== 'original') {
+    search.set('ordem', params.sort)
+  }
+
+  if (params?.view === 'grid') {
+    search.set('visual', 'grade')
   }
 
   const suffix = search.toString()
