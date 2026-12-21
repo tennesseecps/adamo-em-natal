@@ -735,3 +735,34 @@ Data: 2026-12-21 14:28:04.
 - Build and publication checks follow in this operation.
 - Live user acceptance remains pending.
 - Public SHA256: 27F708147DF83EF77F46087C8E6859492EB227C3CB1ACF76F36C6EC12882CE2A.
+
+## E09.6 - Gastronomy release closure
+
+- Closed: 2026-12-21 17:41:12.
+- Functional commit 625d08f pushed at 17:33:23.
+- Live acceptance: 9/9, confirmed by the user.
+- All gastronomy checks and collaboration regressions
+  approved by the user.
+- E09.3A: 7m38s.
+- E09.3B: 10m36s.
+- E09.3C: 5m29s.
+- E09.4: approximately 20 minutes.
+- E09.5 implementation, observed active windows:
+  approximately 20 minutes, excluding interruptions.
+- Live testing duration not independently measured.
+- Total elapsed time not treated as active work time.
+
+### Lessons retained
+
+- Persist research and editorial candidates incrementally.
+- Preserve private research outside the public repository.
+- Use explicit publication field allowlists.
+- Separate historical prices from current quotations.
+- Technical integrity does not establish factual accuracy.
+- Keep tests proportional to a single-developer project.
+- Remove unused imports after deleting Vite middleware.
+- Pass Python source through stdin in PowerShell 5.1.
+- Normalize documentation EOF before git diff --check.
+- Recover from partial failures without repeating
+  successful integration or build operations.
+- Record acceptance and documentation with minimal overhead.

@@ -1394,7 +1394,36 @@ Publication remains deferred until E09.3E.
   excerpts and new third-party photographs excluded.
 - Backend, database, authentication and tunnel unchanged.
 - Interactive meal simulator remains deferred.
-- Publication and live acceptance: pending.
-- NEXT: E09.5.4 - verify GitHub Pages deployment,
-  enriched cards, activity details, prices, links
-  and existing collaboration features.
+- Publication confirmed by live user testing; acceptance 9/9.
+- E09.5.4: completed and accepted.
+
+## E09.6 - Gastronomy release closure
+
+- Closed: 2026-12-21 17:41:12.
+- Status: COMPLETE for the approved gastronomy scope.
+- Functional commit: 625d08f.
+- Production: 18 enriched gastronomy activities.
+- Price references: 32.
+- Public dataset SHA256:
+  27F708147DF83EF77F46087C8E6859492EB227C3CB1ACF76F36C6EC12882CE2A.
+- Live user acceptance: 9/9.
+- Existing collaboration features accepted.
+- Lint: zero errors and warnings.
+- Production build: 51 modules.
+- Backend, database and tunnel unchanged.
+- Private research and original candidates preserved.
+- Full independent editorial source audit not established.
+
+### Pending scope
+
+- Interactive meal simulator: deferred.
+- Enrichment of the remaining 164 activities.
+- Maps, geolocation and agenda navigation.
+- Operational readiness and backup strategy.
+- Additional photographs and review licensing.
+
+### Next decision
+
+No new implementation authorized.
+Select the next priority with the user.
+Read STATE first when resuming.
