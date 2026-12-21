@@ -1263,3 +1263,24 @@ Proxima etapa: definir com o usuario as prioridades restantes.
 - Proximo passo: E09.2E, pesquisar as seis atividades restantes.
 - Depois: consolidacao E09.2F e definicao dos dados publicaveis antes da E09.3.
 - Atualizado: 2026-12-21 14:16:19.
+
+## E09.2E-F - Pesquisa gastronomica consolidada
+
+- Pesquisa intermediaria concluida: 18/18 atividades.
+- Lotes 1 e 2: 12 fichas anteriores preservadas.
+- Lote 3: seis fichas acrescentadas.
+- Arquivo local: E:\backups\adamo-em-natal\enrichment-research.json
+- SHA256 atual: 8D77A3DEAD5EA19587B719E2F19E2211D4D26A9DB520BD13CD3AACBC617B94DB
+- SHA256 anterior: 8C0DDC4DF30868FEC62EFB4B9C66331D1781DC51DF857DD7D81101929B143648
+- Backup anterior: E:\backups\adamo-em-natal\enrichment-research.json.before-lot3-20261221-142804-242.bak
+- Tamanho atual: 109218 bytes.
+- Cobertura e identificadores: 18/18.
+- Pendencias de identidade: Frutos do Mar e Toca do Caranguejo.
+- Divergencias de horarios e enderecos registradas.
+- Mercado da Redinha tratado como mercado multicomerciante.
+- Restaurante Serido: pesquisa oficial de precos localizada, unidade ainda nao confirmada.
+- Valores desconhecidos preservados como null.
+- Dados de pesquisa continuam fora do Git e do GitHub Pages.
+- Nenhuma alteracao no catalogo, frontend, backend ou SQLite.
+- Proximo passo: E09.3, definir modelo publicavel e implementacao visual.
+- Atualizado: 2026-12-21 14:28:04.

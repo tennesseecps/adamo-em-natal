@@ -662,3 +662,19 @@ Data: 2026-12-21 14:16:19.
 - Nenhuma alteracao no catalogo, frontend, backend ou SQLite.
 - Dados reconstruidos dos relatorios aprovados; fontes nao reabertas nesta operacao.
 - Proximo passo: E09.2E.
+
+## E09.2E-F - Lote 3 e consolidacao
+
+Data: 2026-12-21 14:28:04.
+
+- Seis atividades restantes pesquisadas.
+- Fontes publicas consultadas e referencias registradas.
+- Pesquisa gastronomica: 18/18.
+- Preservacao das 12 fichas anteriores validada por comparacao estrutural serializada.
+- Backup: E:\backups\adamo-em-natal\enrichment-research.json.before-lot3-20261221-142804-242.bak
+- Arquivo consolidado: E:\backups\adamo-em-natal\enrichment-research.json
+- SHA256: 8D77A3DEAD5EA19587B719E2F19E2211D4D26A9DB520BD13CD3AACBC617B94DB
+- Restricoes de publicacao mantidas.
+- Identidade, horarios e precos incertos explicitamente sinalizados.
+- Producao inalterada.
+- Proxima etapa: E09.3.
