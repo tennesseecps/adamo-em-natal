@@ -705,3 +705,17 @@ Data: 2026-12-21 14:28:04.
 - Lesson: check existing Vite instances before starting another.
 - Lesson: capture stdout and stderr during server startup.
 - Next: E09.3C.
+
+### 2026-12-21 - E09.3C checkpoint
+
+- C.1: existing detail page inspected at 14:53:43.
+- C.2: editorial component implemented at 14:54:54.
+- C.2: build passed; lint reported two Fast Refresh warnings.
+- C.3: integration completed at 14:56:08.
+- C.3: formatting functions extracted; both warnings resolved.
+- User requested clickable address and mobile WhatsApp links.
+- Google Maps, WhatsApp and telephone links integrated.
+- C.4: user explicitly approved visual acceptance, 10/10.
+- C.5: final validation, documentation and checkpoint commit.
+- No publication of editorial candidate data.
+- Next: E09.3D.

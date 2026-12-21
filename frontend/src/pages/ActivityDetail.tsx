@@ -5,6 +5,14 @@ import { PreferenceControls } from '../components/PreferenceControls'
 import { useState } from 'react'
 import type { Catalog } from '../lib/catalog'
 import { ActivityMedia } from '../components/ActivityMedia'
+import {
+  ActivityEnrichmentDetails,
+  ActivitySpecialties,
+} from '../components/ActivityEnrichmentDetails'
+import {
+  formatEnrichmentDuration,
+  formatEnrichmentBudget,
+} from '../lib/enrichmentFormat'
 import { safeExternalUrl } from '../lib/urls'
 import type { Route } from '../lib/navigation'
 import { routeHref } from '../lib/navigation'
@@ -92,6 +100,13 @@ export function ActivityDetail({
     )
   }
 
+  const enrichment = activity.enrichment
+  const location = enrichment?.address ?? activity.location
+  const openingHours = enrichment?.hours ?? activity.editorial?.openingHours
+  const mapUrl = location
+    ? `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${activity.name}, ${location}`)}`
+    : null
+
   const editorial = activity.editorial
   const rating = editorial?.rating
 
@@ -125,13 +140,17 @@ export function ActivityDetail({
     },
     {
       label: 'Duração',
-      value: formatDuration(activity.durationMinutes),
+      value: enrichment
+        ? formatEnrichmentDuration(enrichment.durationMinutes)
+        : formatDuration(activity.durationMinutes),
     },
     {
       label: 'Custo estimado',
-      value: typeof activity.estimatedCost === 'number'
-        ? currency.format(activity.estimatedCost)
-        : 'A confirmar',
+      value: enrichment?.budget
+        ? `${formatEnrichmentBudget(enrichment.budget)} (estimativa)`
+        : typeof activity.estimatedCost === 'number'
+          ? currency.format(activity.estimatedCost)
+          : 'A confirmar',
     },
     {
       label: 'Avaliação',
@@ -207,10 +226,21 @@ export function ActivityDetail({
           {activity.name}
         </h1>
 
-        {activity.location && (
-          <p className="text-sm text-muted">
-            {activity.location}
-          </p>
+        {location && (
+          enrichment && mapUrl ? (
+            <a
+              href={mapUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex min-h-11 items-center break-words text-sm font-semibold text-petroleum underline"
+            >
+              {location} {'\u2197'}
+            </a>
+          ) : (
+            <p className="text-sm text-muted">
+              {location}
+            </p>
+          )
         )}
 
         {activity.eventDate && (
@@ -269,8 +299,12 @@ export function ActivityDetail({
         <h2 className="section-title">Sobre a experiência</h2>
 
         <p className="whitespace-pre-line text-sm leading-relaxed text-muted">
-          {activity.description || 'Descrição em preparação.'}
+          {enrichment?.description ?? (activity.description || 'Descrição em preparação.')}
         </p>
+
+        <ActivitySpecialties
+          specialties={enrichment?.specialties}
+        />
       </Card>
 
       {Boolean(editorial?.highlights?.length) && (
@@ -288,13 +322,13 @@ export function ActivityDetail({
       <Card className="space-y-4 p-5 md:p-6">
         <h2 className="section-title">Planeje sua visita</h2>
 
-        {editorial?.openingHours && (
+        {openingHours && (
           <div className="space-y-1">
             <h3 className="text-sm font-semibold text-petroleum">
               Horários
             </h3>
             <p className="whitespace-pre-line text-sm text-muted">
-              {editorial.openingHours}
+              {openingHours}
             </p>
           </div>
         )}
@@ -312,14 +346,14 @@ export function ActivityDetail({
           </div>
         )}
 
-        {activity.location ? (
+        {location ? (
           <div className="space-y-2">
             <p className="text-sm text-muted">
-              Local informado: {activity.location}
+              Local informado: {location}
             </p>
 
             <a
-              href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${activity.name}, ${activity.location}`)}`}
+              href={mapUrl ?? undefined}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex min-h-11 items-center font-semibold text-petroleum hover:underline"
@@ -331,6 +365,10 @@ export function ActivityDetail({
           <p className="text-sm text-muted">
             Localização em preparação.
           </p>
+        )}
+
+        {enrichment && (
+          <ActivityEnrichmentDetails enrichment={enrichment} />
         )}
 
         {links.length > 0 ? (
@@ -351,11 +389,11 @@ export function ActivityDetail({
               </a>
             ))}
           </div>
-        ) : (
+        ) : !enrichment?.links?.length ? (
           <p className="text-sm text-muted">
             Links e informações adicionais em preparação.
           </p>
-        )}
+        ) : null}
 
         {activity.notes && (
           <p className="rounded-xl bg-sand/50 p-3 text-xs leading-relaxed text-muted">
@@ -421,7 +459,7 @@ export function ActivityDetail({
 
       <div className="space-y-2 text-xs leading-relaxed text-muted">
         <p>
-          {editorial?.level === 'detailed'
+          {enrichment || editorial?.level === 'detailed'
             ? 'Informações detalhadas.'
             : editorial?.level === 'basic'
               ? 'Informações essenciais.'

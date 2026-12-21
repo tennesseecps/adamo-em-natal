@@ -1345,3 +1345,27 @@ Proxima etapa: E09.3B - cards compactos enriquecidos.
 
 Next step: E09.3C - enriched activity detail page.
 Publication remains deferred until E09.3E.
+
+### E09.3C - Enriched activity details - CLOSED
+
+- Status: implemented and accepted on 2026-12-21.
+- User visual acceptance: 10/10.
+- Enriched description, specialties, address, duration, estimated
+  individual budget, opening hours, contacts, reservations,
+  useful links and editorial notices integrated.
+- Address opens Google Maps in a new tab.
+- Brazilian mobile numbers open WhatsApp when recognized.
+- Explicit WhatsApp contacts open WhatsApp directly.
+- Landline numbers retain telephone links.
+- Invalid or ambiguous contact formats remain plain text.
+- WhatsApp account registration is not independently verified.
+- Shared formatting functions extracted into enrichmentFormat.ts.
+- Existing media, comments, voting, favorites, agenda,
+  sharing, references and original catalog fallback preserved.
+- Lint: zero warnings and zero errors.
+- Production build passed without candidate data.
+- No backend or database changes.
+- Candidate remains exclusively local and unchanged.
+
+Next step: E09.3D - cost simulator.
+Publication remains deferred until E09.3E.
