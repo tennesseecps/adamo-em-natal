@@ -319,9 +319,19 @@ Ainda nao implementados:
 - Catalogo publico identico ao arquivo local.
 - Nenhuma dependencia do Airtable em runtime.
 
+### E03 - Frontend mobile-first
+
+- Direcao visual AB aprovada: tropical sofisticado e aplicativo contemporaneo.
+- E03.1: sistema visual e componentes basicos implementados.
+- Paleta: petroleo, turquesa, areia, marfim e coral.
+- Tipografia nativa, sem fontes externas.
+- Componentes: Button, Card, Tag, SectionHeading e EmptyState.
+- E03.2: navegacao e pagina inicial.
+- E03.3: catalogo, pesquisa e filtros.
+- E03.4: detalhes das atividades.
+- E03.5: responsividade, testes e publicacao.
+
 ## 11. Proximo passo
 
-E03 - Frontend mobile-first.
-
-Apresentar as subetapas da E03 e discutir
-a identidade visual e a navegacao da aplicacao.
+E03.2 - Implementar estrutura de navegacao
+e pagina inicial utilizando o sistema visual.

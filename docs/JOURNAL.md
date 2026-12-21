@@ -86,3 +86,13 @@
 - Importacao unica concluida.
 - Sincronizacao permanente dispensada.
 - Proximo passo: E03, frontend mobile-first.
+
+## E03.1 - Identidade visual
+
+- Direcao AB aprovada.
+- Tokens visuais e estilos globais implementados.
+- Cinco componentes reutilizaveis.
+- Suporte a foco por teclado e movimento reduzido.
+- Nenhuma dependencia adicional.
+- Lint e build aprovados.
+- Proximo passo: E03.2.
