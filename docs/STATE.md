@@ -234,12 +234,12 @@ Incorporar os cuidados ao desenvolvimento.
 
 ### E05 - Backend e infraestrutura
 
-- [ ] API FastAPI.
-- [ ] SQLite e persistencia.
-- [ ] Docker Compose.
-- [ ] Cloudflare Named Tunnel.
+- [x] API FastAPI.
+- [x] SQLite e persistencia.
+- [x] Docker Compose.
+- [x] Cloudflare Named Tunnel.
 - [ ] Autenticacao simples.
-- [ ] Integracao frontend/backend.
+- [ ] Integracao frontend/backend: implementada; verificacao em producao pendente.
 
 ### E06 - Colaboracao
 
@@ -316,13 +316,7 @@ Data: 2026-12-21.
 - Workflow run: 50776980802.
 - URL: https://tennesseecps.github.io/adamo-em-natal/
 
-Ainda nao implementados:
-- Interface definitiva do frontend.
-- Backend.
-- Banco de dados.
-- Sincronizacao Airtable.
-
-- Configuracao do tunnel para esta aplicacao.
+Estado inicial superado pelas entregas E02-E05.
 
 ### E02 - Decisoes e progresso
 
@@ -689,40 +683,99 @@ A sincronizacao do commit fotografico com GitHub
 foi confirmada. A publicacao dessa versao no Pages
 ainda requer verificacao funcional.
 
+### E05.1 - Backend operacional
+
+Data: 2026-12-21.
+
+Status: IMPLEMENTADO.
+Backend publicado e validado.
+Frontend integrado, lint e build aprovados.
+Verificacao funcional no Pages pendente.
+
+- FastAPI 0.168.3 e Uvicorn 0.58.0.
+- Python 3.12 e SQLite nativo, sem ORM.
+- Tabelas: participants, sessions, votes, favorites,
+  comments e agenda.
+- Persistencia comprovada apos recriacao do container.
+- Dados sinteticos de teste removidos.
+- Nenhum dado pessoal inserido.
+- API publica: https://adamo-api.tennesseelabs.com.br
+- Health: /health, HTTP 200 e database=ok.
+- CORS: https://tennesseecps.github.io
+- CORS positivo, negativo e preflight validados.
+- CORS nao substitui autenticacao.
+
+Infraestrutura:
+- Compose: backend/compose.yaml.
+- Container: adamo-em-natal-api-1.
+- Porta interna: 8000.
+- Porta local: 127.0.0.1:8765.
+- Volume: adamo-em-natal_adamo_data.
+- Banco no container: /data/adamo.sqlite3.
+- Reinicializacao: unless-stopped.
+- Tunnel existente: tennesseelabs-local.
+- Container tunnel: tennesseelabs-tunnel.
+- Rede externa compartilhada: tennesseelabs-public.
+- Alias da API: adamo-api.
+- Rota Cloudflare: http://adamo-api:8000.
+- DNS e HTTPS validados.
+- Tunnel e Voxa preservados sem reinicializacao.
+- Voxa web respondeu HTTP 200.
+- MCP do Voxa nao foi retestado.
+
+Operacao:
+- Rede externa deve existir antes do compose up.
+- Se o container tunnel for recriado, assegurar
+  conexao com tennesseelabs-public, preservando
+  video-transcript_default e o gateway original.
+- Nao remover o volume SQLite.
+- Credenciais e dados privados fora do Git.
+- Backup do SQLite ainda pendente.
+
+Frontend:
+- Cliente reutilizavel em frontend/src/lib/api.ts.
+- Timeout de cinco segundos.
+- Health check independente do catalogo.
+- Indicador de conectividade no rodape.
+- Catalogo nao depende da resposta da API.
+- Validacao funcional em navegador ainda pendente.
+
+Modelo colaborativo aprovado:
+- Semicolaborativo.
+- Participantes votam, favoritam, comentam e
+  propoem atividades para a agenda.
+- Administrador confirma e gerencia a agenda.
+- Identificacao simples e persistente no navegador.
+- Mecanismo de sessao e autenticacao a definir
+  na E05.2, sem OAuth ou cadastro complexo.
+
+Tempos registrados:
+- E05.1A: 3min57s; estimativa 15-20min.
+- E05.1B: 2min03s; estimativa 20-30min.
+- E05.1C: 4min16s; estimativa 15-30min.
+- E05.1D: em andamento.
+- Estimativa total original: 65-100min.
+
 ## 11. Proximo passo
 
-E05.1 - Planejamento e inicializacao do backend.
+1. Confirmar deploy do frontend e verificar em
+   navegador o indicador de conectividade,
+   o catalogo e as fotografias existentes.
 
-Objetivo:
-Disponibilizar persistencia compartilhada para
-participantes, preferencias, votos, favoritos,
-comentarios e agenda da viagem.
+2. E05.2 - Identificacao e autenticacao simples.
+   Definir participantes, sessao persistente,
+   identificacao inicial e permissao administrativa.
 
-Arquitetura aprovada:
-- Python e FastAPI.
-- SQLite persistente.
-- Docker Compose.
-- Hospedagem local.
-- Cloudflare Named Tunnel existente.
-- Frontend estatico no GitHub Pages.
+3. E06.1 - Votos, favoritos e comentarios.
+4. E06.2 - Ranking coletivo.
+5. E07 - Agenda semicolaborativa, atividades
+   previamente decididas, reservas e custos.
 
-Primeira operacao:
-Inspecionar a estrutura atual do repositorio,
-definir o modelo minimo de dados e os contratos
-da API necessarios para E06 e E07.
+Prioridade: disponibilizar votacao rapidamente.
+E04 fotografica permanece suspensa.
+Preservar as 182 atividades, 15 categorias e
+14 fotografias existentes.
 
-Priorizar uma unica aplicacao backend simples.
-Nao criar microservicos ou infraestrutura adicional.
-Nao introduzir dados privados no repositorio publico.
-Nao depender da disponibilidade do backend para
-a navegacao no catalogo turistico.
-
-Prazo de referencia:
-Adamo chega em 29/12/2026.
-Nove dias completos de atividades:
-30/12/2026 a 07/01/2027.
-
-Retomada fotografica:
-Voltar a E04.3B.1 quando oportuno, reutilizando
-o script e o cache existentes, sem repetir o piloto
-das 14 praias.
+Prazo:
+- Chegada: 29/12/2026.
+- Dias completos: 30/12/2026 a 07/01/2027.

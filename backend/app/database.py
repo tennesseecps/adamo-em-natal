@@ -1,0 +1,93 @@
+import os
+import sqlite3
+from pathlib import Path
+
+DB_PATH = Path(
+    os.getenv("DB_PATH", "runtime/adamo.sqlite3")
+)
+
+SCHEMA = """
+CREATE TABLE IF NOT EXISTS participants (
+    id INTEGER PRIMARY KEY,
+    name TEXT NOT NULL UNIQUE,
+    role TEXT NOT NULL DEFAULT 'participant'
+        CHECK(role IN ('participant', 'admin')),
+    active INTEGER NOT NULL DEFAULT 1
+);
+
+CREATE TABLE IF NOT EXISTS sessions (
+    token_hash TEXT PRIMARY KEY,
+    participant_id INTEGER NOT NULL
+        REFERENCES participants(id),
+    expires_at TEXT NOT NULL
+);
+
+CREATE TABLE IF NOT EXISTS votes (
+    participant_id INTEGER NOT NULL
+        REFERENCES participants(id),
+    activity_id TEXT NOT NULL,
+    value INTEGER NOT NULL
+        CHECK(value BETWEEN 0 AND 3),
+    updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    PRIMARY KEY(participant_id, activity_id)
+);
+
+CREATE TABLE IF NOT EXISTS favorites (
+    participant_id INTEGER NOT NULL
+        REFERENCES participants(id),
+    activity_id TEXT NOT NULL,
+    PRIMARY KEY(participant_id, activity_id)
+);
+
+CREATE TABLE IF NOT EXISTS comments (
+    id INTEGER PRIMARY KEY,
+    participant_id INTEGER NOT NULL
+        REFERENCES participants(id),
+    activity_id TEXT NOT NULL,
+    body TEXT NOT NULL,
+    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS agenda (
+    id INTEGER PRIMARY KEY,
+    activity_id TEXT,
+    title TEXT NOT NULL,
+    day TEXT NOT NULL,
+    start_time TEXT,
+    end_time TEXT,
+    status TEXT NOT NULL DEFAULT 'proposed'
+        CHECK(status IN (
+            'proposed', 'confirmed', 'cancelled'
+        )),
+    proposed_by INTEGER
+        REFERENCES participants(id),
+    notes TEXT,
+    estimated_cost_cents INTEGER
+        CHECK(estimated_cost_cents >= 0),
+    reservation_status TEXT,
+    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);
+"""
+
+def connect():
+    DB_PATH.parent.mkdir(parents=True, exist_ok=True)
+    conn = sqlite3.connect(DB_PATH, timeout=10)
+    conn.row_factory = sqlite3.Row
+    conn.execute("PRAGMA foreign_keys = ON")
+    return conn
+
+def initialize():
+    conn = connect()
+    try:
+        conn.execute("PRAGMA journal_mode = WAL")
+        conn.executescript(SCHEMA)
+        conn.commit()
+    finally:
+        conn.close()
+
+def check_database():
+    conn = connect()
+    try:
+        return conn.execute("SELECT 1").fetchone()[0] == 1
+    finally:
+        conn.close()

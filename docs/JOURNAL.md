@@ -363,3 +363,24 @@ Data: 2026-12-21 09:20:00
 
 Retomada: consultar STATE.md e iniciar E05.1.
 A expansao fotografica permanece recuperavel.
+
+## E05.1 - Backend operacional e integracao
+
+Data: 2026-12-21.
+
+- FastAPI, SQLite e Docker Compose implementados.
+- Seis tabelas colaborativas inicializadas.
+- Persistencia apos recriacao comprovada.
+- Falha inicial no teste Python corrigida via stdin.
+- Named Tunnel existente reutilizado.
+- Rede compartilhada tennesseelabs-public criada.
+- API publicada em adamo-api.tennesseelabs.com.br.
+- HTTPS, CORS e preflight aprovados.
+- Tunnel e Voxa preservados sem reinicializacao.
+- Voxa web HTTP 200.
+- Cliente API integrado ao frontend.
+- Lint sem erros ou avisos; build aprovado.
+- Modelo semicolaborativo aprovado.
+- Catalogo e fotografias preservados.
+- Verificacao funcional do Pages pendente.
+- Proximo desenvolvimento: E05.2.

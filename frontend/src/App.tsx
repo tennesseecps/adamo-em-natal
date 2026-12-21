@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import type { Catalog } from './lib/catalog'
 import { loadCatalog } from './lib/catalog'
+import { checkApi } from './lib/api'
 import { readRoute, routeHref } from './lib/navigation'
 import { Navigation } from './components/Navigation'
 import { Button, EmptyState } from './components/ui'
@@ -28,6 +29,29 @@ export default function App() {
   const [catalog, setCatalog] = useState<Catalog | null>(null)
   const [error, setError] = useState('')
   const [attempt, setAttempt] = useState(0)
+
+  const [apiStatus, setApiStatus] = useState<
+    'checking' | 'online' | 'offline'
+  >('checking')
+
+  useEffect(() => {
+    const controller = new AbortController()
+
+    checkApi(controller.signal)
+      .then(available => {
+        if (!controller.signal.aborted) {
+          setApiStatus(available ? 'online' : 'offline')
+        }
+      })
+      .catch(() => {
+        if (!controller.signal.aborted) {
+          setApiStatus('offline')
+        }
+      })
+
+    return () => controller.abort()
+  }, [])
+
 
   useEffect(() => {
     function handleHashChange() {
@@ -127,6 +151,13 @@ export default function App() {
 
       <footer className="app-shell pb-28 text-center text-xs text-muted md:pb-8">
         Adamo em Natal · Verão 2026 / 2027
+        <p className="mt-2" role="status">
+          {apiStatus === 'checking'
+            ? 'Verificando conexão...'
+            : apiStatus === 'online'
+              ? 'Serviço colaborativo online'
+              : 'Serviço colaborativo indisponível'}
+        </p>
       </footer>
     </div>
   )
