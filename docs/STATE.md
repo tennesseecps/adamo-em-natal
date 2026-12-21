@@ -394,7 +394,7 @@ Ainda nao implementados:
 - Sem novas dependencias ou infraestrutura editorial.
 
 - E04.2A: enriquecimento textual de 14 praias e 3 trilhas.
-- Cobertura editorial textual acumulada: 124/182.
+- Cobertura editorial textual acumulada: 155/182.
 - Fotografias pendentes para E04.3.
 - Precos, avaliacoes, coordenadas e duracoes ainda nao confirmados.
 - Trilhas: percursos e dificuldades requerem confirmacao local.
@@ -448,6 +448,25 @@ Ainda nao implementados:
 - Planetario sem sessoes publicas confirmadas para o periodo da viagem.
 - Horarios especiais e recessos universitarios pendentes de confirmacao.
 
+- E04.2G: enriquecimento de 17 atividades de compras e 14 culturais.
+- Datas, precos, nomes e links originais preservados.
+- Programacao cultural consultada em 21/12/2026.
+- Anuncios de produtores diferenciados de realizacao efetiva.
+- Fobica do Jubila: contratacao publica identificada para 03/01.
+- Polo Mirassol anunciado ate 10/01/2027.
+- Gestos Populares anunciado ate 24/01/2027.
+- Santos Reis: programacao especifica de 2027 nao corroborada.
+- Reveillon publico anunciado, grade musical ainda pendente.
+- Rastape: divergencia no horario de encerramento.
+- Cave Summer e Lets Pipa: formacoes musicais originais requerem confirmacao.
+- Redacao Praia: divergencia na grafia de Daniel Donato.
+- Solana de 01/01: Ariel B identificado na pagina atualizada.
+- Mercado de Ponta Negra e antigo Shopping do Artesanato requerem identificacao.
+- Possivel sobreposicao entre centros de artesanato preservada para revisao.
+- Feira do Cajueiro sem confirmacao operacional especifica.
+- Referencias anteriores reutilizadas como contexto quando aplicavel.
+- Horarios festivos e disponibilidade de ingressos pendentes.
+
 ## 11. Proximo passo
 
-E04.2G - Comprinhas e programacao cultural: 31 atividades.
+E04.2H - Turismo esportivo e turismo rural: 27 atividades.

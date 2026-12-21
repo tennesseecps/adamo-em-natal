@@ -278,3 +278,20 @@
 - SHA256 atual: 57EB3245F7A25FD4818ABE9BAC906BAA7A144D0C2F2603B2AE941883A9D97C91
 - Cobertura editorial textual acumulada: 124/182.
 - Proximo passo: E04.2G.
+
+## E04.2G - Compras e programacao cultural
+
+- Pesquisa editorial realizada em 2026-12-21.
+- 17 atividades de compras e 14 culturais enriquecidas.
+- 17 localizacoes adicionadas e 14 preservadas.
+- 12 datas originais preservadas.
+- Precos e links originais preservados.
+- Anuncios, divergencias e informacoes pendentes explicitados.
+- Atividades com fonte unica: 18.
+- 151 atividades fora do lote preservadas.
+- Fotografias reservadas para E04.3.
+- Lint e build aprovados.
+- SHA256 anterior: 57EB3245F7A25FD4818ABE9BAC906BAA7A144D0C2F2603B2AE941883A9D97C91
+- SHA256 atual: 8453FF20C5A8DC78EF43D5AF5C61404BD341C58697907C68C65EC3C21A5FC06A
+- Cobertura editorial textual acumulada: 155/182.
+- Proximo passo: E04.2H.

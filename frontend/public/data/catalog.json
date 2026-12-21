@@ -2571,8 +2571,8 @@
                            "name":  "Antigo Shopping do Artesanato Potiguar",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "O guia municipal de turismo ainda apresenta o Shopping do Artesanato Potiguar como opção de compras. Entretanto, a denominação antiga do registro sugere uma possível mudança comercial que não foi esclarecida pelas fontes consultadas. A identidade atual do empreendimento e sua eventual relação com outros centros de artesanato precisam ser verificadas.",
+                           "location":  "Avenida Engenheiro Roberto Freire, Ponta Negra, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2588,15 +2588,48 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Artesanato regional",
+                                                                "Ponta Negra",
+                                                                "Identidade comercial pendente"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o nome atual e o endereço",
+                                                                   "Não presuma que seja um estabelecimento distinto do Vilarte"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Visite Natal - Guia de compras",
+                                                                    "url":  "https://visit.natal.br/compras",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Grupo Hazbun - Shopping Vilarte",
+                                                                    "url":  "https://hazbun.com.br/shoppingvilarte/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recECnX7ZbraBQeff",
                            "name":  "Centrinho de Pipa",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Área comercial da vila de Pipa, adequada para caminhar e conhecer lojas de arte, decoração, roupas e presentes. O portal turístico local divulga estabelecimentos especializados em artesanato brasileiro, como a Buriti. A visita pode ser combinada com refeições e outras atividades na vila.",
+                           "location":  "Avenida Baía dos Golfinhos e arredores, Pipa, Tibau do Sul, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2612,15 +2645,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Lojas de arte",
+                                                                "Presentes",
+                                                                "Passeio a pé"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme horários de cada loja",
+                                                                   "Considere o movimento da alta temporada"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Portal Pipa - Loja Buriti",
+                                                                    "url":  "https://pipa.com.br/buriti/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recKlyTzvsyYM3RXp",
                            "name":  "Centro de Artesanato da Praia dos Artistas",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Centro comercial tradicional dedicado à venda de artesanato. A associação de comerciantes é apresentada pela ABIH RN como responsável por um conjunto de mais de cem lojas. É uma opção para conhecer diferentes produtos regionais em uma única parada na orla urbana.",
+                           "location":  "Avenida Presidente Café Filho, 1160, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2636,15 +2693,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Artesanato",
+                                                                "Diversidade de lojas",
+                                                                "Orla urbana"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Compare produtos e preços",
+                                                                   "Confirme funcionamento nos feriados"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "ABIH RN - Centro de Artesanato da Praia dos Artistas",
+                                                                    "url":  "https://abihrn.com.br/centro-de-artesanato/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recfbtTBrnDkVmg6F",
                            "name":  "Centro de Turismo de Natal",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Espaço de comercialização de artesanato instalado em um edifício histórico de Natal. A experiência combina compras de lembranças regionais com a possibilidade de conhecer a arquitetura do antigo equipamento institucional. Este registro privilegia as compras, complementando o registro histórico existente.",
+                           "location":  "Rua Aderbal de Figueiredo, Petrópolis, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2660,15 +2741,47 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Artesanato",
+                                                                "Lembranças regionais",
+                                                                "Edifício histórico"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme horários das lojas",
+                                                                   "Combine com passeio cultural"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Visite Natal - Cultura",
+                                                                    "url":  "https://visit.natal.br/conheca/cultura",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Guia de compras",
+                                                                    "url":  "https://visit.natal.br/compras",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recyvyEdlOJEuljmm",
                            "name":  "Comércio do Alecrim",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Circuito de comércio popular que pode incluir mercados públicos, lojas de rua e o Shopping Popular do Alecrim. A região oferece uma experiência de compras ligada ao cotidiano dos moradores, distinta dos centros comerciais turísticos da orla.",
+                           "location":  "Alecrim, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2684,15 +2797,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Comércio popular",
+                                                                "Mercados",
+                                                                "Compras de rua"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Prefira horários diurnos",
+                                                                   "Verifique horários de cada mercado e loja"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Mercados públicos",
+                                                                    "url":  "https://natal.rn.gov.br/semsur/mercados-publicos",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recDyCnygc08kaVrb",
                            "name":  "Feirinha de Ponta Negra",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Feira de artesanato indicada pelo guia turístico municipal como opção de compras em Ponta Negra. É uma alternativa para procurar lembranças e produtos regionais durante uma programação pelo bairro. A composição das bancas e o funcionamento especial de fim de ano precisam ser confirmados.",
+                           "location":  "Avenida Engenheiro Roberto Freire, Ponta Negra, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2708,15 +2845,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Artesanato",
+                                                                "Lembranças",
+                                                                "Ponta Negra"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o ponto exato e horários",
+                                                                   "O guia municipal atribui endereço semelhante a outro centro de artesanato"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Visite Natal - Guia de compras",
+                                                                    "url":  "https://visit.natal.br/compras",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recKi4E8QeRewJHoy",
                            "name":  "Feirinha do Cajueiro de Pirangi",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Sugestão de procurar produtos regionais no entorno do Cajueiro de Pirangi, combinando compras e visita ao monumento natural. A existência do atrativo está documentada, mas não foi localizada confirmação atual suficiente sobre a organização e o funcionamento de uma feira específica no local.",
+                           "location":  "Entorno do Cajueiro de Pirangi, Parnamirim, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2732,15 +2893,38 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Lembranças",
+                                                                "Pirangi",
+                                                                "Passeio combinado"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme se a feira está funcionando",
+                                                                   "Não confunda visita ao Cajueiro com acesso garantido às bancas"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Idema - Funcionamento das unidades de conservação em outubro de 2026",
+                                                                    "url":  "https://www.idema.rn.gov.br/materia/idema-divulga-funcionamento-das-unidades-de-conservacao-durante-o-feriado/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recT9R0w3JTEHh77f",
                            "name":  "Mercado Cultural de Petrópolis",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Mercado público associado à gastronomia, à economia criativa e a atividades culturais. O cadastro cultural municipal registra diferentes linguagens artísticas e serviços de acessibilidade. As fontes municipais divergem quanto à numeração e ao bairro indicado no endereço, razão pela qual foi mantida apenas a avenida.",
+                           "location":  "Avenida Hermes da Fonseca, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2756,15 +2940,50 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Mercado cultural",
+                                                                "Economia criativa",
+                                                                "Gastronomia"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o endereço exato",
+                                                                   "Verifique quais espaços estarão abertos"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Mercados públicos",
+                                                                    "url":  "https://natal.rn.gov.br/semsur/mercados-publicos",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Mapa Cultural de Natal - Mercado Cultural de Petrópolis",
+                                                                    "url":  "https://mapacultural.natal.rn.gov.br/espaco/20/mercadodepetropolis",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "SEMSUR informa segunda a sábado das 8h às 17h e domingo das 8h às 13h. Horários festivos a confirmar."
+                                         }
                        },
                        {
                            "id":  "recjR89vaJGJgzFqe",
                            "name":  "Mercado de Ponta Negra",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Registro preliminar de uma opção de compras no bairro de Ponta Negra. O guia municipal identifica feiras e centros de artesanato na região, mas não foi possível individualizar com segurança um estabelecimento atualmente denominado Mercado de Ponta Negra. Pode haver sobreposição com outro registro do catálogo.",
+                           "location":  "Ponta Negra, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2780,15 +2999,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Comércio local",
+                                                                "Ponta Negra",
+                                                                "Identificação pendente"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme nome e endereço antes de visitar",
+                                                                   "Não considere um ponto independente sem confirmação"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Visite Natal - Guia de compras",
+                                                                    "url":  "https://visit.natal.br/compras",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recdUiQPM6tyyNiPl",
                            "name":  "Midway Mall",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Grande centro comercial urbano com lojas de diferentes segmentos, restaurantes, cinema e o Teatro Riachuelo. A estrutura oferece uma alternativa de lazer e compras em ambiente protegido do calor ou da chuva, além da possibilidade de combinar a visita com uma apresentação cultural.",
+                           "location":  "Avenida Nevaldo Rocha, 3775, Tirol, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2804,15 +3047,49 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Compras",
+                                                                "Cinema",
+                                                                "Teatro Riachuelo"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte programação do teatro",
+                                                                   "Confirme horários de réveillon"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Midway Mall - Informações ao visitante",
+                                                                    "url":  "https://www.midwaymall.com.br/index.php/fale-conosco",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Ancar - Midway Mall",
+                                                                    "url":  "https://www.ancar.com.br/portfolio/shoppings/midway-mall",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "Horário habitual das lojas: segunda a sábado das 10h às 22h e domingos e feriados das 11h às 22h, segundo o shopping."
+                                         }
                        },
                        {
                            "id":  "recOjaPK5Bej7os6v",
                            "name":  "Natal Shopping",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Centro comercial inaugurado em 1992, com lojas, restaurantes e salas de cinema. A administradora divulga serviços de apoio às famílias e espaço de trabalho compartilhado. É uma alternativa para compras urbanas e lazer em ambiente climatizado.",
+                           "location":  "Avenida Senador Salgado Filho, 2234, Candelária, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2828,15 +3105,47 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Compras",
+                                                                "Cinema",
+                                                                "Serviços"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte horários e programação no site do empreendimento"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Ancar - Natal Shopping",
+                                                                    "url":  "https://www.ancar.com.br/portfolio/shoppings/natal-shopping",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Guia de compras",
+                                                                    "url":  "https://visit.natal.br/compras",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recd9wUAyPtPrhzDV",
                            "name":  "Praia Shopping",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Centro comercial situado no corredor de acesso a Ponta Negra, com lojas, alimentação e cinema. A localização permite combinar a visita com outras atividades da zona sul sem precisar atravessar toda a cidade.",
+                           "location":  "Avenida Engenheiro Roberto Freire, 3132, Capim Macio, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2852,15 +3161,50 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Compras",
+                                                                "Cinema",
+                                                                "Zona sul"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confira sessões de cinema",
+                                                                   "Confirme funcionamento especial de fim de ano"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Praia Shopping - Site oficial",
+                                                                    "url":  "https://www.praiashopping.com.br/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Guia de compras",
+                                                                    "url":  "https://visit.natal.br/compras",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "Lojas habitualmente de segunda a sábado das 10h às 22h e domingos e feriados das 14h às 20h."
+                                         }
                        },
                        {
                            "id":  "recewdENplPctZ5bE",
                            "name":  "Roteiro compras e cultura",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta autoral de combinar a compra de artesanato com a visita a espaços de interesse cultural. O Centro de Turismo, o Centro de Artesanato da Praia dos Artistas e o Mercado Cultural de Petrópolis são possíveis componentes, conforme a disponibilidade de cada local.",
+                           "location":  "Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2876,15 +3220,56 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Artesanato",
+                                                                "Patrimônio",
+                                                                "Economia criativa"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Escolha dois ou três locais",
+                                                                   "Confirme horários e deslocamentos"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Visite Natal - Cultura",
+                                                                    "url":  "https://visit.natal.br/conheca/cultura",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "ABIH RN - Centro de Artesanato da Praia dos Artistas",
+                                                                    "url":  "https://abihrn.com.br/centro-de-artesanato/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Mapa Cultural de Natal - Mercado Cultural de Petrópolis",
+                                                                    "url":  "https://mapacultural.natal.rn.gov.br/espaco/20/mercadodepetropolis",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recLSXvqUg0CedvH6",
                            "name":  "Roteiro compras em Pipa",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Sugestão de reservar parte do passeio a Pipa para conhecer o comércio da Avenida Baía dos Golfinhos e arredores. Lojas de arte e decoração permitem complementar a experiência de praia com a procura de presentes e produtos artesanais.",
+                           "location":  "Pipa, Tibau do Sul, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2900,15 +3285,39 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Arte",
+                                                                "Presentes",
+                                                                "Passeio pela vila"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Confirme horários individuais"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Portal Pipa - Loja Buriti",
+                                                                    "url":  "https://pipa.com.br/buriti/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recXPIFfflctcm1EH",
                            "name":  "Roteiro compras noturnas",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de compras no final da tarde ou à noite, utilizando centros comerciais da zona sul como pontos de apoio. O Praia Shopping possui horário habitual noturno divulgado, enquanto a programação de feiras e espaços artesanais deve ser verificada separadamente.",
+                           "location":  "Ponta Negra e Capim Macio, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2924,15 +3333,49 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Compras noturnas",
+                                                                "Alimentação",
+                                                                "Zona sul"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Não presuma que feiras funcionem até tarde",
+                                                                   "Confira horários festivos"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Praia Shopping - Site oficial",
+                                                                    "url":  "https://www.praiashopping.com.br/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Grupo Hazbun - Shopping Vilarte",
+                                                                    "url":  "https://hazbun.com.br/shoppingvilarte/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recW4eH58FGbbKW0m",
                            "name":  "Roteiro sabores potiguares",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de combinar mercados públicos e espaços gastronômicos para conhecer alimentos e tradições culinárias locais. O Mercado Cultural de Petrópolis e o Mercado da Redinha podem integrar o percurso, conforme a disponibilidade dos comerciantes.",
+                           "location":  "Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2948,15 +3391,56 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Mercados públicos",
+                                                                "Gastronomia",
+                                                                "Produtos regionais"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Confirme funcionamento e produtos disponíveis"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Mercados públicos",
+                                                                    "url":  "https://natal.rn.gov.br/semsur/mercados-publicos",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Mapa Cultural de Natal - Mercado Cultural de Petrópolis",
+                                                                    "url":  "https://mapacultural.natal.rn.gov.br/espaco/20/mercadodepetropolis",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Mercados públicos",
+                                                                    "url":  "https://natal.rn.gov.br/semsur/mercados-publicos",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rechQR3yCJzi9YPhD",
                            "name":  "Vilarte",
                            "category":  "Comprinhas",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Centro comercial dedicado ao artesanato e à produção criativa regional. O grupo responsável divulga lojas de artesanato, design autoral, gastronomia e apresentações musicais. A programação artística específica e a eventual sobreposição com o antigo Shopping do Artesanato Potiguar precisam ser verificadas.",
+                           "location":  "Ponta Negra, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -2972,7 +3456,40 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Artesanato",
+                                                                "Design autoral",
+                                                                "Cultura regional"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme endereço e programação musical",
+                                                                   "Evite contar duas vezes o mesmo empreendimento"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Grupo Hazbun - Shopping Vilarte",
+                                                                    "url":  "https://hazbun.com.br/shoppingvilarte/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Guia de compras",
+                                                                    "url":  "https://visit.natal.br/compras",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec66dhr1VPepLDSt",
@@ -5107,7 +5624,7 @@
                            "name":  "Apaixona Natal",
                            "category":  "Programação cultural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Evento musical anunciado pela MPA Produções para 5 de janeiro em Neópolis. A página de venda associa a festa a diferentes estilos musicais, mas não apresenta uma relação detalhada de artistas. É uma opção de programação noturna fora do circuito turístico da orla.",
                            "location":  "Neópolis, Natal",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -5124,14 +5641,41 @@
                                            "https://www.outgo.com.br/apaixona-natal"
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
-                           "eventDate":  "2027-01-05"
+                           "eventDate":  "2027-01-05",
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Evento anunciado",
+                                                                "Neópolis",
+                                                                "Festa noturna"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme atrações e endereço completo",
+                                                                   "Verifique disponibilidade de ingressos"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Outgo - Apaixona Natal",
+                                                                    "url":  "https://www.outgo.com.br/apaixona-natal",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.openingHours",
+                                                                                   "editorial.costBasis"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "05/01/2027, das 20h às 5h do dia seguinte, conforme anúncio.",
+                                             "costBasis":  "Pista individual anunciada por R$ 30 mais R$ 3 de taxa em 21/12. Valor sujeito a alteração."
+                                         }
                        },
                        {
                            "id":  "recmTAxIAjKU1nku2",
                            "name":  "Cave Summer — Lu \u0026 Robertinho, DJ Porps e Gota Elétrica",
                            "category":  "Programação cultural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Segunda edição de evento gastronômico e musical anunciado para a Casa Jardim, em Pirangi. A organização divulga uma experiência com gastronomia e vinhos incluídos no ingresso. A data foi corroborada, mas a relação de artistas presente no título original não aparece no texto consultado da bilheteria.",
                            "location":  "Casa Jardim, Pirangi do Norte, Parnamirim",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -5148,14 +5692,41 @@
                                            "https://www.evenyx.com/cave-summer"
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
-                           "eventDate":  "2027-01-05"
+                           "eventDate":  "2027-01-05",
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Gastronomia",
+                                                                "Música",
+                                                                "Evento de verão"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme a formação musical antes de comprar",
+                                                                   "Verifique regras de ingresso social e meia-entrada"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Evenyx - Cave Summer",
+                                                                    "url":  "https://www.evenyx.com/cave-summer",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.openingHours",
+                                                                                   "editorial.costBasis"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "05/01/2027, das 17h às 23h, conforme anúncio.",
+                                             "costBasis":  "Ingresso individual varia por modalidade e lote. Consulte taxas e condições na bilheteria."
+                                         }
                        },
                        {
                            "id":  "rec9KSRXusvtt2QZz",
                            "name":  "Exposição Gestos Populares",
                            "category":  "Programação cultural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Mostra dedicada à produção artística popular do Rio Grande do Norte, reunindo trabalhos de cinquenta artistas identificados pelo projeto MAPP. As obras incluem esculturas, cerâmicas e outras formas de expressão. A exposição está anunciada durante todo o período da viagem.",
                            "location":  "Complexo Cultural Rampa, Natal",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -5172,14 +5743,40 @@
                                            "https://www.sympla.com.br/evento/exposicao-gestos-populares/3657841"
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Arte popular",
+                                                                "Artistas potiguares",
+                                                                "Entrada gratuita"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme alterações de funcionamento no réveillon",
+                                                                   "Combine com visita ao Complexo Cultural Rampa"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Sympla - Exposição Gestos Populares",
+                                                                    "url":  "https://www.sympla.com.br/evento/exposicao-gestos-populares/3657841",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "27/11/2026 a 24/01/2027, de terça a domingo, das 9h às 17h.",
+                                             "costBasis":  "Entrada gratuita conforme organização."
+                                         }
                        },
                        {
                            "id":  "recMgGc5ie6ga6BTt",
                            "name":  "Festa de Santos Reis",
                            "category":  "Programação cultural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Celebração tradicional associada ao Dia de Reis, no bairro de Santos Reis. Edições anteriores reuniram atividades religiosas e apresentações musicais. A data de 6 de janeiro corresponde à tradição, mas o calendário específico de 2027 ainda não foi confirmado nas fontes consultadas.",
                            "location":  "Bairro Santos Reis, Natal",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -5196,14 +5793,38 @@
                                            "https://voyagevoyage.com.br/festa-de-santos-reis-natal/"
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
-                           "eventDate":  "2027-01-06"
+                           "eventDate":  "2027-01-06",
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Tradição religiosa",
+                                                                "Cultura popular",
+                                                                "Programação pendente"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "A data cadastrada não confirma shows",
+                                                                   "Consulte a paróquia e a Prefeitura antes da visita"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Voyage Voyage - Festa de Santos Reis",
+                                                                    "url":  "https://voyagevoyage.com.br/festa-de-santos-reis-natal/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recKO8udjt19ffGBs",
                            "name":  "Fóbica do Jubila",
                            "category":  "Programação cultural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Apresentação musical prevista no Polo Mirassol durante o Natal em Natal. A contratação pública divulgada em dezembro de 2026 identifica a data de 3 de janeiro de 2027 e duração de até duas horas. O horário exato permanece indefinido no registro consultado.",
                            "location":  "Polo Mirassol, Natal",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -5220,14 +5841,58 @@
                                            "https://agorarn.com.br/natal/polo-mirassol-shows-janeiro-natal/"
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
-                           "eventDate":  "2027-01-03"
+                           "eventDate":  "2027-01-03",
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Contratação pública identificada",
+                                                                "Música",
+                                                                "Polo Mirassol"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme o horário na programação municipal",
+                                                                   "Contratação não elimina possibilidade de alteração"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Agora RN - Shows de janeiro no Polo Mirassol",
+                                                                    "url":  "https://agorarn.com.br/natal/polo-mirassol-shows-janeiro-natal/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Licita Pub - Registro de contratação da Fóbica do Jubila",
+                                                                    "url":  "https://licita.pub/licitacao.php?pncp_id=08241747000496-1-000571%2F2026",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Abertura do Polo Mirassol",
+                                                                    "url":  "https://natal.rn.gov.br/news/post2/46247",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "03/01/2027, horário a definir.",
+                                             "costBasis":  "Evento público, sem cobrança de ingresso identificada nas fontes consultadas."
+                                         }
                        },
                        {
                            "id":  "recgWhfKdp8EcAAAW",
                            "name":  "Let\u0027s Pipa — Nattan, Zé Vaqueiro e GBR",
                            "category":  "Programação cultural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Evento integrante da temporada de réveillon do Let\u0027s Pipa, anunciado para 27 a 31 de dezembro. A bilheteria confirma abertura dos portões às 16h no dia 30. A relação específica de artistas presente no título original ainda precisa ser corroborada pela programação oficial detalhada.",
                            "location":  "Pipa, Tibau do Sul",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -5244,14 +5909,40 @@
                                            "https://baladapp.com.br/eventos/a/8871"
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
-                           "eventDate":  "2026-12-30"
+                           "eventDate":  "2026-12-30",
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Festival de verão",
+                                                                "Pipa",
+                                                                "Evento anunciado"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme artistas do dia 30",
+                                                                   "A página consultada anuncia passaporte de cinco dias, não ingresso avulso garantido"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "BaladAPP - Let\u0027s Pipa 2027",
+                                                                    "url":  "https://baladapp.com.br/eventos/a/8871",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "30/12/2026, abertura às 16h.",
+                                             "costBasis":  "Consulte modalidade de ingresso e serviços incluídos."
+                                         }
                        },
                        {
                            "id":  "recAhDxV4RVdwepNF",
                            "name":  "Natal em Natal — música e atrações do Polo Mirassol",
                            "category":  "Programação cultural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Programação pública de fim de ano organizada no Espaço Cultural Marilene Dantas. A Prefeitura confirma decoração natalina, feira de artesanato, gastronomia, atividades infantis e apresentações musicais até 10 de janeiro de 2027.",
                            "location":  "Espaço Cultural Marilene Dantas, Mirassol, Natal",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -5268,14 +5959,49 @@
                                            "https://natal.rn.gov.br/news/post2/46247"
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Decoração natalina",
+                                                                "Música",
+                                                                "Feira de artesanato"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte a agenda musical de cada dia",
+                                                                   "Confirme funcionamento nos feriados"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Abertura do Polo Mirassol",
+                                                                    "url":  "https://natal.rn.gov.br/news/post2/46247",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Agora RN - Shows de janeiro no Polo Mirassol",
+                                                                    "url":  "https://agorarn.com.br/natal/polo-mirassol-shows-janeiro-natal/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "Programação anunciada até 10/01/2027. Horários individuais sujeitos à agenda municipal.",
+                                             "costBasis":  "Acesso público. Alimentação e compras cobradas separadamente."
+                                         }
                        },
                        {
                            "id":  "reclCLfahC5cKUdrR",
                            "name":  "Rastapé — Kátia \u0026 Aduílio e Forró no Ponto",
                            "category":  "Programação cultural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Primeira festa de forró do ano anunciada pelo Rastapé para 2 de janeiro. O produtor confirma apresentações de Kátia e Aduílio e Forró no Ponto. A descrição informa encerramento às 4h, divergindo do horário final exibido no cabeçalho da bilheteria.",
                            "location":  "Rastapé Casa de Forró, Ponta Negra, Natal",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -5292,14 +6018,41 @@
                                            "https://www.outgo.com.br/primeiro-forro-do-ano-com-katia-e-aduillio-no-rastape"
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
-                           "eventDate":  "2027-01-02"
+                           "eventDate":  "2027-01-02",
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Forró",
+                                                                "Dança social",
+                                                                "Atrações anunciadas"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme horário final",
+                                                                   "A meia-entrada é anunciada apenas na bilheteria presencial"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Outgo - Primeiro forró do ano no Rastapé",
+                                                                    "url":  "https://www.outgo.com.br/primeiro-forro-do-ano-com-katia-e-aduillio-no-rastape",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.openingHours",
+                                                                                   "editorial.costBasis"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "02/01/2027, às 22h. Encerramento às 4h segundo a descrição do produtor.",
+                                             "costBasis":  "Primeiro lote individual de R$ 40 mais R$ 4 de taxa, anunciado até 26/12. Sujeito a alteração."
+                                         }
                        },
                        {
                            "id":  "receKS3DYubBDN8Om",
                            "name":  "Redação Praia — Éric Land, Lipe Lucena e Gustavo Godoy",
                            "category":  "Programação cultural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Festa de verão anunciada pelo Redação Bar para 5 de janeiro em Pirangi. A programação divulgada confirma os três artistas presentes no título original. A bilheteria apresenta modalidades de ingresso com condições distintas.",
                            "location":  "Av. Deputado Márcio Marinho, 125, Pirangi do Norte, Parnamirim",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -5316,14 +6069,41 @@
                                            "https://www.outgo.com.br/redacao-praia-2027-eric-land-lipe-lucena-gustavo-godoy"
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
-                           "eventDate":  "2027-01-05"
+                           "eventDate":  "2027-01-05",
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Música ao vivo",
+                                                                "Pirangi",
+                                                                "Atrações anunciadas"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme lote disponível",
+                                                                   "Ingresso social exige doação de alimentos conforme regras do produtor"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Outgo - Redação Praia de 5 de janeiro",
+                                                                    "url":  "https://www.outgo.com.br/redacao-praia-2027-eric-land-lipe-lucena-gustavo-godoy",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.openingHours",
+                                                                                   "editorial.costBasis"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "05/01/2027, das 19h às 2h do dia seguinte.",
+                                             "costBasis":  "Ingresso individual por modalidade e lote, acrescido de taxa online. Consulte valores atuais."
+                                         }
                        },
                        {
                            "id":  "recwVB1R9ZEfxRoRE",
                            "name":  "Redação Praia — Jonas Esticado, Núzio Medeiros, Math Gomes e Daniel Donato",
                            "category":  "Programação cultural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Abertura da temporada de verão do Redação Praia anunciada para 2 de janeiro. O texto do produtor confirma Jonas Esticado, Núzio Medeiros, Math Gomes e Daniel Donato. A grafia Daniel Nonato aparece no cabeçalho e no endereço eletrônico da bilheteria, divergindo da descrição.",
                            "location":  "Av. Deputado Márcio Marinho, 125, Pirangi do Norte, Parnamirim",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -5340,14 +6120,41 @@
                                            "https://www.outgo.com.br/redacao-praia-2027-jonas-nuzio-math-gomes-daniel-nonato"
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
-                           "eventDate":  "2027-01-02"
+                           "eventDate":  "2027-01-02",
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Música ao vivo",
+                                                                "Pirangi",
+                                                                "Atrações anunciadas"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme grafia e formação final",
+                                                                   "Consulte condições de ingresso social"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Outgo - Redação Praia de 2 de janeiro",
+                                                                    "url":  "https://www.outgo.com.br/redacao-praia-2027-jonas-nuzio-math-gomes-daniel-nonato",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.openingHours",
+                                                                                   "editorial.costBasis"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "02/01/2027, das 19h às 2h do dia seguinte.",
+                                             "costBasis":  "Ingresso individual por modalidade e lote, acrescido de taxa online."
+                                         }
                        },
                        {
                            "id":  "recStdzUWNeh47OsO",
                            "name":  "Shows públicos de Réveillon",
                            "category":  "Programação cultural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Festas públicas de virada anunciadas pela gestão municipal para as praias de Ponta Negra e Redinha. Reportagens de 19 e 20 de dezembro confirmam a intenção de realizar os dois polos, com divulgação das atrações prevista para 21 de dezembro. A relação definitiva de artistas ainda não foi localizada nesta consulta.",
                            "location":  "Ponta Negra e Redinha, Natal",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -5364,14 +6171,48 @@
                                            "https://tribunadonorte.com.br/natal/prefeitura-de-natal-anuncia-atracoes-do-reveillon-na-redinha-e-em-ponta-negra-nesta-segunda-feira/"
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
-                           "eventDate":  "2026-12-31"
+                           "eventDate":  "2026-12-31",
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Réveillon público",
+                                                                "Ponta Negra",
+                                                                "Redinha"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte o anúncio municipal atualizado",
+                                                                   "Confirme horários e operação de transporte"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Tribuna do Norte - Anúncio do Réveillon 2027",
+                                                                    "url":  "https://tribunadonorte.com.br/natal/prefeitura-de-natal-anuncia-atracoes-do-reveillon-na-redinha-e-em-ponta-negra-nesta-segunda-feira/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "98 FM - Divulgação das atrações do Réveillon",
+                                                                    "url":  "https://98fmnatal.com.br/destaque_mais/paulinho-freire-anuncia-atracoes-reveillon-2027-natal/427785/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "31/12/2026, horários ainda não corroborados.",
+                                             "costBasis":  "Evento público. Serviços particulares podem ser cobrados."
+                                         }
                        },
                        {
                            "id":  "recQwgy6cJTuR2eoa",
                            "name":  "Solana Beach Club — Astral",
                            "category":  "Programação cultural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Festa diurna integrante da temporada do Solana Beach Club, às margens de Guaraíras. A página oficial de venda anuncia Astral para 30 de dezembro, com abertura no meio da tarde. O evento permite combinar música e contemplação da paisagem lagunar.",
                            "location":  "Lagoa Restaurante, Tibau do Sul",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -5388,14 +6229,40 @@
                                            "https://baladapp.com.br/pt-BR/eventos/solana-beach-club/9822"
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
-                           "eventDate":  "2026-12-30"
+                           "eventDate":  "2026-12-30",
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Astral",
+                                                                "Guaraíras",
+                                                                "Festa diurna"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme disponibilidade",
+                                                                   "O ingresso anunciado não inclui consumo livre"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "BaladAPP - Solana Beach Club",
+                                                                    "url":  "https://baladapp.com.br/pt-BR/eventos/solana-beach-club/9822",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "30/12/2026, abertura às 15h.",
+                                             "costBasis":  "Consulte preço individual e taxas na bilheteria."
+                                         }
                        },
                        {
                            "id":  "reclS1OUSFKS6KX7X",
                            "name":  "Solana Beach Club — Festa de verão",
                            "category":  "Programação cultural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Festa diurna de Ano-Novo anunciada para o Solana Beach Club em Tibau do Sul. A versão atualizada da página de venda identifica Ariel B como atração de 1 de janeiro, informação que não constava na versão anteriormente indexada.",
                            "location":  "Lagoa Restaurante, Tibau do Sul",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -5412,14 +6279,40 @@
                                            "https://baladapp.com.br/pt-BR/eventos/solana-beach-club/9822"
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
-                           "eventDate":  "2027-01-01"
+                           "eventDate":  "2027-01-01",
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Ariel B",
+                                                                "Ano-Novo",
+                                                                "Guaraíras"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme a atualização da programação",
+                                                                   "Verifique transporte de retorno"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "BaladAPP - Solana Beach Club",
+                                                                    "url":  "https://baladapp.com.br/pt-BR/eventos/solana-beach-club/9822",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "01/01/2027, abertura às 15h.",
+                                             "costBasis":  "Consulte preço individual e taxas na bilheteria."
+                                         }
                        },
                        {
                            "id":  "recP7PprLYOdZUClA",
                            "name":  "Solana Beach Club — Pedrinho Z",
                            "category":  "Programação cultural",
                            "subcategory":  null,
-                           "description":  null,
+                           "description":  "Festa de encerramento da temporada anunciada do Solana Beach Club. A bilheteria identifica Pedrinho Z como atração de 2 de janeiro, em programação diurna às margens de Guaraíras.",
                            "location":  "Lagoa Restaurante, Tibau do Sul",
                            "coordinates":  null,
                            "distanceKm":  null,
@@ -5436,7 +6329,33 @@
                                            "https://baladapp.com.br/pt-BR/eventos/solana-beach-club/9822"
                                        ],
                            "notes":  "Dados importados do levantamento original. Confirmar programacao, valores e disponibilidade.",
-                           "eventDate":  "2027-01-02"
+                           "eventDate":  "2027-01-02",
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Pedrinho Z",
+                                                                "Festa diurna",
+                                                                "Guaraíras"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme disponibilidade e condições de acesso",
+                                                                   "Planeje o retorno a Natal"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "BaladAPP - Solana Beach Club",
+                                                                    "url":  "https://baladapp.com.br/pt-BR/eventos/solana-beach-club/9822",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "02/01/2027, abertura às 15h.",
+                                             "costBasis":  "Consulte preço individual e taxas na bilheteria."
+                                         }
                        },
                        {
                            "id":  "recMJIW1REzZLEDcj",
