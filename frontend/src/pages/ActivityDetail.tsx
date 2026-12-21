@@ -5,6 +5,8 @@ import { PreferenceControls } from '../components/PreferenceControls'
 import { useState } from 'react'
 import type { Catalog } from '../lib/catalog'
 import { ActivityGastronomy } from '../components/ActivityGastronomy'
+import { ActivityTrailDetails } from '../components/ActivityTrailDetails'
+import { formatTrailMetric } from '../lib/trailFormat'
 import { ActivityMedia } from '../components/ActivityMedia'
 import {
   ActivityEnrichmentDetails,
@@ -135,13 +137,17 @@ export function ActivityDetail({
   const facts = [
     {
       label: 'Distância',
-      value: typeof activity.distanceKm === 'number'
+      value: activity.trailDetails?.distanceKmReported !== undefined
+        ? formatTrailMetric(activity.trailDetails.distanceKmReported, 'km')
+        : typeof activity.distanceKm === 'number'
         ? `${activity.distanceKm.toLocaleString('pt-BR')} km`
         : 'A confirmar',
     },
     {
       label: 'Duração',
-      value: enrichment
+      value: activity.trailDetails?.durationMinutesReported !== undefined
+        ? formatTrailMetric(activity.trailDetails.durationMinutesReported, 'min')
+        : enrichment
         ? formatEnrichmentDuration(enrichment.durationMinutes)
         : formatDuration(activity.durationMinutes),
     },
@@ -307,6 +313,10 @@ export function ActivityDetail({
           specialties={enrichment?.specialties}
         />
       </Card>
+
+      {activity.trailDetails && (
+        <ActivityTrailDetails details={activity.trailDetails} />
+      )}
 
       {Boolean(editorial?.highlights?.length) && (
         <Card className="space-y-3 p-5 md:p-6">

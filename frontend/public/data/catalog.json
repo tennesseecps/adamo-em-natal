@@ -1262,7 +1262,7 @@
       "name": "Grutas",
       "category": "Trilha",
       "subcategory": null,
-      "description": "A Trilha das Grutas integra as opções de caminhada do Parque Estadual da Pedra da Boca, unidade de conservação situada na região do Curimataú paraibano. O parque protege formações geológicas, ambientes de Caatinga e patrimônio arqueológico. O percurso específico e as condições de acesso às cavidades precisam ser confirmados antes da visita.",
+      "description": "Caminhada de exploração de cavidades naturais e formações rochosas.",
       "location": "Parque Estadual Pedra da Boca, Araruna (PB)",
       "coordinates": null,
       "distanceKm": null,
@@ -1274,7 +1274,7 @@
       "sources": [],
       "notes": null,
       "editorial": {
-        "level": "basic",
+        "level": "detailed",
         "updatedAt": "2026-12-21",
         "highlights": [
           "Formações rochosas",
@@ -1282,25 +1282,29 @@
           "Patrimônio natural"
         ],
         "practicalTips": [
-          "Confirme percurso, dificuldade e necessidade de acompanhamento local."
+          "Confirme percurso, dificuldade e necessidade de acompanhamento local.",
+          "Confirme disponibilidade, horarios e condicoes de visita durante o periodo de fim de ano."
         ],
         "references": [
           {
-            "title": "Sudema — Conhecendo as UCs: Pedra da Boca",
-            "url": "https://sudema.pb.gov.br/noticias/conhecendo-as-ucs-pedra-da-boca-alia-aventura-paisagem-singular-e-conservacao-no-curimatau-paraibano/",
-            "checkedAt": "2026-12-21"
-          },
-          {
-            "title": "Governo da Paraíba — Pedra da Boca e Plano de Uso Público",
-            "url": "https://qa.site-padrao.portais.rke.codatahml.pb.gov.br/noticias/pedra-da-boca-completa-26-anos-e-sera-o-primeiro-parque-da-paraiba-com-plano-de-uso-publico/",
-            "checkedAt": "2026-12-21"
-          },
-          {
-            "title": "Sudema — Caminho das Ararunas",
-            "url": "https://sudema.pb.gov.br/noticias/cop-30-iniciativa-apoiada-pela-sudema-caminho-das-ararunas-integra-catalogo-conheca-o-brasil-lancado-na-cop30",
+            "title": "Sudema - Pedra da Boca, novembro de 2026",
+            "url": "https://sudema.pb.gov.br/noticias/conhecendo-as-ucs-pedra-da-boca-alia-aventura-paisagem-singular-e-conservacao-no-curimatau-paraibano",
             "checkedAt": "2026-12-21"
           }
-        ]
+        ],
+        "distanceOrigin": "Metrica individual ainda nao confirmada."
+      },
+      "trailDetails": {
+        "caution": "Passagens em cavidades podem exigir esforço adicional.",
+        "difficultyReported": "A confirmar com o condutor",
+        "admissionBRLReported": 0,
+        "bookingRequiredReported": true,
+        "guideRequiredReported": true,
+        "openingHoursReported": "08:00-16:00, diariamente, mediante agendamento",
+        "metricCaveat": "Extensao e duracao do percurso especifico ainda nao confirmadas.",
+        "holidayAvailabilityConfirmed": false,
+        "phoneReported": "(83) 99874-1240",
+        "emailReported": "gestaopedradaboca@gmail.com"
       }
     },
     {
@@ -1308,7 +1312,7 @@
       "name": "Integração",
       "category": "Trilha",
       "subcategory": null,
-      "description": "A Trilha da Integração é uma das rotas identificadas no Parque Estadual da Pedra da Boca. A experiência está inserida em uma área protegida que reúne vegetação de Caatinga e formações rochosas de interesse paisagístico. A extensão, o trajeto e o grau de dificuldade devem ser confirmados com a administração ou condutores locais.",
+      "description": "Percurso de aventura com subidas, descidas e escalaminhada.",
       "location": "Parque Estadual Pedra da Boca, Araruna (PB)",
       "coordinates": null,
       "distanceKm": null,
@@ -1320,7 +1324,7 @@
       "sources": [],
       "notes": null,
       "editorial": {
-        "level": "basic",
+        "level": "detailed",
         "updatedAt": "2026-12-21",
         "highlights": [
           "Caminhada em área protegida",
@@ -1329,20 +1333,29 @@
         ],
         "practicalTips": [
           "Leve água, proteção solar e calçados adequados.",
-          "Confirme as condições do percurso."
+          "Confirme as condições do percurso.",
+          "Confirme disponibilidade, horarios e condicoes de visita durante o periodo de fim de ano."
         ],
         "references": [
           {
-            "title": "Sudema — Conhecendo as UCs: Pedra da Boca",
-            "url": "https://sudema.pb.gov.br/noticias/conhecendo-as-ucs-pedra-da-boca-alia-aventura-paisagem-singular-e-conservacao-no-curimatau-paraibano/",
-            "checkedAt": "2026-12-21"
-          },
-          {
-            "title": "Governo da Paraíba — Pedra da Boca e Plano de Uso Público",
-            "url": "https://qa.site-padrao.portais.rke.codatahml.pb.gov.br/noticias/pedra-da-boca-completa-26-anos-e-sera-o-primeiro-parque-da-paraiba-com-plano-de-uso-publico/",
+            "title": "Sudema - Pedra da Boca, novembro de 2026",
+            "url": "https://sudema.pb.gov.br/noticias/conhecendo-as-ucs-pedra-da-boca-alia-aventura-paisagem-singular-e-conservacao-no-curimatau-paraibano",
             "checkedAt": "2026-12-21"
           }
-        ]
+        ],
+        "distanceOrigin": "Metrica individual ainda nao confirmada."
+      },
+      "trailDetails": {
+        "caution": "Exige segurança em terreno irregular.",
+        "difficultyReported": "A confirmar com o condutor",
+        "admissionBRLReported": 0,
+        "bookingRequiredReported": true,
+        "guideRequiredReported": true,
+        "openingHoursReported": "08:00-16:00, diariamente, mediante agendamento",
+        "metricCaveat": "Extensao e duracao do percurso especifico ainda nao confirmadas.",
+        "holidayAvailabilityConfirmed": false,
+        "phoneReported": "(83) 99874-1240",
+        "emailReported": "gestaopedradaboca@gmail.com"
       }
     },
     {
@@ -1350,7 +1363,7 @@
       "name": "Pedra da Boca",
       "category": "Trilha",
       "subcategory": null,
-      "description": "Trilha situada em uma unidade de conservação conhecida por grandes formações rochosas modeladas por processos naturais ao longo de milhões de anos. O Parque Estadual da Pedra da Boca protege paisagens geológicas, vegetação de Caatinga e registros arqueológicos. A caminhada oferece uma alternativa de ecoturismo ao roteiro predominantemente litorâneo da viagem.",
+      "description": "Caminhada até a formação rochosa que dá nome ao parque.",
       "location": "Parque Estadual Pedra da Boca, Araruna (PB)",
       "coordinates": null,
       "distanceKm": null,
@@ -1362,7 +1375,7 @@
       "sources": [],
       "notes": null,
       "editorial": {
-        "level": "basic",
+        "level": "detailed",
         "updatedAt": "2026-12-21",
         "highlights": [
           "Formações geológicas",
@@ -1371,25 +1384,29 @@
         ],
         "practicalTips": [
           "Confirme a dificuldade e as condições de visitação.",
-          "Não danifique rochas, vegetação ou registros arqueológicos."
+          "Não danifique rochas, vegetação ou registros arqueológicos.",
+          "Confirme disponibilidade, horarios e condicoes de visita durante o periodo de fim de ano."
         ],
         "references": [
           {
-            "title": "Sudema — Conhecendo as UCs: Pedra da Boca",
-            "url": "https://sudema.pb.gov.br/noticias/conhecendo-as-ucs-pedra-da-boca-alia-aventura-paisagem-singular-e-conservacao-no-curimatau-paraibano/",
-            "checkedAt": "2026-12-21"
-          },
-          {
-            "title": "Governo da Paraíba — Pedra da Boca e Plano de Uso Público",
-            "url": "https://qa.site-padrao.portais.rke.codatahml.pb.gov.br/noticias/pedra-da-boca-completa-26-anos-e-sera-o-primeiro-parque-da-paraiba-com-plano-de-uso-publico/",
-            "checkedAt": "2026-12-21"
-          },
-          {
-            "title": "Sudema — Caminho das Ararunas",
-            "url": "https://sudema.pb.gov.br/noticias/cop-30-iniciativa-apoiada-pela-sudema-caminho-das-ararunas-integra-catalogo-conheca-o-brasil-lancado-na-cop30",
+            "title": "Sudema - Pedra da Boca, novembro de 2026",
+            "url": "https://sudema.pb.gov.br/noticias/conhecendo-as-ucs-pedra-da-boca-alia-aventura-paisagem-singular-e-conservacao-no-curimatau-paraibano",
             "checkedAt": "2026-12-21"
           }
-        ]
+        ],
+        "distanceOrigin": "Metrica individual ainda nao confirmada."
+      },
+      "trailDetails": {
+        "caution": "Subidas acentuadas; confirmar percurso com o guia.",
+        "difficultyReported": "A confirmar com o condutor",
+        "admissionBRLReported": 0,
+        "bookingRequiredReported": true,
+        "guideRequiredReported": true,
+        "openingHoursReported": "08:00-16:00, diariamente, mediante agendamento",
+        "metricCaveat": "Extensao e duracao do percurso especifico ainda nao confirmadas.",
+        "holidayAvailabilityConfirmed": false,
+        "phoneReported": "(83) 99874-1240",
+        "emailReported": "gestaopedradaboca@gmail.com"
       }
     },
     {
@@ -8924,6 +8941,549 @@
               "description"
             ]
           }
+        ]
+      }
+    },
+    {
+      "id": "trail-natal-perobinha",
+      "name": "Perobinha",
+      "category": "Trilha",
+      "subcategory": null,
+      "description": "Caminhada curta pela Mata Atlântica, utilizando um atalho da Peroba.",
+      "location": "Parque das Dunas, Natal, RN",
+      "coordinates": null,
+      "distanceKm": 0.8,
+      "durationMinutes": 40,
+      "estimatedCost": null,
+      "images": [],
+      "links": [],
+      "rating": null,
+      "sources": [],
+      "notes": null,
+      "trailDetails": {
+        "difficultyReported": "Fácil",
+        "distanceKmReported": 0.8,
+        "durationMinutesReported": 40,
+        "bookingRequiredReported": true,
+        "holidayAvailabilityConfirmed": false,
+        "guideRequiredReported": true,
+        "phoneReported": "(84) 3113-6180",
+        "emailReported": "parquedasdunas@idema.rn.gov.br",
+        "metricCaveat": "Valores aproximados de estudos e documentos publicados; confirme ao agendar."
+      },
+      "editorial": {
+        "level": "detailed",
+        "updatedAt": "2026-12-21",
+        "references": [
+          {
+            "title": "IFRN - Mapeamento das trilhas oficiais, 2023",
+            "url": "https://www2.ifrn.edu.br/ojs/index.php/geoconexoes/article/download/14947/3752/40022",
+            "checkedAt": "2026-12-21"
+          },
+          {
+            "title": "CONGESP - Educacao ambiental no Parque das Dunas",
+            "url": "https://congesp.rn.gov.br/anais/v-15/GT%20Pol%C3%ADticas%20P%C3%BAblicas%20e%20Desenvolvimento%20Sustent%C3%A1vel/GT%20Pol%C3%ADticas%20P%C3%BAblicas%20-%20Educa%C3%A7%C3%A3o%20Ambiental%20como%20Instrumento%20de%20Gest%C3%A3o%20Ambiental%20no%20Parque%20Estadual%20%E2%80%9CJornalista%20Luiz%20Maria%20Alves%E2%80%9D.pdf",
+            "checkedAt": "2026-12-21"
+          },
+          {
+            "title": "IDEMA - Carta de Servicos",
+            "url": "https://www.transparencia.rn.gov.br/docs/orgaosdogoverno/cartasdeservico/Carta_de_Servi%C3%A7os_IDEMA.pdf",
+            "checkedAt": "2026-12-21"
+          }
+        ],
+        "practicalTips": [
+          "Confirme disponibilidade, horarios e condicoes de visita durante o periodo de fim de ano."
+        ]
+      }
+    },
+    {
+      "id": "trail-natal-peroba",
+      "name": "Peroba",
+      "category": "Trilha",
+      "subcategory": null,
+      "description": "Percurso arenoso pela mata com mirante voltado para o litoral.",
+      "location": "Parque das Dunas, Natal, RN",
+      "coordinates": null,
+      "distanceKm": null,
+      "durationMinutes": 90,
+      "estimatedCost": null,
+      "images": [],
+      "links": [],
+      "rating": null,
+      "sources": [],
+      "notes": null,
+      "trailDetails": {
+        "difficultyReported": "Moderada",
+        "distanceKmReported": [
+          2.4,
+          2.8
+        ],
+        "durationMinutesReported": 90,
+        "bookingRequiredReported": true,
+        "holidayAvailabilityConfirmed": false,
+        "guideRequiredReported": true,
+        "phoneReported": "(84) 3113-6180",
+        "emailReported": "parquedasdunas@idema.rn.gov.br",
+        "metricCaveat": "Valores aproximados de estudos e documentos publicados; confirme ao agendar."
+      },
+      "editorial": {
+        "level": "detailed",
+        "updatedAt": "2026-12-21",
+        "references": [
+          {
+            "title": "IFRN - Mapeamento das trilhas oficiais, 2023",
+            "url": "https://www2.ifrn.edu.br/ojs/index.php/geoconexoes/article/download/14947/3752/40022",
+            "checkedAt": "2026-12-21"
+          },
+          {
+            "title": "CONGESP - Educacao ambiental no Parque das Dunas",
+            "url": "https://congesp.rn.gov.br/anais/v-15/GT%20Pol%C3%ADticas%20P%C3%BAblicas%20e%20Desenvolvimento%20Sustent%C3%A1vel/GT%20Pol%C3%ADticas%20P%C3%BAblicas%20-%20Educa%C3%A7%C3%A3o%20Ambiental%20como%20Instrumento%20de%20Gest%C3%A3o%20Ambiental%20no%20Parque%20Estadual%20%E2%80%9CJornalista%20Luiz%20Maria%20Alves%E2%80%9D.pdf",
+            "checkedAt": "2026-12-21"
+          },
+          {
+            "title": "IDEMA - Carta de Servicos",
+            "url": "https://www.transparencia.rn.gov.br/docs/orgaosdogoverno/cartasdeservico/Carta_de_Servi%C3%A7os_IDEMA.pdf",
+            "checkedAt": "2026-12-21"
+          }
+        ],
+        "practicalTips": [
+          "Confirme disponibilidade, horarios e condicoes de visita durante o periodo de fim de ano."
+        ]
+      }
+    },
+    {
+      "id": "trail-natal-ubaia-doce",
+      "name": "Ubaia-Doce",
+      "category": "Trilha",
+      "subcategory": null,
+      "description": "Caminhada mais longa e exigente, com vista panorâmica do oceano.",
+      "location": "Parque das Dunas, Natal, RN",
+      "coordinates": null,
+      "distanceKm": 4.4,
+      "durationMinutes": null,
+      "estimatedCost": null,
+      "images": [],
+      "links": [],
+      "rating": null,
+      "sources": [],
+      "notes": null,
+      "trailDetails": {
+        "difficultyReported": "Difícil",
+        "distanceKmReported": 4.4,
+        "durationMinutesReported": [
+          140,
+          150
+        ],
+        "bookingRequiredReported": true,
+        "holidayAvailabilityConfirmed": false,
+        "guideRequiredReported": true,
+        "phoneReported": "(84) 3113-6180",
+        "emailReported": "parquedasdunas@idema.rn.gov.br",
+        "metricCaveat": "Valores aproximados de estudos e documentos publicados; confirme ao agendar."
+      },
+      "editorial": {
+        "level": "detailed",
+        "updatedAt": "2026-12-21",
+        "references": [
+          {
+            "title": "IFRN - Mapeamento das trilhas oficiais, 2023",
+            "url": "https://www2.ifrn.edu.br/ojs/index.php/geoconexoes/article/download/14947/3752/40022",
+            "checkedAt": "2026-12-21"
+          },
+          {
+            "title": "CONGESP - Educacao ambiental no Parque das Dunas",
+            "url": "https://congesp.rn.gov.br/anais/v-15/GT%20Pol%C3%ADticas%20P%C3%BAblicas%20e%20Desenvolvimento%20Sustent%C3%A1vel/GT%20Pol%C3%ADticas%20P%C3%BAblicas%20-%20Educa%C3%A7%C3%A3o%20Ambiental%20como%20Instrumento%20de%20Gest%C3%A3o%20Ambiental%20no%20Parque%20Estadual%20%E2%80%9CJornalista%20Luiz%20Maria%20Alves%E2%80%9D.pdf",
+            "checkedAt": "2026-12-21"
+          },
+          {
+            "title": "IDEMA - Carta de Servicos",
+            "url": "https://www.transparencia.rn.gov.br/docs/orgaosdogoverno/cartasdeservico/Carta_de_Servi%C3%A7os_IDEMA.pdf",
+            "checkedAt": "2026-12-21"
+          }
+        ],
+        "practicalTips": [
+          "Confirme disponibilidade, horarios e condicoes de visita durante o periodo de fim de ano."
+        ]
+      }
+    },
+    {
+      "id": "trail-natal-bromelia",
+      "name": "Bromélia",
+      "category": "Trilha",
+      "subcategory": null,
+      "description": "Percurso curto, com pouca variação do terreno e interesse botânico.",
+      "location": "Parque da Cidade, Natal, RN",
+      "coordinates": null,
+      "distanceKm": 0.3,
+      "durationMinutes": null,
+      "estimatedCost": null,
+      "images": [],
+      "links": [],
+      "rating": null,
+      "sources": [],
+      "notes": null,
+      "trailDetails": {
+        "cancelledOnRain": true,
+        "distanceKmReported": 0.3,
+        "bookingRequired": true,
+        "holidayAvailabilityConfirmed": false,
+        "metricCaveat": "Extensao publicada pela Prefeitura de Natal."
+      },
+      "editorial": {
+        "level": "detailed",
+        "updatedAt": "2026-12-21",
+        "references": [
+          {
+            "title": "Prefeitura de Natal - Trilhas do Parque da Cidade",
+            "url": "https://parquedacidade.natal.rn.gov.br/internas/locais_",
+            "checkedAt": "2026-12-21"
+          }
+        ],
+        "practicalTips": [
+          "Confirme disponibilidade, horarios e condicoes de visita durante o periodo de fim de ano.",
+          "Consulte a administracao sobre agendamento e horarios das trilhas naturais."
+        ]
+      }
+    },
+    {
+      "id": "trail-natal-prea",
+      "name": "Preá",
+      "category": "Trilha",
+      "subcategory": null,
+      "description": "Terreno plano, vegetação rasteira e paisagens de dunas.",
+      "location": "Parque da Cidade, Natal, RN",
+      "coordinates": null,
+      "distanceKm": 0.6,
+      "durationMinutes": null,
+      "estimatedCost": null,
+      "images": [],
+      "links": [],
+      "rating": null,
+      "sources": [],
+      "notes": null,
+      "trailDetails": {
+        "cancelledOnRain": true,
+        "distanceKmReported": 0.6,
+        "bookingRequired": true,
+        "holidayAvailabilityConfirmed": false,
+        "metricCaveat": "Extensao publicada pela Prefeitura de Natal."
+      },
+      "editorial": {
+        "level": "detailed",
+        "updatedAt": "2026-12-21",
+        "references": [
+          {
+            "title": "Prefeitura de Natal - Trilhas do Parque da Cidade",
+            "url": "https://parquedacidade.natal.rn.gov.br/internas/locais_",
+            "checkedAt": "2026-12-21"
+          }
+        ],
+        "practicalTips": [
+          "Confirme disponibilidade, horarios e condicoes de visita durante o periodo de fim de ano.",
+          "Consulte a administracao sobre agendamento e horarios das trilhas naturais."
+        ]
+      }
+    },
+    {
+      "id": "trail-natal-embauba",
+      "name": "Embaúba",
+      "category": "Trilha",
+      "subcategory": null,
+      "description": "Transição entre restinga densa e floresta, com observação da fauna e flora.",
+      "location": "Parque da Cidade, Natal, RN",
+      "coordinates": null,
+      "distanceKm": 1.64,
+      "durationMinutes": null,
+      "estimatedCost": null,
+      "images": [],
+      "links": [],
+      "rating": null,
+      "sources": [],
+      "notes": null,
+      "trailDetails": {
+        "cancelledOnRain": true,
+        "distanceKmReported": 1.64,
+        "bookingRequired": true,
+        "holidayAvailabilityConfirmed": false,
+        "metricCaveat": "Extensao publicada pela Prefeitura de Natal."
+      },
+      "editorial": {
+        "level": "detailed",
+        "updatedAt": "2026-12-21",
+        "references": [
+          {
+            "title": "Prefeitura de Natal - Trilhas do Parque da Cidade",
+            "url": "https://parquedacidade.natal.rn.gov.br/internas/locais_",
+            "checkedAt": "2026-12-21"
+          }
+        ],
+        "practicalTips": [
+          "Confirme disponibilidade, horarios e condicoes de visita durante o periodo de fim de ano.",
+          "Consulte a administracao sobre agendamento e horarios das trilhas naturais."
+        ]
+      }
+    },
+    {
+      "id": "trail-natal-vanilla",
+      "name": "Vanilla",
+      "category": "Trilha",
+      "subcategory": null,
+      "description": "Diversidade vegetal, orquídeas, aves e paisagens interdunares.",
+      "location": "Parque da Cidade, Natal, RN",
+      "coordinates": null,
+      "distanceKm": 1.84,
+      "durationMinutes": null,
+      "estimatedCost": null,
+      "images": [],
+      "links": [],
+      "rating": null,
+      "sources": [],
+      "notes": null,
+      "trailDetails": {
+        "cancelledOnRain": true,
+        "distanceKmReported": 1.84,
+        "bookingRequired": true,
+        "holidayAvailabilityConfirmed": false,
+        "metricCaveat": "Extensao publicada pela Prefeitura de Natal."
+      },
+      "editorial": {
+        "level": "detailed",
+        "updatedAt": "2026-12-21",
+        "references": [
+          {
+            "title": "Prefeitura de Natal - Trilhas do Parque da Cidade",
+            "url": "https://parquedacidade.natal.rn.gov.br/internas/locais_",
+            "checkedAt": "2026-12-21"
+          }
+        ],
+        "practicalTips": [
+          "Confirme disponibilidade, horarios e condicoes de visita durante o periodo de fim de ano.",
+          "Consulte a administracao sobre agendamento e horarios das trilhas naturais."
+        ]
+      }
+    },
+    {
+      "id": "trail-natal-horto",
+      "name": "Horto",
+      "category": "Trilha",
+      "subcategory": null,
+      "description": "Liga o centro de visitantes ao antigo Horto Pitimbu, atravessando vegetação, dunas e terreno irregular, com mirante.",
+      "location": "Parque da Cidade, Natal, RN",
+      "coordinates": null,
+      "distanceKm": 4.8,
+      "durationMinutes": null,
+      "estimatedCost": null,
+      "images": [],
+      "links": [],
+      "rating": null,
+      "sources": [],
+      "notes": null,
+      "trailDetails": {
+        "cancelledOnRain": true,
+        "distanceKmReported": 4.8,
+        "bookingRequired": true,
+        "holidayAvailabilityConfirmed": false,
+        "metricCaveat": "Extensao publicada pela Prefeitura de Natal."
+      },
+      "editorial": {
+        "level": "detailed",
+        "updatedAt": "2026-12-21",
+        "references": [
+          {
+            "title": "Prefeitura de Natal - Trilhas do Parque da Cidade",
+            "url": "https://parquedacidade.natal.rn.gov.br/internas/locais_",
+            "checkedAt": "2026-12-21"
+          }
+        ],
+        "practicalTips": [
+          "Confirme disponibilidade, horarios e condicoes de visita durante o periodo de fim de ano.",
+          "Consulte a administracao sobre agendamento e horarios das trilhas naturais."
+        ]
+      }
+    },
+    {
+      "id": "trail-extremoz-jenipabu",
+      "name": "Trilhas ecológicas de Jenipabu",
+      "category": "Trilha",
+      "subcategory": null,
+      "description": "Caminhadas em ambiente protegido de dunas e vegetação costeira.",
+      "location": "APA de Jenipabu, Extremoz, RN",
+      "coordinates": null,
+      "distanceKm": null,
+      "durationMinutes": null,
+      "estimatedCost": null,
+      "images": [],
+      "links": [],
+      "rating": null,
+      "sources": [],
+      "notes": null,
+      "trailDetails": {
+        "caution": "Confirme percursos, agendamento e horarios diretamente com a APA.",
+        "emailReported": "apajenipabu@idema.rn.gov.br",
+        "phoneReported": "(84) 3113-6190",
+        "holidayAvailabilityConfirmed": false
+      },
+      "editorial": {
+        "level": "detailed",
+        "updatedAt": "2026-12-21",
+        "references": [
+          {
+            "title": "IDEMA - Carta de Servicos",
+            "url": "https://www.transparencia.rn.gov.br/docs/orgaosdogoverno/cartasdeservico/Carta_de_Servi%C3%A7os_IDEMA.pdf",
+            "checkedAt": "2026-12-21"
+          }
+        ],
+        "practicalTips": [
+          "Confirme disponibilidade, horarios e condicoes de visita durante o periodo de fim de ano."
+        ]
+      }
+    },
+    {
+      "id": "trail-ceara-mirim-boca-da-mata",
+      "name": "Trilha Boca da Mata",
+      "category": "Trilha",
+      "subcategory": null,
+      "description": "Caminhada por ambientes naturais, com possibilidade de visita guiada.",
+      "location": "Parque Boca da Mata, Ceará-Mirim, RN",
+      "coordinates": null,
+      "distanceKm": null,
+      "durationMinutes": null,
+      "estimatedCost": null,
+      "images": [],
+      "links": [],
+      "rating": null,
+      "sources": [],
+      "notes": null,
+      "trailDetails": {
+        "bookingRequiredForGuidedVisitReported": true,
+        "contactUrl": "https://www.instagram.com/parquebocadamatacm/",
+        "holidayAvailabilityConfirmed": false,
+        "caution": "A prefeitura informa caminhadas independentes nos finais de semana. Confirme a operacao atual."
+      },
+      "editorial": {
+        "level": "detailed",
+        "updatedAt": "2026-12-21",
+        "references": [
+          {
+            "title": "Prefeitura de Ceara-Mirim - Visitas guiadas",
+            "url": "https://cearamirim.rn.gov.br/2025/12/07/parque-boca-da-mata-trilhas-guiadas-ocorrerao-por-agendamento/",
+            "checkedAt": "2026-12-21"
+          }
+        ],
+        "practicalTips": [
+          "Confirme disponibilidade, horarios e condicoes de visita durante o periodo de fim de ano."
+        ]
+      }
+    },
+    {
+      "id": "trail-tibau-do-sul-santuario",
+      "name": "Santuário Ecológico de Pipa",
+      "category": "Trilha",
+      "subcategory": null,
+      "description": "Reserva de Mata Atlântica com rede de trilhas e mirantes.",
+      "location": "Santuário Ecológico, Tibau do Sul, RN",
+      "coordinates": null,
+      "distanceKm": null,
+      "durationMinutes": null,
+      "estimatedCost": null,
+      "images": [],
+      "links": [],
+      "rating": null,
+      "sources": [],
+      "notes": null,
+      "trailDetails": {
+        "adultAdmissionBRLReported": 30,
+        "priceCaveat": "Referencia comercial de ingresso, sujeita a alteracao. Confirme na bilheteria.",
+        "childAge6To11AdmissionBRLReported": 15,
+        "difficultyScale": "1 a 5, conforme Portal de Pipa",
+        "routes": [
+          {
+            "difficultyReported": 1,
+            "name": "Passeio do Peroba",
+            "distanceMReported": 300
+          },
+          {
+            "difficultyReported": 1,
+            "name": "Trilha da Aventura (infantil)",
+            "distanceMReported": 150
+          },
+          {
+            "difficultyReported": 2,
+            "name": "Caminho do Jacú",
+            "distanceMReported": 200
+          },
+          {
+            "difficultyReported": 2,
+            "name": "Voo do Vaga-lume",
+            "distanceMReported": 200
+          },
+          {
+            "difficultyReported": 2,
+            "name": "Caminho do Chorró",
+            "distanceMReported": 100
+          },
+          {
+            "difficultyReported": 3,
+            "name": "Vereda da Moça Branca",
+            "distanceMReported": 400
+          },
+          {
+            "difficultyReported": 3,
+            "name": "Caminho da Jiboia",
+            "distanceMReported": 340
+          },
+          {
+            "difficultyReported": 3,
+            "name": "Rastro do Tatu",
+            "distanceMReported": 150
+          },
+          {
+            "difficultyReported": 4,
+            "name": "Caminho dos Piratas",
+            "distanceMReported": 100
+          },
+          {
+            "difficultyReported": 4,
+            "name": "Escada do Velho Castelo",
+            "distanceMReported": 90
+          },
+          {
+            "difficultyReported": 4,
+            "name": "Caminho do Camaleão",
+            "distanceMReported": 600
+          },
+          {
+            "difficultyReported": 4,
+            "name": "Descida do Maracajá",
+            "distanceMReported": 90
+          }
+        ],
+        "openingHoursReported": "Abertura entre 07:00 e 08:00, conforme a fonte; fechamento informado as 17:00.",
+        "holidayAvailabilityConfirmed": false,
+        "caution": "A Trilha da Aventura e exclusiva para criancas. Consulte as condicoes dos percursos antes da visita."
+      },
+      "editorial": {
+        "level": "detailed",
+        "updatedAt": "2026-12-21",
+        "references": [
+          {
+            "title": "Portal de Pipa - Percursos",
+            "url": "https://pipa.com.br/santuarioecologico/",
+            "checkedAt": "2026-12-21"
+          },
+          {
+            "title": "Passeios Pipa - Ingressos",
+            "url": "https://passeiospipa.com.br/passeio/santuario-ecologico-de-pipa",
+            "checkedAt": "2026-12-21"
+          },
+          {
+            "title": "Vive Pipa - Horarios",
+            "url": "https://www.vivepipa.com/br/publicacoes/blog/74-conheca-o-santuario-ecologico-da-praia-da-pipa-rn",
+            "checkedAt": "2026-12-21"
+          }
+        ],
+        "practicalTips": [
+          "Confirme disponibilidade, horarios e condicoes de visita durante o periodo de fim de ano."
         ]
       }
     }

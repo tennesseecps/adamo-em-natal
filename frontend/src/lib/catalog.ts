@@ -41,7 +41,40 @@ export interface EditorialMetadata {
   distanceOrigin?: string
 }
 
+export interface TrailRoute {
+  name: string
+  distanceMReported?: number
+  difficultyReported?: string | number
+}
+
+export interface TrailDetails {
+  distanceKmReported?: number | number[]
+  durationMinutesReported?: number | number[]
+  difficultyReported?: string | number
+  bookingRequired?: boolean
+  bookingRequiredReported?: boolean
+  bookingRequiredForGuidedVisitReported?: boolean
+  guideRequiredReported?: boolean
+  scheduleReported?: string
+  cancelledOnRain?: boolean
+  trailHoursReported?: string
+  openingHoursReported?: string
+  phoneReported?: string
+  emailReported?: string
+  contactUrl?: string
+  admissionBRLReported?: number
+  adultAdmissionBRLReported?: number
+  childAge6To11AdmissionBRLReported?: number
+  priceCaveat?: string
+  difficultyScale?: string
+  caution?: string
+  metricCaveat?: string
+  routes?: TrailRoute[]
+  holidayAvailabilityConfirmed?: boolean
+}
+
 export interface Activity {
+  trailDetails?: TrailDetails
   enrichment?: ActivityEnrichment
   editorial?: EditorialMetadata
   id: string

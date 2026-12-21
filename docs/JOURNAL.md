@@ -766,3 +766,22 @@ Data: 2026-12-21 14:28:04.
 - Recover from partial failures without repeating
   successful integration or build operations.
 - Record acceptance and documentation with minimal overhead.
+
+## 2026-12-21 18:33:28 - E10.1B.6D.6B - Trail release
+
+- E10.1B.1-B.5: research, inventory and editorial selection.
+- 31 initial candidates; 14 selected trail activities.
+- E10.1B.6A-C: catalog integration, typed UI and validation.
+- E10.1B.6D.1: local visual acceptance.
+- E10.1B.6D.2-3: editorial review and conservative corrections.
+- Editorial consolidation: 18:29:40-18:29:41.
+- Pre-deploy inspection: 18:30:33-18:30:34.
+- Initial backend deploy blocked by Docker mount inspection.
+- Corrected inspection using Docker JSON output.
+- Backend deploy: 18:31:46-18:31:52.
+- Backup integrity, health and ID validation passed.
+- SQLite volume and Cloudflare Tunnel preserved.
+- Initial frontend release blocked by PowerShell count validation.
+- Python diagnostic at 18:32:58 confirmed dataset integrity.
+- Frontend publication initiated with corrected validation.
+- Full independent source audit and public acceptance pending.

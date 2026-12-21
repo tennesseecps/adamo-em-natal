@@ -1427,3 +1427,40 @@ Publication remains deferred until E09.3E.
 No new implementation authorized.
 Select the next priority with the user.
 Read STATE first when resuming.
+
+## E10.1B - Trail release candidate
+
+Updated: 2026-12-21 18:33:28
+
+Current active stage: E10.1B.6D.6B.
+
+- Catalog expanded from 182 to 193 activities.
+- 14 trail activities: 3 existing and 11 new.
+- 15 categories preserved.
+- Pipa sanctuary includes 12 internal routes.
+- Optional trailDetails and dedicated detail component.
+- Gastronomy enrichment dataset unchanged.
+- Photo enrichment remains suspended.
+- Backend deployed successfully at 18:31:52.
+- All 11 new activity IDs accepted by backend.
+- Existing IDs preserved; unknown ID rejected.
+- SQLite volume and Cloudflare Tunnel preserved.
+- No database migration required.
+- Latest SQLite backup:
+  E:\backups\adamo-em-natal\adamo-20261221-183146-644.sqlite3
+- Backup SHA256:
+  B5D4BC7B5FC6D1A5312652E38D2471BF47CFFC2A05684CEC2F8E73923FF9C18A
+- Backup integrity check passed; restoration not tested.
+- Editorial review applied; full independent source audit
+  not declared complete.
+- Unconfirmed metrics and holiday availability remain uncertain.
+- Frontend release initiated by this commit.
+- Public deployment acceptance and end-to-end collaboration
+  checks remain pending.
+
+Next:
+1. Confirm GitHub Pages deployment.
+2. Validate public catalog and trail detail pages.
+3. Validate collaboration with new activity IDs.
+4. Close trail release in STATE and JOURNAL.
+5. Continue E10.1C: sunset enrichment, without photos.
