@@ -833,3 +833,27 @@ Engineering lessons:
 - GitHub Pages custom domain DNS check successful.
 - Frontend deployment initiated by this release.
 - Public acceptance pending.
+
+## 2026-12-21 18:58:27 - D01.8 custom domain closure
+
+- Release commit: 0149d02.
+- Canonical frontend migrated to natal.tennesseelabs.com.br.
+- User confirmed functional acceptance: 6/6.
+- HTTPS and legacy URL redirect verified.
+- Current frontend bundle verified.
+- Public datasets semantically identical to local datasets.
+- Backend health confirmed.
+- Prior CORS validation remains valid.
+- Existing SQLite volume and tunnel preserved.
+- No additional functional deployment required.
+- Backup restoration remains untested.
+- D01 closed.
+- E10.1C resumed.
+
+Engineering lessons:
+- GitHub Pages custom domains require compatible base paths.
+- Preserve both frontend origins during domain transitions.
+- Diagnose edge security responses separately from CORS.
+- Verify public JSON content rather than raw file hashes.
+- Keep frontend domain changes independent of backend
+  infrastructure and persistent data.

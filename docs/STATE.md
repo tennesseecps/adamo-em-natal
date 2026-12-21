@@ -1472,39 +1472,50 @@ viewing experience, access, arrival times, infrastructure,
 prices, reservations, contacts and practical restrictions.
 No photo enrichment.
 
-## D01 - Custom domain transition
+## D01 - Custom domain completed
 
-Updated: 2026-12-21 18:53:24
+Updated: 2026-12-21 18:58:27
 
-Status: release in progress.
+Status: CLOSED.
 
-- E10.1C temporarily suspended.
-- Frontend domain: https://natal.tennesseelabs.com.br
+Canonical frontend:
+https://natal.tennesseelabs.com.br
+
+Backend:
+https://adamo-api.tennesseelabs.com.br
+
+Release commit: 0149d02.
+
 - Cloudflare CNAME: natal -> tennesseecps.github.io.
 - DNS only; TTL Auto.
-- GitHub Pages custom domain configured by user.
-- GitHub Pages DNS check successful.
-- Vite base changed from /adamo-em-natal/ to /.
+- GitHub Pages custom domain active.
+- HTTPS enforced and certificate validated.
+- Legacy GitHub Pages URL redirects to new domain.
+- Vite base: /.
 - Backend accepts old and new frontend origins.
-- Backend API domain unchanged.
-- Backend deployed and local/public health verified.
-- CORS GET and OPTIONS passed for both origins.
-- Cloudflare blocks Python default client signature
-  with HTTP 403 / error 1010.
-- Browser user-agent diagnostic succeeded.
+- Backend public CORS previously verified for both origins.
 - Cloudflare security rules unchanged.
-- SQLite volume and existing tunnel preserved.
-- Frontend lint and build passed.
-- Public frontend acceptance and HTTPS pending.
+- SQLite volume and Cloudflare Tunnel preserved.
+- Public catalog and enrichment datasets verified.
+- Catalog: 193 activities, 15 categories, 14 trails.
+- Functional acceptance: 6/6, confirmed by user.
+- Existing collaborative data accessible.
+- Frontend and backend operational.
 
-Database backup:
+Backup:
 E:\backups\adamo-em-natal\adamo-20261221-185046-870.sqlite3
 
-Backup SHA256:
+SHA256:
 72288CF06BD4A932FD048EDAC5E81A3DFB6E73F7BDD7E0C6BFBB9250D2FCD5D5
 
 Backup integrity verified; restoration not tested.
 
-Next:
-Verify deployment, HTTPS, public datasets and collaborative
-functions at the new origin. Close D01 and resume E10.1C.
+Operational note:
+Cloudflare rejects the default Python HTTP client
+signature with error 1010. Browser access is operational.
+No security exceptions were introduced.
+
+Current active stage: E10.1C.
+
+Resume sunset enrichment for the eight existing activities.
+No photo enrichment.
