@@ -297,9 +297,21 @@ Ainda nao implementados:
 
 - Configuracao do tunnel para esta aplicacao.
 
+### E02 - Decisoes e progresso
+
+- Airtable: fonte original, importacao unica.
+- JSON no GitHub: fonte oficial do catalogo.
+- Sem sincronizacao permanente ou token Airtable.
+- E02.1: inspecao concluida, 206 registros.
+- E02.2: modelo de dados aprovado.
+- E02.3A: 51 atividades, 5 categorias importadas.
+- E02.3B: 70 atividades, pendente.
+- E02.3C: 61 atividades, pendente.
+- Catalogo: frontend/public/data/catalog.json.
+- Enriquecimento editorial reservado para E04.
+- Agenda privada excluida do catalogo publico.
+
 ## 11. Proximo passo
 
-E02 - Dados e integracao com Airtable.
-
-Apresentar as subetapas da E02 para discussao
-antes de iniciar a implementacao.
+E02.3B - Importar o segundo lote de 70 atividades,
+preservando as 51 atividades existentes.

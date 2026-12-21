@@ -47,3 +47,13 @@
 - Nenhuma alteracao adicional de infraestrutura.
 - E01 integralmente concluida.
 - Proximo passo: E02 - Dados e Airtable.
+
+## E02.3A - Importacao inicial do catalogo
+
+- E02.1 e E02.2 concluidas.
+- Importacao unica do Airtable aprovada.
+- 51 atividades em 5 categorias.
+- JSON e identificadores unicos validados.
+- Registros privados e administrativos excluidos.
+- Corrigida colisao entre funcao Git e git.exe.
+- Proximo passo: E02.3B.

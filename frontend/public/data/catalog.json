@@ -1,0 +1,1185 @@
+{
+    "schemaVersion":  1,
+    "categories":  [
+                       "Atividades aquáticas",
+                       "Lagoa",
+                       "Pôr do sol",
+                       "Praia",
+                       "Trilha"
+                   ],
+    "activities":  [
+                       {
+                           "id":  "rec6oH0YxOzUxO4l1",
+                           "name":  "Búzios",
+                           "category":  "Praia",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recQHvuW1j9dCbDGL",
+                           "name":  "Camurupim",
+                           "category":  "Praia",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recfnGuR0r9DLk9f0",
+                           "name":  "Cotovelo",
+                           "category":  "Praia",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recg2dSAU83BuRe7P",
+                           "name":  "Genipabu",
+                           "category":  "Praia",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "rec98wjZDSMI8yET8",
+                           "name":  "Jacumã",
+                           "category":  "Praia",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recfvxRi0Vo9iSe9M",
+                           "name":  "Maracajaú",
+                           "category":  "Praia",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "rec481prWHfCZnwok",
+                           "name":  "Perobas / Rio do Fogo",
+                           "category":  "Praia",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recTSuMT4TUuHr0EC",
+                           "name":  "Pipa",
+                           "category":  "Praia",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recLQ2r22WzwP4sRu",
+                           "name":  "Pirangi",
+                           "category":  "Praia",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recxLw1o08c9EuULC",
+                           "name":  "Pitangui",
+                           "category":  "Praia",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recGWoQiSXnSnZhLG",
+                           "name":  "Ponta Negra",
+                           "category":  "Praia",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "reco1hIOXr8YpydUp",
+                           "name":  "Praia do Forte",
+                           "category":  "Praia",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recQxOhLSqrsdy2sQ",
+                           "name":  "São Miguel do Gostoso / Tourinhos",
+                           "category":  "Praia",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recrjVJYSFhn55fCt",
+                           "name":  "Tabatinga",
+                           "category":  "Praia",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recnLY60EuuSzjyO3",
+                           "name":  "Alcaçuz",
+                           "category":  "Lagoa",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "rec9Y3zsrozKbtjk1",
+                           "name":  "Arituba",
+                           "category":  "Lagoa",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "rec9I1Y7zCmGk4AMw",
+                           "name":  "Bonfim",
+                           "category":  "Lagoa",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recuAQ1v2y0DaKxop",
+                           "name":  "Carcará",
+                           "category":  "Lagoa",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "rec6p5sT8NP3AIi7y",
+                           "name":  "Coca-Cola",
+                           "category":  "Lagoa",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "reconYRnSlBVUISTu",
+                           "name":  "Genipabu",
+                           "category":  "Lagoa",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "rec11hJIFSaralpsi",
+                           "name":  "Guaraíras",
+                           "category":  "Lagoa",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "rechn0nkTb26SQ1bD",
+                           "name":  "Jacumã",
+                           "category":  "Lagoa",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recMEXj2Me66av8NA",
+                           "name":  "Juventude",
+                           "category":  "Lagoa",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recf5wKXm2dYFljib",
+                           "name":  "Pitangui",
+                           "category":  "Lagoa",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recaxxlgCdN43B5Mv",
+                           "name":  "Grutas",
+                           "category":  "Trilha",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Parque Estadual Pedra da Boca, Araruna (PB)",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recviOnQ8ypsJkPHA",
+                           "name":  "Integração",
+                           "category":  "Trilha",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Parque Estadual Pedra da Boca, Araruna (PB)",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "rec8t94vPV1qXMdMF",
+                           "name":  "Pedra da Boca",
+                           "category":  "Trilha",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  "Parque Estadual Pedra da Boca, Araruna (PB)",
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recW8CNjA7eam3DNs",
+                           "name":  "Catamarã pelo Rio Potengi",
+                           "category":  "Pôr do sol",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recTmLuCzMSHxOa2a",
+                           "name":  "Dunas de Búzios",
+                           "category":  "Pôr do sol",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "rec4V12si1aD0Jjhw",
+                           "name":  "Dunas de Genipabu",
+                           "category":  "Pôr do sol",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recFnyZlkurGl5Q1n",
+                           "name":  "Imediações do Forte dos Reis Magos",
+                           "category":  "Pôr do sol",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recpjdFvc5Lhug3NP",
+                           "name":  "Lagoa de Guaraíras",
+                           "category":  "Pôr do sol",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recJpKZxjqXwZTGTl",
+                           "name":  "Mercado da Redinha",
+                           "category":  "Pôr do sol",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recEjTjK8M4jAhNoF",
+                           "name":  "Pedra do Rosário",
+                           "category":  "Pôr do sol",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recIoyAKQ5qivGOoL",
+                           "name":  "Praia de Tourinhos",
+                           "category":  "Pôr do sol",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recSafKu3fEFUMlI1",
+                           "name":  "Aula de kitesurf em Maracajaú",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recSIAp8JZwWVtZlk",
+                           "name":  "Aula de surfe em Ponta Negra",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "reck8dj4T4YgfL7oG",
+                           "name":  "Aula de wingfoil em Pirangi",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "rec6PC9egY5GDuRIN",
+                           "name":  "Caiaque na Redinha",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recNKRVotuXjr9nAg",
+                           "name":  "Caiaque ou pedalinho na Arituba",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recQZwJsP5wtrN2k9",
+                           "name":  "Canoa havaiana em Ponta Negra",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recCC1NoRCk027Dmg",
+                           "name":  "Mergulho com cilindro em Maracajaú",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "rectM34MURd2qzPNh",
+                           "name":  "Roteiro aventura subaquática",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "rec7fhuFPq2kbStLT",
+                           "name":  "Roteiro esportes de praia",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "reckeWpmO9ZmDU4Q4",
+                           "name":  "Roteiro litoral sul",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recMYvZruz4LsaasK",
+                           "name":  "Roteiro nascer do sol",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "rec6wWBl9OdHS0QGx",
+                           "name":  "Snorkel em Maracajaú",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recD52rSviDbGIwGB",
+                           "name":  "Snorkel em Perobas",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recPq1FAUQc4LmlF8",
+                           "name":  "Snorkel em Pirangi",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recDn8mUJ0gUum8Of",
+                           "name":  "Stand-up paddle em Pitangui",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       },
+                       {
+                           "id":  "recWOBH5QvgPIs9x4",
+                           "name":  "Stand-up paddle em Ponta Negra",
+                           "category":  "Atividades aquáticas",
+                           "subcategory":  null,
+                           "description":  null,
+                           "location":  null,
+                           "coordinates":  null,
+                           "distanceKm":  null,
+                           "durationMinutes":  null,
+                           "estimatedCost":  null,
+                           "images":  [
+
+                                      ],
+                           "links":  [
+
+                                     ],
+                           "rating":  null,
+                           "sources":  [
+
+                                       ],
+                           "notes":  null
+                       }
+                   ]
+}
