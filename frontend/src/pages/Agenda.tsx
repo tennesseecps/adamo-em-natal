@@ -3,17 +3,19 @@ import type { Catalog, Activity } from '../lib/catalog'
 import { normalizeSearch } from '../lib/catalog'
 import { useAuth } from '../lib/authContext'
 import { useAgenda } from '../lib/useAgenda'
-import type { AgendaItem, Period } from '../lib/agenda'
+import type { AgendaItem, Period, AdminAgendaAction } from '../lib/agenda'
 import {
   periods,
   tripDays,
   withdrawProposal,
+  changeAgendaStatus,
   notifyAgendaChanged,
 } from '../lib/agenda'
 import { loadRanking } from '../lib/ranking'
 import type { RankingItem } from '../lib/ranking'
 import { routeHref } from '../lib/navigation'
 import { AgendaProposalDialog } from '../components/AgendaProposal'
+import { AgendaAdminControls } from '../components/AgendaAdminControls'
 import {
   Button,
   Card,
@@ -80,7 +82,8 @@ function AgendaContent({
   participantId: number
 }) {
   const { items, error, loading, reload } = useAgenda()
-  const { signOut, identify } = useAuth()
+  const { session, signOut, identify } = useAuth()
+  const isAdmin = session?.participant.role === 'admin'
 
   const [mode, setMode] = useState<Mode>('planning')
   const [editor, setEditor] = useState<Editor | null>(null)
@@ -131,6 +134,65 @@ function AgendaContent({
   const unscheduled = confirmed.filter(
     item => !item.day || !item.period,
   )
+
+  const archived = items.filter(item =>
+    item.status === 'not_selected' || item.status === 'cancelled',
+  )
+
+  async function administer(item: AgendaItem, action: AdminAgendaAction) {
+    if (busyId !== null) return
+
+    const questions: Partial<Record<AdminAgendaAction, string>> = {
+      confirm: 'Confirmar esta atividade? As propostas alternativas serao descartadas.',
+      reject: 'Recusar esta proposta?',
+      cancel: 'Cancelar esta atividade confirmada?',
+      unconfirm: 'Retornar esta atividade ao planejamento?',
+    }
+
+    const question = questions[action]
+    if (question && !window.confirm(question)) return
+
+    setBusyId(item.id)
+    setFailure('')
+    setFeedback('')
+
+    try {
+      await changeAgendaStatus(token, item.id, action)
+      notifyAgendaChanged()
+      setFeedback('Agenda atualizada.')
+    } catch (err) {
+      const message = err instanceof Error ? err.message : ''
+
+      if (message === 'API HTTP 401') {
+        await signOut()
+        identify()
+        return
+      }
+
+      setFailure(message === 'API HTTP 409'
+        ? 'Existe um conflito com outra atividade ou o status foi alterado.'
+        : 'Nao foi possivel atualizar a atividade.')
+    } finally {
+      setBusyId(null)
+    }
+  }
+
+  function adminControls(item: AgendaItem) {
+    if (!isAdmin) return null
+
+    return (
+      <AgendaAdminControls
+        item={item}
+        busy={busyId !== null}
+        onEdit={() => {
+          setFailure('')
+          setFeedback('')
+          setEditor({ type: 'edit', item })
+        }}
+        onAction={action => void administer(item, action)}
+      />
+    )
+  }
 
   function refresh() {
     reload()
@@ -325,6 +387,7 @@ function AgendaContent({
                       {item.notes}
                     </p>
                   )}
+                  {adminControls(item)}
                 </Card>
               ))}
             </section>
@@ -345,6 +408,31 @@ function AgendaContent({
               </button>
             ))}
           </div>
+
+          {isAdmin && mode === 'planning' && archived.length > 0 && (
+            <details className="rounded-xl bg-sand/40 p-4">
+              <summary className="cursor-pointer font-semibold text-petroleum">
+                Recusadas e canceladas ({archived.length})
+              </summary>
+
+              <div className="mt-3 space-y-2">
+                {archived.map(item => (
+                  <Card key={item.id} className="space-y-2 p-3">
+                    <Tag>
+                      {item.status === 'cancelled'
+                        ? 'Cancelada'
+                        : 'Nao selecionada'}
+                    </Tag>
+                    <p className="font-semibold">{item.title}</p>
+                    <p className="text-xs text-muted">
+                      {item.day ?? 'Data a definir'}
+                    </p>
+                    {adminControls(item)}
+                  </Card>
+                ))}
+              </div>
+            </details>
+          )}
 
           {tripDays.map(day => {
             const dayItems = visible.filter(
@@ -464,7 +552,7 @@ function AgendaContent({
                               )}
                             </div>
 
-                            {editable && (
+                            {editable && !isAdmin && (
                               withdrawId === item.id ? (
                                 <div className="space-y-2 rounded-xl bg-sand/50 p-3">
                                   <p className="text-sm">
@@ -511,6 +599,7 @@ function AgendaContent({
                                 </div>
                               )
                             )}
+                            {adminControls(item)}
                           </Card>
                         )
                       })}
@@ -541,6 +630,7 @@ function AgendaContent({
 
       {editor && editor.type !== 'new' && (
         <AgendaProposalDialog
+          adminEnabled={isAdmin}
           key={editor.type === 'edit'
             ? `edit-${editor.item.id}`
             : editor.type}
@@ -554,9 +644,9 @@ function AgendaContent({
             ? editor.day
             : undefined}
           onClose={() => setEditor(null)}
-          onSaved={() => {
+          onSaved={saved => {
             setMode('planning')
-            setFeedback('Proposta salva.')
+            setFeedback(saved.status === 'confirmed' ? 'Atividade confirmada salva.' : 'Proposta salva.')
           }}
         />
       )}

@@ -83,3 +83,45 @@ export const agendaChangedEvent = 'adamo-agenda-changed'
 export function notifyAgendaChanged() {
   window.dispatchEvent(new Event(agendaChangedEvent))
 }
+
+
+export type AdminAgendaInput = Omit<AgendaInput, 'day' | 'period'> & {
+  day: string | null
+  period: Period | null
+}
+
+export type AdminAgendaAction =
+  'confirm' | 'reject' | 'cancel' |
+  'unconfirm' | 'reopen' | 'restore'
+
+export function saveAdminAgenda(
+  token: string,
+  input: AdminAgendaInput,
+  id?: number,
+) {
+  return authenticatedRequest<AgendaItem>(
+    token,
+    id === undefined ? '/agenda/admin' : `/agenda/admin/${id}`,
+    {
+      method: id === undefined ? 'POST' : 'PATCH',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(input),
+    },
+  )
+}
+
+export function changeAgendaStatus(
+  token: string,
+  id: number,
+  action: AdminAgendaAction,
+) {
+  return authenticatedRequest<AgendaItem>(
+    token,
+    `/agenda/admin/${id}/action`,
+    {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ action }),
+    },
+  )
+}

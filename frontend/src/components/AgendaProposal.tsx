@@ -6,6 +6,7 @@ import {
   notifyAgendaChanged,
   periods,
   saveProposal,
+  saveAdminAgenda,
   tripDays,
 } from '../lib/agenda'
 import { useAuth } from '../lib/authContext'
@@ -17,6 +18,7 @@ interface DialogProps {
   activity?: ProposalActivity
   item?: AgendaItem
   initialDay?: string
+  adminEnabled?: boolean
   onClose: () => void
   onSaved?: (item: AgendaItem) => void
 }
@@ -28,6 +30,7 @@ export function AgendaProposalDialog({
   activity,
   item,
   initialDay,
+  adminEnabled = false,
   onClose,
   onSaved,
 }: DialogProps) {
@@ -47,6 +50,14 @@ export function AgendaProposalDialog({
     item?.location ?? activity?.location ?? '',
   )
   const [notes, setNotes] = useState(item?.notes ?? '')
+  const [directConfirmed, setDirectConfirmed] = useState(false)
+  const isAdmin = adminEnabled && session?.participant.role === 'admin'
+  const adminMode = isAdmin && (Boolean(item) || directConfirmed)
+  const requiresSchedule = !adminMode || item?.status === 'proposed'
+  const validSchedule = requiresSchedule
+    ? Boolean(day && period)
+    : !time || Boolean(day && period)
+
   const [busy, setBusy] = useState(false)
   const [error, setError] = useState('')
 
@@ -61,7 +72,7 @@ export function AgendaProposalDialog({
   async function submit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
 
-    if (!session || !day || !period || !title.trim() || busy) {
+    if (!session || !validSchedule || !title.trim() || busy) {
       return
     }
 
@@ -69,15 +80,25 @@ export function AgendaProposalDialog({
     setError('')
 
     try {
-      const saved = await saveProposal(session.token, {
+      const input = {
         activity_id: activityId,
         title: title.trim(),
-        day,
-        period,
         start_time: time || null,
         location: location.trim() || null,
         notes: notes.trim() || null,
-      }, item?.id)
+      }
+
+      const saved = adminMode
+        ? await saveAdminAgenda(session.token, {
+            ...input,
+            day: day || null,
+            period: period || null,
+          }, item?.id)
+        : await saveProposal(session.token, {
+            ...input,
+            day,
+            period: period as Period,
+          }, item?.id)
 
       notifyAgendaChanged()
       onSaved?.(saved)
@@ -112,7 +133,7 @@ export function AgendaProposalDialog({
     >
       <div className="flex items-start justify-between gap-3">
         <h2 id={headingId} className="section-title">
-          {item ? 'Editar proposta' : 'Propor na agenda'}
+          {item ? 'Editar atividade' : 'Adicionar atividade'}
         </h2>
         <button
           type="button"
@@ -144,16 +165,29 @@ export function AgendaProposalDialog({
           </label>
         )}
 
+        {isAdmin && !item && (
+          <label className="flex items-center gap-3 rounded-xl bg-sand/50 p-3 text-sm font-semibold">
+            <input
+              type="checkbox"
+              checked={directConfirmed}
+              disabled={busy}
+              onChange={event => setDirectConfirmed(event.target.checked)}
+              className="h-5 w-5"
+            />
+            Adicionar diretamente como confirmada
+          </label>
+        )}
+
         <label className="block text-sm font-semibold">
           Dia
           <select
-            required
+            required={requiresSchedule}
             value={day}
             disabled={busy}
             onChange={event => setDay(event.target.value)}
             className={fieldClass}
           >
-            <option value="">Selecione o dia</option>
+            <option value="">{requiresSchedule ? "Selecione o dia" : "Data a definir"}</option>
             {tripDays.map(value => (
               <option key={value.value} value={value.value}>
                 {value.label}
@@ -165,7 +199,7 @@ export function AgendaProposalDialog({
         <label className="block text-sm font-semibold">
           {'Per\u00edodo'}
           <select
-            required
+            required={requiresSchedule}
             value={period}
             disabled={busy}
             onChange={event =>
@@ -173,7 +207,7 @@ export function AgendaProposalDialog({
             }
             className={fieldClass}
           >
-            <option value="">Selecione</option>
+            <option value="">{requiresSchedule ? "Selecione" : "A definir"}</option>
             {periods.map(value => (
               <option key={value.value} value={value.value}>
                 {value.label}
@@ -224,14 +258,14 @@ export function AgendaProposalDialog({
 
         <Button
           type="submit"
-          disabled={busy || !day || !period || !title.trim()}
+          disabled={busy || !validSchedule || !title.trim()}
           className="w-full"
         >
-          {busy ? 'Salvando...' : 'Salvar proposta'}
+          {busy ? 'Salvando...' : adminMode ? 'Salvar atividade' : 'Salvar proposta'}
         </Button>
 
         <p className="text-xs text-muted">
-          {'A proposta ficar\u00e1 pendente de confirma\u00e7\u00e3o.'}
+          {adminMode ? 'Alteracao administrativa da agenda.' : 'A proposta ficar\u00e1 pendente de confirma\u00e7\u00e3o.'}
         </p>
       </form>
     </dialog>
@@ -262,7 +296,7 @@ export function AgendaProposal({
         <div className="space-y-1">
           {related.map(item => (
             <p key={item.id} className="text-xs text-muted">
-              {(item.day ?? "").slice(8, 10)}/{(item.day ?? "").slice(5, 7)}
+              {item.day ? item.day.slice(8, 10) + "/" + item.day.slice(5, 7) : "Data a definir"}
               {' \u00b7 '}
               {periods.find(p => p.value === item.period)?.label}
               {item.start_time && ` \u00b7 ${item.start_time}`}

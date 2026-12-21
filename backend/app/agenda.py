@@ -4,7 +4,7 @@ from typing import Literal
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field, field_validator
 
-from app.auth import current_user
+from app.auth import current_user, require_admin
 from app.collaboration import database, validate_activity
 
 router = APIRouter(prefix="/agenda", tags=["agenda"])
@@ -223,3 +223,213 @@ def withdraw_proposal(
         )
 
         return {"status": "ok"}
+
+
+class AdminAgendaRequest(AgendaRequest):
+    day: date | None = None
+    period: Period | None = None
+
+    @field_validator("day")
+    @classmethod
+    def validate_day(cls, value):
+        if value is not None and not FIRST_DAY <= value <= LAST_DAY:
+            raise ValueError("Date outside trip")
+        return value
+
+
+class AdminAction(BaseModel):
+    action: Literal[
+        "confirm", "reject", "cancel",
+        "unconfirm", "reopen", "restore"
+    ]
+
+
+def validate_admin_schedule(request, status):
+    if status == "proposed":
+        if request.day is None or request.period is None:
+            raise HTTPException(
+                422, "Pending proposal requires date and period"
+            )
+
+    if request.start_time and (
+        request.day is None or request.period is None
+    ):
+        raise HTTPException(
+            422, "Start time requires date and period"
+        )
+
+
+def ensure_admin_unique(conn, request, exclude_id=None):
+    if request.day is not None and request.period is not None:
+        ensure_unique(conn, request, exclude_id)
+
+
+def reject_alternatives(conn, item):
+    conn.execute(
+        """
+        UPDATE agenda
+        SET status = 'not_selected'
+        WHERE id != ?
+          AND status = 'proposed'
+          AND (
+              (activity_id IS NOT NULL AND activity_id = ?)
+              OR (
+                  activity_id IS NULL
+                  AND ? IS NULL
+                  AND title = ? COLLATE NOCASE
+              )
+          )
+        """,
+        (
+            item["id"],
+            item["activity_id"],
+            item["activity_id"],
+            item["title"],
+        ),
+    )
+
+
+@router.post("/admin", status_code=201)
+def admin_create(
+    request: AdminAgendaRequest,
+    user=Depends(require_admin),
+):
+    validate_request(request)
+    validate_admin_schedule(request, "confirmed")
+
+    with database() as conn:
+        conn.execute("BEGIN IMMEDIATE")
+        ensure_admin_unique(conn, request)
+
+        cursor = conn.execute(
+            """
+            INSERT INTO agenda (
+                activity_id, title, day, period,
+                start_time, location, notes,
+                proposed_by, status
+            )
+            VALUES (?, ?, ?, ?, ?, ?, ?, ?, 'confirmed')
+            """,
+            (
+                request.activity_id,
+                request.title,
+                request.day.isoformat() if request.day else None,
+                request.period,
+                request.start_time,
+                request.location,
+                request.notes,
+                user["id"],
+            ),
+        )
+
+        return agenda_row(conn, cursor.lastrowid)
+
+
+@router.patch("/admin/{item_id}")
+def admin_edit(
+    item_id: int,
+    request: AdminAgendaRequest,
+    user=Depends(require_admin),
+):
+    validate_request(request)
+
+    with database() as conn:
+        conn.execute("BEGIN IMMEDIATE")
+        item = agenda_row(conn, item_id)
+
+        if item["status"] not in ("proposed", "confirmed"):
+            raise HTTPException(
+                409, "Reopen item before editing"
+            )
+
+        validate_admin_schedule(request, item["status"])
+        ensure_admin_unique(conn, request, item_id)
+
+        conn.execute(
+            """
+            UPDATE agenda SET
+                activity_id = ?, title = ?,
+                day = ?, period = ?, start_time = ?,
+                location = ?, notes = ?
+            WHERE id = ?
+            """,
+            (
+                request.activity_id,
+                request.title,
+                request.day.isoformat() if request.day else None,
+                request.period,
+                request.start_time,
+                request.location,
+                request.notes,
+                item_id,
+            ),
+        )
+
+        return agenda_row(conn, item_id)
+
+
+@router.post("/admin/{item_id}/action")
+def admin_action(
+    item_id: int,
+    request: AdminAction,
+    user=Depends(require_admin),
+):
+    transitions = {
+        "confirm": (("proposed",), "confirmed"),
+        "reject": (("proposed",), "not_selected"),
+        "cancel": (("confirmed",), "cancelled"),
+        "unconfirm": (("confirmed",), "proposed"),
+        "reopen": (("not_selected",), "proposed"),
+        "restore": (("cancelled",), "confirmed"),
+    }
+
+    with database() as conn:
+        conn.execute("BEGIN IMMEDIATE")
+        item = agenda_row(conn, item_id)
+
+        allowed, target = transitions[request.action]
+
+        if item["status"] not in allowed:
+            raise HTTPException(
+                409, "Invalid agenda status transition"
+            )
+
+        if target == "confirmed" and item["day"] and item["period"]:
+            candidate = AgendaRequest(
+                activity_id=item["activity_id"],
+                title=item["title"],
+                day=item["day"],
+                period=item["period"],
+                start_time=item["start_time"],
+                location=item["location"],
+                notes=item["notes"],
+            )
+            ensure_unique(conn, candidate, item_id)
+
+        if target == "proposed":
+            if not item["day"] or not item["period"]:
+                raise HTTPException(
+                    422, "Schedule item before reopening"
+                )
+
+            candidate = AgendaRequest(
+                activity_id=item["activity_id"],
+                title=item["title"],
+                day=item["day"],
+                period=item["period"],
+                start_time=item["start_time"],
+                location=item["location"],
+                notes=item["notes"],
+            )
+
+            ensure_unique(conn, candidate, item_id)
+
+        conn.execute(
+            "UPDATE agenda SET status = ? WHERE id = ?",
+            (target, item_id),
+        )
+
+        if request.action == "confirm":
+            reject_alternatives(conn, item)
+
+        return agenda_row(conn, item_id)

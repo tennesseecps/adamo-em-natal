@@ -1164,3 +1164,48 @@ Pending:
 - Alternative proposal handling.
 - E07.4: reservations, costs and observations.
 - Photos remain suspended.
+
+## E07.3 - Administracao da agenda
+
+Status: CONCLUIDA.
+Encerramento tecnico: 2026-12-21 11:49:48
+Tempo acumulado da etapa: 00:10:45
+
+### Backend
+
+- POST /agenda/admin: criacao diretamente confirmada.
+- PATCH /agenda/admin/{id}: edicao e remanejamento.
+- POST /agenda/admin/{id}/action: transicoes administrativas.
+- Todos os endpoints protegidos por require_admin.
+- Confirmacao de proposta descarta alternativas pendentes.
+- Recusa, cancelamento, desconfirmacao, reabertura e restauracao.
+- Restauracao de canceladas preserva agendamento incompleto.
+- Propostas pendentes exigem data e periodo.
+
+### Frontend
+
+- Controles administrativos integrados na agenda.
+- Formulario existente reutilizado para edicao administrativa.
+- Criacao diretamente confirmada com agendamento opcional.
+- Secao recolhivel de recusadas e canceladas.
+- Controles administrativos ocultos para participantes.
+
+### Validacao
+
+- Testes funcionais isolados: 8/8.
+- Aceitacao funcional e visual: 9/9.
+- Lint e build aprovados.
+- API local e publica operacionais.
+- Endpoints administrativos sem autenticacao: HTTP 401.
+- Oito atividades confirmadas preservadas.
+- Registros ficticios removidos.
+- Integridade SQLite e foreign keys aprovadas.
+- Cloudflare Tunnel e volume persistente preservados.
+
+### Estado funcional
+
+Agenda colaborativa e administracao implementadas.
+Frontend preparado para publicacao via GitHub Pages.
+Confirmar propagacao do deploy antes de encerrar a publicacao.
+
+Proxima etapa: definir com o usuario as prioridades restantes.
