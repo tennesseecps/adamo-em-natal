@@ -9,6 +9,8 @@ services:
     environment:
       DB_PATH: /data/adamo.sqlite3
       CORS_ORIGIN: https://tennesseecps.github.io
+      GROUP_ACCESS_CODE: ${GROUP_ACCESS_CODE:?Required}
+      ADMIN_ACCESS_CODE: ${ADMIN_ACCESS_CODE:?Required}
     volumes:
       - adamo_data:/data
     networks:

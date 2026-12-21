@@ -238,12 +238,12 @@ Incorporar os cuidados ao desenvolvimento.
 - [x] SQLite e persistencia.
 - [x] Docker Compose.
 - [x] Cloudflare Named Tunnel.
-- [ ] Autenticacao simples.
-- [ ] Integracao frontend/backend: implementada; verificacao em producao pendente.
+- [x] Autenticacao simples.
+- [x] Integracao frontend/backend.
 
 ### E06 - Colaboracao
 
-- [ ] Identificacao dos participantes.
+- [ ] Identificacao dos participantes: implementada; validacao visual pendente.
 - [ ] Votos e preferencias.
 - [ ] Favoritos.
 - [ ] Comentarios por experiencia.
@@ -679,18 +679,16 @@ a colaboracao ou a agenda.
 Cobertura fotografica vigente: 14/182 atividades.
 Cobertura textual vigente: 182/182 atividades.
 
-A sincronizacao do commit fotografico com GitHub
-foi confirmada. A publicacao dessa versao no Pages
-ainda requer verificacao funcional.
+A sincronizacao e a publicacao do commit fotografico
+foram confirmadas e verificadas pelo usuario.
 
 ### E05.1 - Backend operacional
 
 Data: 2026-12-21.
 
-Status: IMPLEMENTADO.
-Backend publicado e validado.
-Frontend integrado, lint e build aprovados.
-Verificacao funcional no Pages pendente.
+Status: CONCLUIDO E APROVADO.
+Backend e frontend publicados e validados.
+Catalogo, fotografias e conectividade aprovados pelo usuario.
 
 - FastAPI 0.168.3 e Uvicorn 0.58.0.
 - Python 3.12 e SQLite nativo, sem ORM.
@@ -738,7 +736,7 @@ Frontend:
 - Health check independente do catalogo.
 - Indicador de conectividade no rodape.
 - Catalogo nao depende da resposta da API.
-- Validacao funcional em navegador ainda pendente.
+- Validacao funcional em navegador aprovada.
 
 Modelo colaborativo aprovado:
 - Semicolaborativo.
@@ -746,29 +744,93 @@ Modelo colaborativo aprovado:
   propoem atividades para a agenda.
 - Administrador confirma e gerencia a agenda.
 - Identificacao simples e persistente no navegador.
-- Mecanismo de sessao e autenticacao a definir
-  na E05.2, sem OAuth ou cadastro complexo.
+- Mecanismo de sessao implementado na E05.2.
 
 Tempos registrados:
 - E05.1A: 3min57s; estimativa 15-20min.
 - E05.1B: 2min03s; estimativa 20-30min.
 - E05.1C: 4min16s; estimativa 15-30min.
-- E05.1D: em andamento.
+- E05.1D: 4min04s; estimativa 15-20min.
+- Tempo acumulado: 14min20s.
+- Tempo decorrido: 19min10s.
 - Estimativa total original: 65-100min.
+
+### E05.2 - Identificacao e autenticacao
+
+Data: 2026-12-21.
+
+Status: IMPLEMENTADO.
+Backend validado localmente e externamente.
+Frontend com lint e build aprovados.
+Publicacao e verificacao visual em andamento.
+
+Modelo aprovado: opcao B.
+- Catalogo permanece publico.
+- Codigo compartilhado para participantes.
+- Codigo exclusivo para administrador.
+- Selecao do nome apos validacao do codigo.
+- Um administrador e tres participantes ativos.
+- Administrador tambem participa da colaboracao.
+- Nomes e codigos mantidos fora do Git.
+- Codigos configurados em backend/.env.
+- Sessao individual de 90 dias.
+- Token aleatorio, hash SHA-256 no SQLite.
+- Authorization Bearer nas requisicoes.
+- Revogacao de sessao no logout.
+- Sem OAuth, JWT ou cadastro individual.
+
+Backend:
+- Modulo backend/app/auth.py.
+- POST /auth/participants.
+- POST /auth/login.
+- GET /auth/me.
+- POST /auth/logout.
+- Dependencias current_user e require_admin.
+- Rate limit global: 10 falhas em 60 segundos.
+- Bloqueio temporario HTTP 429.
+- Limitador em memoria, reiniciado com o container.
+- 18 verificacoes de autenticacao aprovadas.
+- Rate limit validado diretamente.
+- Health publico aprovado apos rebuild.
+- HTTP 403 inicial superado com ajuste dos
+  cabecalhos do cliente de teste.
+- Nenhuma alteracao nas regras do Cloudflare.
+
+Frontend:
+- Cliente lib/auth.ts.
+- Contexto reutilizavel lib/authContext.ts.
+- AuthProvider, IdentityDialog e IdentityControl.
+- Sessao persistida em localStorage.
+- Restauracao da identidade ao recarregar.
+- Selecao, troca de participante e logout.
+- Interface integrada ao cabecalho.
+- Lint: zero erros e avisos.
+- Build aprovado.
+
+Limitacoes:
+- Codigo compartilhado permite identificacao
+  como outro participante do grupo.
+- Rate limit global pode bloquear temporariamente
+  usuarios legitimos.
+- Sessao local pode permanecer durante falha de rede;
+  autorizacao efetiva depende sempre do backend.
+- Logout sem conectividade limpa a sessao local,
+  mas pode nao revogar imediatamente o token remoto.
+- Backup SQLite permanece pendente.
+
+Tempos:
+- E05.2A: 46s; estimativa 5-10min.
+- E05.2B: 7min02s; estimativa 10-15min.
+- E05.2C: 1min22s; estimativa 10-15min.
+- E05.2D: em andamento; estimativa 5-10min.
+- Estimativa total: 30-50min.
 
 ## 11. Proximo passo
 
-1. Confirmar deploy do frontend e verificar em
-   navegador o indicador de conectividade,
-   o catalogo e as fotografias existentes.
-
-2. E05.2 - Identificacao e autenticacao simples.
-   Definir participantes, sessao persistente,
-   identificacao inicial e permissao administrativa.
-
-3. E06.1 - Votos, favoritos e comentarios.
-4. E06.2 - Ranking coletivo.
-5. E07 - Agenda semicolaborativa, atividades
+1. Confirmar deploy e validar identificacao no navegador.
+2. E06.1 - Votos, favoritos e comentarios.
+3. E06.2 - Ranking coletivo.
+4. E07 - Agenda semicolaborativa, atividades
    previamente decididas, reservas e custos.
 
 Prioridade: disponibilizar votacao rapidamente.

@@ -384,3 +384,35 @@ Data: 2026-12-21.
 - Catalogo e fotografias preservados.
 - Verificacao funcional do Pages pendente.
 - Proximo desenvolvimento: E05.2.
+
+
+## E05.1 - Confirmacao final
+
+Data: 2026-12-21.
+
+- Commit 562a3bd publicado.
+- Workflow Pages 50809473459 concluido com sucesso.
+- Catalogo, fotografias e conectividade aprovados.
+- E05.1 concluida.
+- Tempo acumulado: 14min20s.
+- Tempo decorrido: 19min10s.
+- Estimativa original: 65-100min.
+
+## E05.2 - Identificacao e autenticacao
+
+Data: 2026-12-21.
+
+- Opcao B aprovada: codigo compartilhado e codigo admin.
+- Quatro participantes cadastrados no SQLite privado.
+- Autenticacao e sessoes de 90 dias implementadas.
+- Tokens armazenados como hash no banco.
+- Codigos mantidos em arquivo .env ignorado pelo Git.
+- Login, identidade, logout e permissoes validados.
+- 18 verificacoes locais e externas aprovadas.
+- HTTP 403 externo superado ajustando cliente de teste.
+- Rate limit global implementado e validado.
+- Frontend integrado com contexto React reutilizavel.
+- Identificacao persistente via localStorage.
+- Lint e build aprovados.
+- Publicacao e verificacao visual em andamento.
+- Proxima entrega: E06.1.

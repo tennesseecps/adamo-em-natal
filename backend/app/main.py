@@ -1,3 +1,4 @@
+from app.auth import router as auth_router
 import os
 from contextlib import asynccontextmanager
 from fastapi import FastAPI, HTTPException
@@ -49,3 +50,5 @@ def health():
         "version": "0.1.0",
         "database": "ok",
     }
+
+app.include_router(auth_router)

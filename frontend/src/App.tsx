@@ -1,3 +1,5 @@
+import { AuthProvider } from './components/AuthProvider'
+import { IdentityControl } from './components/IdentityControl'
 import { useEffect, useState } from 'react'
 import type { Catalog } from './lib/catalog'
 import { loadCatalog } from './lib/catalog'
@@ -24,7 +26,7 @@ const placeholders = {
   },
 }
 
-export default function App() {
+function AppContent() {
   const [route, setRoute] = useState(readRoute)
   const [catalog, setCatalog] = useState<Catalog | null>(null)
   const [error, setError] = useState('')
@@ -89,7 +91,7 @@ export default function App() {
   return (
     <div className="min-h-screen">
       <header className="border-b border-black/5 bg-ivory">
-        <div className="app-shell flex min-h-20 items-center justify-between gap-4 py-3">
+        <div className="app-shell flex min-h-20 items-center justify-between gap-2 py-3 md:flex-wrap md:gap-4">
           <a href={routeHref('inicio')} className="shrink-0">
             <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-muted">
               Nosso guia de viagem
@@ -99,6 +101,7 @@ export default function App() {
             </p>
           </a>
           <Navigation active={route.page} />
+          <IdentityControl />
         </div>
       </header>
 
@@ -160,5 +163,13 @@ export default function App() {
         </p>
       </footer>
     </div>
+  )
+}
+
+export default function App() {
+  return (
+    <AuthProvider>
+      <AppContent />
+    </AuthProvider>
   )
 }
