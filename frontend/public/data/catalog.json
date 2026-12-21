@@ -3807,8 +3807,8 @@
                            "name":  "Beco da Lama",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Espaço tradicional de convivência, boemia e manifestações artísticas no centro de Natal. Os bares, intervenções de arte urbana e referências à memória de Câmara Cascudo permitem conhecer uma dimensão cotidiana da cultura potiguar, para além dos monumentos históricos.",
+                           "location":  "Cidade Alta, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -3824,15 +3824,54 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Arte urbana",
+                                                                "Cultura popular",
+                                                                "Boemia"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Combine com caminhada pela Cidade Alta",
+                                                                   "Confirme a programação musical do dia"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Visite Natal - Roteiro Centro Histórico",
+                                                                    "url":  "https://visit.natal.br/roteiros/roteiro-centro-historico",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Cultura",
+                                                                    "url":  "https://visit.natal.br/conheca/cultura",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Zona Leste",
+                                                                    "url":  "https://www.visit.natal.br/regioes/zona-leste",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recSWNydjSijPJIxs",
                            "name":  "Centro de Turismo de Natal",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Equipamento turístico instalado em uma construção histórica do século XIX que teve diferentes funções institucionais, inclusive a de cadeia pública. Atualmente é apresentado pelo município como espaço de comercialização de artesanato e valorização da cultura regional.",
+                           "location":  "Rua Aderbal de Figueiredo, 980, Petrópolis, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -3848,15 +3887,46 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Arquitetura histórica",
+                                                                "Artesanato",
+                                                                "Cultura potiguar"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme os horários das lojas e atividades culturais",
+                                                                   "Reserve tempo para observar o edifício"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Visite Natal - Cultura",
+                                                                    "url":  "https://visit.natal.br/conheca/cultura",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Zona Leste",
+                                                                    "url":  "https://www.visit.natal.br/regioes/zona-leste",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec669HILWXf99Cf5",
                            "name":  "Complexo Cultural Rampa",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Espaço cultural associado à memória da aviação em Natal e à realização de exposições. Durante o período da viagem está anunciada a mostra Gestos Populares, dedicada à produção artística popular potiguar, com obras de artistas identificados pelo projeto Mapeamento da Arte Popular Potiguar.",
+                           "location":  "Rua Coronel Flamínio, 1, Santos Reis, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -3872,15 +3942,49 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Memória da aviação",
+                                                                "Arte popular",
+                                                                "Exposição temporária"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "A mostra anunciada tem entrada gratuita",
+                                                                   "Confirme alterações de funcionamento nos feriados"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Visite Natal - Zona Leste",
+                                                                    "url":  "https://www.visit.natal.br/regioes/zona-leste",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Organização MAPP - Exposição Gestos Populares",
+                                                                    "url":  "https://www.sympla.com.br/evento/lgc/3657841",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "Gestos Populares: 27/11/2026 a 24/01/2027, de terça a domingo, das 9h às 17h, conforme anúncio da organização."
+                                         }
                        },
                        {
                            "id":  "recYZJhzWS06Q0AWa",
                            "name":  "Forte dos Reis Magos",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Fortificação colonial cuja construção remonta a 1598, anterior à fundação de Natal. Sua implantação na entrada do Potengi evidencia a importância estratégica da defesa marítima. Tombado pelo Iphan em 1949, constitui um dos principais monumentos históricos do estado.",
+                           "location":  "Praia do Forte, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -3896,15 +4000,62 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Arquitetura militar",
+                                                                "Período colonial",
+                                                                "Patrimônio nacional"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme horários e condições de acesso",
+                                                                   "Consulte a Fundação José Augusto sobre ingressos e gratuidades"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Iphan - Superintendência no RN",
+                                                                    "url":  "https://www.gov.br/iphan/pt-br/superintendencias/rio-grande-do-norte",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Cultura",
+                                                                    "url":  "https://visit.natal.br/conheca/cultura",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Fundação José Augusto - Perguntas frequentes",
+                                                                    "url":  "https://www.cultura.rn.gov.br/postagem/perguntas-frequentes/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Fundação José Augusto - Contatos dos equipamentos",
+                                                                    "url":  "https://www.cultura.rn.gov.br/postagem/contatos/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rectDJyNY6YtpIJk7",
                            "name":  "Igreja do Galo",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Igreja de Santo Antônio, exemplar da arquitetura religiosa barroca de Natal. A conclusão da construção é geralmente situada em 1766. O apelido deriva do galo presente no alto do edifício, que também está associado ao Museu de Arte Sacra.",
+                           "location":  "Rua Santo Antônio, 698, Cidade Alta, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -3920,15 +4071,64 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Arquitetura barroca",
+                                                                "Arte sacra",
+                                                                "Século XVIII"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme separadamente o acesso ao templo e ao museu",
+                                                                   "Respeite celebrações religiosas"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Inventário patrimonial - Igreja de Santo Antônio",
+                                                                    "url":  "https://www.ipatrimonio.org/?p=118024",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Roteiro Centro Histórico",
+                                                                    "url":  "https://visit.natal.br/roteiros/roteiro-centro-historico",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Mapa histórico e turístico",
+                                                                    "url":  "https://www.prefeitura.natal.br/storage/app/media/sempla/MAPA_2014_VERSO.pdf#page=1",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Fundação José Augusto - Contatos dos equipamentos",
+                                                                    "url":  "https://www.cultura.rn.gov.br/postagem/contatos/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec4XREyvjYcxCO6p",
                            "name":  "Instituto Histórico e Geográfico do RN",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Instituição fundada em 1902, dedicada à preservação e ao estudo da memória histórica e geográfica potiguar. Seu patrimônio documental e bibliográfico oferece uma perspectiva sobre a formação intelectual e política do estado.",
+                           "location":  "Rua da Conceição, 622, Cidade Alta, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -3944,15 +4144,55 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Memória documental",
+                                                                "História potiguar",
+                                                                "Patrimônio intelectual"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme se há visitação turística ou acesso mediante agendamento",
+                                                                   "A existência do acervo não garante acesso irrestrito"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Mapa histórico e turístico",
+                                                                    "url":  "https://www.prefeitura.natal.br/storage/app/media/sempla/MAPA_2014_VERSO.pdf#page=1",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Cultura",
+                                                                    "url":  "https://visit.natal.br/conheca/cultura",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Roteiro Cascudiano",
+                                                                    "url":  "https://www.visit.natal.br/roteiros/roteiro-cascudiano",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recwhpJlQn0SnZ1of",
                            "name":  "Ludovicus – Instituto Câmara Cascudo",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Casa em que Luís da Câmara Cascudo viveu durante aproximadamente quatro décadas. Preserva livros, documentos, objetos pessoais, mobiliário e coleções artísticas que permitem compreender a trajetória do pesquisador da cultura brasileira. A residência foi restaurada e aberta ao público em 2010.",
+                           "location":  "Avenida Câmara Cascudo, 377, Cidade Alta, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -3968,15 +4208,60 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Casa biográfica",
+                                                                "Biblioteca",
+                                                                "Memória intelectual"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme a necessidade de agendamento para sua modalidade de visita",
+                                                                   "As fontes consultadas divergem sobre o preço do ingresso"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Ludovicus - O Instituto",
+                                                                    "url":  "https://www.cascudo.org.br/o-instituto/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Ludovicus - Casa Biográfica",
+                                                                    "url":  "https://www.cascudo.org.br/casa-biografica/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Ibram - Ludovicus",
+                                                                    "url":  "https://visite.museus.gov.br/instituicoes/ludovicus-instituto-camara-cascudo/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "Segunda a sexta, das 9h às 17h, conforme o instituto. Horários festivos a confirmar."
+                                         }
                        },
                        {
                            "id":  "reco3dMOkggsiPgCm",
                            "name":  "Museu Café Filho",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Museu associado à memória de João Café Filho, presidente da República entre 1954 e 1955. Ocupa um sobrado histórico conhecido como Véu da Noiva, importante exemplar da arquitetura residencial antiga de Natal.",
+                           "location":  "Rua da Conceição, Cidade Alta, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -3992,15 +4277,47 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "História republicana",
+                                                                "Arquitetura residencial",
+                                                                "Memória política"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "A abertura atual do museu não foi confirmada",
+                                                                   "Considere observar o edifício externamente se estiver fechado"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Visite Natal - Cultura",
+                                                                    "url":  "https://visit.natal.br/conheca/cultura",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Mapa histórico e turístico",
+                                                                    "url":  "https://www.prefeitura.natal.br/storage/app/media/sempla/MAPA_2014_VERSO.pdf#page=1",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recFYrkDPbYzjIF18",
                            "name":  "Museu Câmara Cascudo da UFRN",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Museu universitário dedicado à produção e à divulgação de conhecimentos sobre diferentes dimensões da história humana e natural. Neste registro, o enfoque está nas exposições, objetos culturais e experiências educativas que permitem compreender relações entre sociedade, memória e patrimônio.",
+                           "location":  "Avenida Hermes da Fonseca, 1398, Tirol, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4016,15 +4333,50 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Patrimônio cultural",
+                                                                "Educação museal",
+                                                                "Acervo universitário"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Visitas individuais dispensam agendamento",
+                                                                   "Consulte as exposições em cartaz e o calendário de recesso"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "UFRN - Museu Câmara Cascudo",
+                                                                    "url":  "https://www.mcc.ufrn.br/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "UFRN - Informações de visitação do MCC",
+                                                                    "url":  "https://www.mcc.ufrn.br/visita",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "editorial.openingHours",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "Terça a sexta, exceto feriados, das 8h30 às 12h e das 13h às 16h30. Entrada até 30 minutos antes do fechamento."
+                                         }
                        },
                        {
                            "id":  "recVDMJoA1rT1q5dx",
                            "name":  "Museu de Cultura Popular Djalma Maranhão",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Equipamento municipal instalado no edifício da antiga rodoviária de Natal. Seu acervo reúne trabalhos de artistas populares e materiais relacionados às manifestações culturais do Rio Grande do Norte, constituindo uma referência para conhecer a produção artística regional.",
+                           "location":  "Largo Dom Bosco, Praça Augusto Severo, Ribeira, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4040,15 +4392,47 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Arte popular",
+                                                                "Memória regional",
+                                                                "Ribeira"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme abertura e necessidade de agendamento",
+                                                                   "A descrição institucional do acervo não comprova disponibilidade atual"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Equipamentos culturais",
+                                                                    "url":  "https://natal.rn.gov.br/secult/equipamentos",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Cultura",
+                                                                    "url":  "https://visit.natal.br/conheca/cultura",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recdMj1X3jeLNSvU5",
                            "name":  "Pinacoteca Potiguar",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Espaço estadual de artes visuais instalado no histórico Palácio Potengi. Recebe exposições e eventos que aproximam o público da produção artística potiguar. A Fundação José Augusto registrou diversas atividades no local durante 2026.",
+                           "location":  "Palácio Potengi, Praça Sete de Setembro, Cidade Alta, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4064,15 +4448,56 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Artes visuais",
+                                                                "Palácio histórico",
+                                                                "Artistas potiguares"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte as exposições em cartaz durante a viagem",
+                                                                   "Não presuma que horários de exposições anteriores continuem vigentes"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Fundação José Augusto - Exposição na Pinacoteca em 2026",
+                                                                    "url":  "https://www.cultura.rn.gov.br/materia/artista-janderson-azevedo-apresenta-na-pinacoteca-a-sua-primeira-exposicao-individual/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Fundação José Augusto - Festival na Pinacoteca em novembro de 2026",
+                                                                    "url":  "https://www.cultura.rn.gov.br/materia/manifesta-festival-ocupa-a-pinacoteca-potiguar-neste-sabado-14-com-programacao-gratuita-e-artistas-potiguares/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Governo do RN - Turismo",
+                                                                    "url":  "https://www.rn.gov.br/postagem/turismo/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recAZUzRdRHylaU6G",
                            "name":  "Roteiro A — História militar",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Sugestão de programação que relaciona a defesa colonial do litoral à história militar e aeronáutica do século XX. O Forte dos Reis Magos pode ser combinado com o Complexo Cultural Rampa ou com o Centro Cultural Trampolim da Vitória, em Parnamirim.",
+                           "location":  "Natal e Parnamirim, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4088,15 +4513,56 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Defesa colonial",
+                                                                "Memória militar",
+                                                                "Aviação"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral, não pacote confirmado",
+                                                                   "Verifique o funcionamento de cada equipamento"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Iphan - Superintendência no RN",
+                                                                    "url":  "https://www.gov.br/iphan/pt-br/superintendencias/rio-grande-do-norte",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Organização MAPP - Exposição Gestos Populares",
+                                                                    "url":  "https://www.sympla.com.br/evento/lgc/3657841",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Ibram - Centro Cultural Trampolim da Vitória",
+                                                                    "url":  "https://cadastro.museus.gov.br/museus/centro-cultural-trampolim-da-vitoria-cctv/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recatH21k4NrQ79YA",
                            "name":  "Roteiro B — Natal colonial",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de caminhada pelos espaços associados à formação histórica de Natal. Pode incluir a Praça André de Albuquerque, igrejas antigas e edifícios preservados da Cidade Alta, permitindo observar diferentes momentos da arquitetura colonial e das transformações urbanas posteriores.",
+                           "location":  "Cidade Alta, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4112,15 +4578,56 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Centro histórico",
+                                                                "Arquitetura religiosa",
+                                                                "Memória urbana"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Confirme o acesso aos interiores",
+                                                                   "Considere o calor e as condições de caminhada"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Iphan - Patrimônio material do RN",
+                                                                    "url":  "https://www.gov.br/iphan/pt-br/superintendencias/rio-grande-do-norte/patrimonio-material",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Roteiro Centro Histórico",
+                                                                    "url":  "https://visit.natal.br/roteiros/roteiro-centro-historico",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Inventário patrimonial - Igreja de Santo Antônio",
+                                                                    "url":  "https://www.ipatrimonio.org/?p=118024",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recTx1CYcYsenBGiH",
                            "name":  "Roteiro C — Cultura potiguar",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de combinar a memória intelectual de Câmara Cascudo com experiências de arte popular e artesanato. O Ludovicus, o Beco da Lama, o Museu Djalma Maranhão e o Centro de Turismo são possíveis componentes, conforme o funcionamento de cada espaço.",
+                           "location":  "Cidade Alta, Ribeira e Petrópolis, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4136,15 +4643,66 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Cultura popular",
+                                                                "Câmara Cascudo",
+                                                                "Artesanato"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Escolha os espaços efetivamente abertos",
+                                                                   "Confirme horários e ingressos"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Visite Natal - Cultura",
+                                                                    "url":  "https://visit.natal.br/conheca/cultura",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Ludovicus - O Instituto",
+                                                                    "url":  "https://www.cascudo.org.br/o-instituto/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura de Natal - Equipamentos culturais",
+                                                                    "url":  "https://natal.rn.gov.br/secult/equipamentos",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Roteiro Cascudiano",
+                                                                    "url":  "https://www.visit.natal.br/roteiros/roteiro-cascudiano",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recXeiVwQzftIMLSF",
                            "name":  "Roteiro D — Ribeira histórica",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Sugestão de percurso pelo bairro associado à história portuária, comercial e cultural de Natal. A Praça Augusto Severo, o Teatro Alberto Maranhão e os edifícios históricos da região permitem observar a trajetória de transformação urbana. A praça recebeu obras de requalificação entregues em fevereiro de 2026.",
+                           "location":  "Ribeira, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4160,15 +4718,55 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Arquitetura urbana",
+                                                                "Teatro",
+                                                                "Patrimônio histórico"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Confirme visitação interna dos edifícios",
+                                                                   "Priorize horários diurnos"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Iphan - Patrimônio material do RN",
+                                                                    "url":  "https://www.gov.br/iphan/pt-br/superintendencias/rio-grande-do-norte/patrimonio-material",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Iphan - Requalificação da Praça Augusto Severo em 2026",
+                                                                    "url":  "https://www.gov.br/iphan/pt-br/assuntos/noticias/iphan-entrega-requalificacao-da-praca-augusto-severo-em-natal-rn",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Visite Natal - Cultura",
+                                                                    "url":  "https://visit.natal.br/conheca/cultura",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "reczzp6KTsZSupELB",
                            "name":  "Roteiro E — Ciência e história natural",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de programação centrada no Museu Câmara Cascudo e no Museu de Ciências Morfológicas da UFRN. A combinação permite explorar relações entre história natural, conhecimento científico, anatomia e educação museal, respeitando as condições de acesso de cada instituição.",
+                           "location":  "Tirol e Lagoa Nova, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4184,15 +4782,60 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "História natural",
+                                                                "Ciências biológicas",
+                                                                "Museus universitários"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Confirme o calendário acadêmico e o recesso",
+                                                                   "Organize o deslocamento entre os museus"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "UFRN - Museu Câmara Cascudo",
+                                                                    "url":  "https://www.mcc.ufrn.br/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "UFRN - Parque do Museu Câmara Cascudo",
+                                                                    "url":  "https://mcc.ufrn.br/parque",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Ibram - Museu de Ciências Morfológicas da UFRN",
+                                                                    "url":  "https://visite.museus.gov.br/instituicoes/museu-de-ciencias-morfologicas-professor-hiram-diogo-fernandes-ufrn-universidade-federal-do-rio-grande-do-norte-3/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "reclqsy911v9KBvcA",
                            "name":  "Teatro Alberto Maranhão",
                            "category":  "Histórico e cultural",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Teatro histórico inaugurado em 1904, integrante da paisagem cultural da Ribeira. Sua arquitetura e sua trajetória como espaço de apresentações artísticas constituem referências da vida cultural de Natal. Pode ser apreciado como monumento ou visitado durante espetáculos anunciados.",
+                           "location":  "Praça Augusto Severo, Ribeira, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -4208,7 +4851,46 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Arquitetura teatral",
+                                                                "Artes cênicas",
+                                                                "Ribeira"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte a programação oficial",
+                                                                   "Não há confirmação de visita guiada ou espetáculo para as datas da viagem"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Visite Natal - Cultura",
+                                                                    "url":  "https://visit.natal.br/conheca/cultura",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Iphan - Requalificação da Praça Augusto Severo em 2026",
+                                                                    "url":  "https://www.gov.br/iphan/pt-br/assuntos/noticias/iphan-entrega-requalificacao-da-praca-augusto-severo-em-natal-rn",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Fundação José Augusto - Contatos dos equipamentos",
+                                                                    "url":  "https://www.cultura.rn.gov.br/postagem/contatos/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recI0zG8fqBflRlDx",
@@ -6066,8 +6748,8 @@
                            "name":  "Cajueiro de Pirangi",
                            "category":  "Turismo científico",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Monumento natural protegido que permite observar o desenvolvimento de uma árvore de copa excepcionalmente extensa. A visita oferece oportunidade de discutir crescimento vegetal, ocupação do espaço pelas plantas e conservação ambiental em área turística.",
+                           "location":  "Pirangi do Norte, Parnamirim, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -6083,15 +6765,47 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Botânica",
+                                                                "Monumento natural",
+                                                                "Educação ambiental"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme os horários especiais diretamente com o Idema",
+                                                                   "Respeite as áreas de circulação e proteção da árvore"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Idema - Funcionamento das unidades de conservação em outubro de 2026",
+                                                                    "url":  "https://www.idema.rn.gov.br/materia/idema-divulga-funcionamento-das-unidades-de-conservacao-durante-o-feriado/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "location",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Governo do RN - Turismo",
+                                                                    "url":  "https://www.rn.gov.br/postagem/turismo/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recfMFY0OiSywVD7w",
                            "name":  "Centro de Cultura Espacial da Barreira do Inferno",
                            "category":  "Turismo científico",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Centro de Cultura Espacial e Informações Turísticas ligado ao Centro de Lançamento da Barreira do Inferno. Preserva a memória das atividades espaciais brasileiras por meio de objetos, veículos aeroespaciais e materiais históricos. É distinto das áreas operacionais militares da base.",
+                           "location":  "Rodovia RN-063, Rota do Sol, Parnamirim, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -6107,15 +6821,58 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "História espacial",
+                                                                "Foguetes",
+                                                                "Tecnologia aeroespacial"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme abertura do espaço expositivo",
+                                                                   "Não presuma acesso à base militar",
+                                                                   "Atividades do CVT possuem procedimento próprio de agendamento"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "FAB - Carta de Serviços do Centro de Lançamento da Barreira do Inferno",
+                                                                    "url":  "https://www2.fab.mil.br/clbi/index.php/carta-de-servico-ao-cidadao?download=10%3Acarta-de-servico-ao-cidadao#page=4",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Agência Espacial Brasileira - Agendamento de atividades educacionais",
+                                                                    "url":  "https://www.gov.br/pt-br/servicos/agendar-atividades-educacionais-ou-de-divulgacao-cientifica-no-centro-vocacional-tecnologico-espacial-parnamirim",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura de Parnamirim - História da Barreira do Inferno",
+                                                                    "url":  "https://antigo.parnamirim.rn.gov.br/newsItem.jsp?p=14143",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "rec8czNuZmqtXXZg8",
                            "name":  "Museu Câmara Cascudo",
                            "category":  "Turismo científico",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Museu universitário que oferece oportunidades de aprendizagem sobre o mundo natural e as relações entre seres humanos e ambiente. Neste registro, o enfoque está na divulgação científica e nas experiências educativas associadas às exposições e à área verde do museu.",
+                           "location":  "Avenida Hermes da Fonseca, 1398, Tirol, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -6131,15 +6888,59 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "História natural",
+                                                                "Divulgação científica",
+                                                                "Educação ambiental"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme as exposições disponíveis",
+                                                                   "Aproveite a proximidade do Parque das Ciências"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "UFRN - Museu Câmara Cascudo",
+                                                                    "url":  "https://www.mcc.ufrn.br/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "UFRN - Informações de visitação do MCC",
+                                                                    "url":  "https://www.mcc.ufrn.br/visita",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "editorial.openingHours",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "UFRN - Parque do Museu Câmara Cascudo",
+                                                                    "url":  "https://mcc.ufrn.br/parque",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "Terça a sexta, exceto feriados, das 8h30 às 12h e das 13h às 16h30. Entrada até 30 minutos antes do fechamento."
+                                         }
                        },
                        {
                            "id":  "recqBsAziljusV9Dp",
                            "name":  "Museu de Ciências Morfológicas da UFRN",
                            "category":  "Turismo científico",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Museu universitário com coleções relacionadas à anatomia humana, à anatomia comparada e à diversidade biológica. O acervo permite compreender estruturas dos organismos e aspectos da investigação científica em biologia e saúde.",
+                           "location":  "Centro de Biociências, Campus Central da UFRN, Lagoa Nova, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -6155,15 +6956,41 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Anatomia",
+                                                                "Biodiversidade",
+                                                                "Coleções científicas"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Confirme funcionamento durante o recesso universitário",
+                                                                   "Algumas peças anatômicas podem ser sensíveis para determinados visitantes"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Ibram - Museu de Ciências Morfológicas da UFRN",
+                                                                    "url":  "https://visite.museus.gov.br/instituicoes/museu-de-ciencias-morfologicas-professor-hiram-diogo-fernandes-ufrn-universidade-federal-do-rio-grande-do-norte-3/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ],
+                                             "openingHours":  "Cadastro do Ibram informa segunda a sexta, das 8h às 12h e das 13h às 17h. Funcionamento festivo não confirmado."
+                                         }
                        },
                        {
                            "id":  "rec0J7QoROMKyFG3v",
                            "name":  "Parque das Ciências da UFRN",
                            "category":  "Turismo científico",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Projeto de extensão universitária voltado à divulgação das ciências naturais por meio de experiências educativas e atividades interativas. Está situado no Museu Câmara Cascudo, cuja área verde também abriga iniciativas de educação ambiental e um jardim sensorial.",
+                           "location":  "Área do Museu Câmara Cascudo, Tirol, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -6179,15 +7006,56 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Ciências naturais",
+                                                                "Educação interativa",
+                                                                "Jardim sensorial"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Não confunda com o Parque das Dunas",
+                                                                   "Confirme disponibilidade das atividades e necessidade de mediação"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "UFRN - Parque do Museu Câmara Cascudo",
+                                                                    "url":  "https://mcc.ufrn.br/parque",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "UFRN - Projeto de extensão Parque das Ciências",
+                                                                    "url":  "https://sigaa.ufrn.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91831704",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Repositório UFRN - Jardim Sensorial",
+                                                                    "url":  "https://repositorio.ufrn.br/bitstream/123456789/55418/1/SequenciaDidaticaDesvendando_Andrade_2023.pdf#page=7",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recUuaaHCkiVQKQId",
                            "name":  "Planetário de Parnamirim",
                            "category":  "Turismo científico",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Espaço municipal de divulgação da astronomia que promove sessões educativas sobre o universo e o sistema solar. Atende grupos escolares mediante agendamento e realiza sessões abertas ao público em datas específicas. A programação pública divulgada em dezembro de 2026 não confirma sessões durante a viagem.",
+                           "location":  "Bosque Aluízio Alves, Cohabinal, Parnamirim, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -6203,15 +7071,49 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Astronomia",
+                                                                "Sistema solar",
+                                                                "Educação científica"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Consulte a Secretaria Municipal de Cultura",
+                                                                   "Não presuma funcionamento diário ou entrada sem agendamento"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "Elias Jornalista - Informações da Prefeitura sobre o Planetário em dezembro de 2026",
+                                                                    "url":  "https://eliasjornalista.com/prefeitura-recebe-estudantes-no-planetario-municipal-para-uma-viagem-pelo-universo/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Blog do GM - Visitação educativa do Planetário",
+                                                                    "url":  "https://www.blogdogm.com.br/prefeitura-de-parnamirim-oferece-experiencia-educativa-no-planetario/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "receBIpSFkLPE0FX4",
                            "name":  "Roteiro aeroespacial",
                            "category":  "Turismo científico",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de programação dedicada à história e à tecnologia aeroespacial. Pode combinar o Centro de Cultura Espacial da Barreira do Inferno com o Planetário de Parnamirim ou o Centro Cultural Trampolim da Vitória, conforme a disponibilidade de visitação.",
+                           "location":  "Parnamirim, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -6227,15 +7129,67 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Tecnologia espacial",
+                                                                "Astronomia",
+                                                                "Memória aeronáutica"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Confirme separadamente as sessões e os espaços abertos",
+                                                                   "Não inclui acesso militar automático"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "FAB - Carta de Serviços do Centro de Lançamento da Barreira do Inferno",
+                                                                    "url":  "https://www2.fab.mil.br/clbi/index.php/carta-de-servico-ao-cidadao?download=10%3Acarta-de-servico-ao-cidadao#page=4",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Agência Espacial Brasileira - Agendamento de atividades educacionais",
+                                                                    "url":  "https://www.gov.br/pt-br/servicos/agendar-atividades-educacionais-ou-de-divulgacao-cientifica-no-centro-vocacional-tecnologico-espacial-parnamirim",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Elias Jornalista - Informações da Prefeitura sobre o Planetário em dezembro de 2026",
+                                                                    "url":  "https://eliasjornalista.com/prefeitura-recebe-estudantes-no-planetario-municipal-para-uma-viagem-pelo-universo/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Ibram - Centro Cultural Trampolim da Vitória",
+                                                                    "url":  "https://cadastro.museus.gov.br/museus/centro-cultural-trampolim-da-vitoria-cctv/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recmnlc73tonQd2KY",
                            "name":  "Roteiro ciência e litoral",
                            "category":  "Turismo científico",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Sugestão de combinar uma experiência de divulgação da tecnologia espacial com a observação do patrimônio natural de Pirangi. O Centro de Cultura Espacial e o Cajueiro permitem relacionar conhecimento tecnológico, botânica e conservação em um percurso pelo litoral sul.",
+                           "location":  "Parnamirim, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -6251,15 +7205,57 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Ciência aplicada",
+                                                                "Botânica",
+                                                                "Litoral sul"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "Confirme o acesso ao centro expositivo",
+                                                                   "Verifique horários do Cajueiro"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "FAB - Carta de Serviços do Centro de Lançamento da Barreira do Inferno",
+                                                                    "url":  "https://www2.fab.mil.br/clbi/index.php/carta-de-servico-ao-cidadao?download=10%3Acarta-de-servico-ao-cidadao#page=4",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Prefeitura de Parnamirim - História da Barreira do Inferno",
+                                                                    "url":  "https://antigo.parnamirim.rn.gov.br/newsItem.jsp?p=14143",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Idema - Funcionamento das unidades de conservação em outubro de 2026",
+                                                                    "url":  "https://www.idema.rn.gov.br/materia/idema-divulga-funcionamento-das-unidades-de-conservacao-durante-o-feriado/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "location",
+                                                                                   "editorial.practicalTips"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recdcJTVAdBLqlzPN",
                            "name":  "Roteiro ciências naturais",
                            "category":  "Turismo científico",
                            "subcategory":  null,
-                           "description":  null,
-                           "location":  null,
+                           "description":  "Proposta de explorar a diversidade biológica e a educação científica em espaços da UFRN. O Museu Câmara Cascudo, o Parque das Ciências e o Museu de Ciências Morfológicas podem compor um percurso voltado à história natural, à anatomia e às relações entre organismos e ambiente.",
+                           "location":  "Tirol e Lagoa Nova, Natal, RN",
                            "coordinates":  null,
                            "distanceKm":  null,
                            "durationMinutes":  null,
@@ -6275,7 +7271,50 @@
 
                                        ],
                            "notes":  null,
-                           "eventDate":  null
+                           "eventDate":  null,
+                           "editorial":  {
+                                             "level":  "basic",
+                                             "updatedAt":  "2026-12-21",
+                                             "highlights":  [
+                                                                "Biodiversidade",
+                                                                "Anatomia",
+                                                                "Educação científica"
+                                                            ],
+                                             "practicalTips":  [
+                                                                   "Roteiro autoral",
+                                                                   "O Parque das Ciências integra o complexo do MCC",
+                                                                   "Confirme atividades disponíveis durante o recesso"
+                                                               ],
+                                             "references":  [
+                                                                {
+                                                                    "title":  "UFRN - Parque do Museu Câmara Cascudo",
+                                                                    "url":  "https://mcc.ufrn.br/parque",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "UFRN - Projeto de extensão Parque das Ciências",
+                                                                    "url":  "https://sigaa.ufrn.br/sigaa/link/public/extensao/visualizacaoAcaoExtensao/91831704",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description"
+                                                                               ]
+                                                                },
+                                                                {
+                                                                    "title":  "Ibram - Museu de Ciências Morfológicas da UFRN",
+                                                                    "url":  "https://visite.museus.gov.br/instituicoes/museu-de-ciencias-morfologicas-professor-hiram-diogo-fernandes-ufrn-universidade-federal-do-rio-grande-do-norte-3/",
+                                                                    "checkedAt":  "2026-12-21",
+                                                                    "fields":  [
+                                                                                   "description",
+                                                                                   "location",
+                                                                                   "editorial.openingHours"
+                                                                               ]
+                                                                }
+                                                            ]
+                                         }
                        },
                        {
                            "id":  "recztQXhW1lEqGSI4",

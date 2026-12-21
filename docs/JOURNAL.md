@@ -257,3 +257,24 @@
 - SHA256 atual: C949428F699141555DD3743203D84CA52E695654E868282D8916C3E764274223
 - Cobertura editorial textual acumulada: 98/182.
 - Proximo passo: E04.2F.
+
+## E04.2F - Historia, cultura e ciencia
+
+- Pesquisa editorial realizada em 2026-12-21.
+- 17 atividades historicas e culturais e 9 cientificas enriquecidas.
+- 26 localizacoes adicionadas.
+- Oito roteiros autorais.
+- Cinco registros com horarios divulgados.
+- Fontes institucionais priorizadas.
+- Campos sustentados identificados nas referencias.
+- Informacoes historicas diferenciadas de condicoes atuais de visitacao.
+- Exposicao Gestos Populares identificada no periodo da viagem.
+- Funcionamento festivo e recesso universitario nao confirmados.
+- Atividades com fonte unica: 1.
+- 156 atividades fora do lote preservadas.
+- Fotografias reservadas para E04.3.
+- Lint e build aprovados.
+- SHA256 anterior: C949428F699141555DD3743203D84CA52E695654E868282D8916C3E764274223
+- SHA256 atual: 57EB3245F7A25FD4818ABE9BAC906BAA7A144D0C2F2603B2AE941883A9D97C91
+- Cobertura editorial textual acumulada: 124/182.
+- Proximo passo: E04.2G.

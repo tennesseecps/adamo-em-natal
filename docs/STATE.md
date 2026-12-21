@@ -394,7 +394,7 @@ Ainda nao implementados:
 - Sem novas dependencias ou infraestrutura editorial.
 
 - E04.2A: enriquecimento textual de 14 praias e 3 trilhas.
-- Cobertura editorial textual acumulada: 98/182.
+- Cobertura editorial textual acumulada: 124/182.
 - Fotografias pendentes para E04.3.
 - Precos, avaliacoes, coordenadas e duracoes ainda nao confirmados.
 - Trilhas: percursos e dificuldades requerem confirmacao local.
@@ -435,6 +435,19 @@ Ainda nao implementados:
 - Registro anterior de por do sol na Redinha preservado.
 - Horarios especiais, reservas e programacao festiva pendentes.
 
+- E04.2F: enriquecimento de 17 atividades historicas e culturais e 9 cientificas.
+- Fontes institucionais priorizadas: Iphan, UFRN, Ibram, FJA, FAB, AEB, Idema e prefeituras.
+- Campos sustentados identificados nas referencias do lote.
+- Oito roteiros autorais diferenciados de pacotes comerciais.
+- Museu Camara Cascudo preservado nas duas categorias com enfoques distintos.
+- Parque das Ciencias identificado como integrante do complexo do MCC.
+- Centro de Cultura Espacial diferenciado das areas operacionais militares.
+- Exposicao Gestos Populares na Rampa anunciada ate 24/01/2027.
+- Divergencia de precos do Ludovicus registrada sem fixar valor.
+- Visitas ao Museu Cafe Filho e Museu Djalma Maranhao requerem confirmacao operacional.
+- Planetario sem sessoes publicas confirmadas para o periodo da viagem.
+- Horarios especiais e recessos universitarios pendentes de confirmacao.
+
 ## 11. Proximo passo
 
-E04.2F - Historico e cultural e turismo cientifico: 26 atividades.
+E04.2G - Comprinhas e programacao cultural: 31 atividades.
