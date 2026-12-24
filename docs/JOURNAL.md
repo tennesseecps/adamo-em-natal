@@ -889,3 +889,25 @@ Engineering lessons:
 - Bundle validado: index-eqH9Tktv.js.
 - Causa original do incidente nao determinada.
 - Nenhuma alteracao no backend, banco ou infraestrutura.
+
+## 2026-12-24 - CP002: consolidacao E12/E13
+
+- E12.4C: publicacao funcional, 4.67s.
+- E12.4D: primeira verificacao anterior a confirmacao
+  do deploy; GitHub Actions posteriormente confirmado.
+- Deploy run 51590628354: success, 58s.
+- Bundle esperado confirmado em producao; API e DB OK.
+- E13.1: correlacao de logs, 0.5s.
+- E13.2: inspecao de auth.ts, api.ts, main.py,
+  index.html e vite.config.ts, somente leitura.
+- E13.3: verificacao CORS, 3/3 HTTP 200, 0.9s.
+- E13.4: testes comparativos BrowserStack e TestingBot.
+- Evidencia direta: Safari iOS 18, POST
+  /auth/participants HTTP 200, bundle index-eqH9Tktv.js,
+  Cloudflare BRU, 13:33:21 UTC.
+- Teste complementar reportado como bem-sucedido.
+- Decisao: suspender novas alteracoes especulativas;
+  aguardar retorno dos usuarios reais.
+- Nenhuma alteracao funcional durante E13.
+- Nenhuma alteracao no backend, SQLite ou infraestrutura.
+- Retomada prevista: E10.1C.1.

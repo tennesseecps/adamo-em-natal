@@ -1568,3 +1568,47 @@ de por do sol, sem fotografias.
 - Backend, SQLite e infraestrutura preservados.
 - Publicacao do frontend via GitHub Actions; deploy a verificar.
 - Proxima atividade: confirmar publicacao e retomar E10.1C.1.
+
+## CP002 - Resiliencia e compatibilidade movel (24/12/2026)
+
+### E12 - Encerrada
+
+- Correcao funcional publicada no commit
+  90cacb17e72f82941b09c8eb4b5f1d6a082dcf56.
+- GitHub Actions: Deploy frontend, run 51590628354,
+  concluido com sucesso em 58 segundos.
+- Frontend HTTP 200, bundle index-eqH9Tktv.js confirmado.
+- API health e banco de dados OK.
+- Validacao funcional: 14 testes iniciais e dois testes
+  complementares aprovados; lint e build aprovados.
+
+### E13 - Investigacao encerrada nesta rodada
+
+- Falha de identificacao reproduzida no BrowserStack.
+- Logs do backend sem requisicao de autenticacao
+  correspondente na janela investigada.
+- Backend e tunnel sem reinicializacoes.
+- CORS em producao validado: health e preflights de
+  autenticacao e agenda retornaram HTTP 200.
+- BrowserStack: Safari iOS 15 e iOS 26 funcionaram;
+  Safari iOS 17 e iPhone 16 apresentaram falhas.
+  Chrome no iPhone 16 funcionou.
+- TestingBot: Safari iOS 18 confirmado com POST
+  /auth/participants HTTP 200 e CORS correto.
+- Teste complementar no TestingBot reportado como
+  bem-sucedido pelo usuario, sem captura adicional
+  da versao exata do iOS.
+- Nao demonstrada incompatibilidade generalizada
+  com Safari. Causa das falhas especificas indeterminada.
+- Nenhuma nova correcao funcional indicada nesta rodada.
+- Rodrigo e Lais utilizam iPhone; retorno dos testes
+  nos dispositivos pessoais ainda pendente.
+- Safari/iPhone passa a ser navegador prioritario
+  nas validacoes futuras.
+
+### Proxima atividade
+
+- Retomar E10.1C.1: enriquecimento das oito atividades
+  relacionadas ao por do sol, sem inclusao de fotos.
+- Reabrir investigacao movel apenas diante de nova
+  evidencia concreta de falha.
