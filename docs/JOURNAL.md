@@ -872,3 +872,20 @@ Engineering lessons:
 - E11.3A: 1,31 segundos.
 - Publicacao encaminhada neste commit.
 - Confirmacao em producao ainda pendente.
+
+## 2026-12-24 - E12: incidente e resiliencia
+
+- E12.1: coleta de logs do backend, 2.17s.
+- E12.2: coleta do Cloudflare Tunnel, 0.14s.
+- E12.3: inspecao do codigo no GitHub, somente leitura.
+- E12.4A: implementacao em api.ts, 0.25s.
+- E12.4B: harness inicial falhou na importacao TypeScript.
+- E12.4B-R1: 14/14 testes PASS; lint PASS; build bloqueado
+  por TS1294 (erasableSyntaxOnly). Tempo: 26.6s.
+- E12.4B-R2: corrigido construtor ApiHttpError; smoke test
+  bloqueado pelo escaping do PowerShell. Tempo: 0.09s.
+- E12.4B-R3: dois smoke tests PASS, lint PASS, build PASS.
+  Tempo: 7.62s.
+- Bundle validado: index-eqH9Tktv.js.
+- Causa original do incidente nao determinada.
+- Nenhuma alteracao no backend, banco ou infraestrutura.

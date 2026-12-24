@@ -1547,3 +1547,24 @@ Confirmar deploy e abertura em producao.
 Depois:
 Retomar E10.1C.1, enriquecimento das oito atividades
 de por do sol, sem fotografias.
+
+## E12 - Resiliencia da API no frontend (24/12/2026)
+
+- Incidente observado as 09:38 BRT: agenda e ranking
+  indisponiveis no dispositivo de um participante.
+- Backend e Cloudflare Tunnel sem reinicializacoes.
+- Nenhuma requisicao correspondente registrada no backend
+  no horario observado. Causa original indeterminada.
+- Corrigidas fragilidades comprovadas em frontend/src/lib/api.ts:
+  timeout de 15 segundos por tentativa, ate duas retentativas
+  para GET em falhas transitorias e cancelamento compativel
+  sem AbortSignal.timeout/any.
+- Operacoes de escrita permanecem com tentativa unica.
+- Diagnosticos no console sem tokens, query strings ou IDs
+  numericos dos endpoints.
+- Validacao: 14 testes funcionais, dois testes complementares,
+  lint e build aprovados.
+- Compatibilidade em iPhone fisico ainda nao verificada.
+- Backend, SQLite e infraestrutura preservados.
+- Publicacao do frontend via GitHub Actions; deploy a verificar.
+- Proxima atividade: confirmar publicacao e retomar E10.1C.1.
