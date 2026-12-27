@@ -1686,10 +1686,64 @@ execucao real por esses comandos ainda nao homologada.
 
 ### Retomada
 
-- Proxima atividade funcional: E10.1C.1,
-  enriquecimento das oito atividades de por do sol,
-  sem inclusao de fotografias.
+- E14 encerrada no CP004.
+- E10.1C.1 temporariamente suspensa por decisao
+  do desenvolvedor. Retomada mediante autorizacao.
 - Investigacao Safari/iPhone permanece condicionada
   a nova evidencia concreta de falha.
 - Pendencias operacionais devem ser acompanhadas
   separadamente, sem bloquear o trabalho editorial.
+
+## CP004 - Redesign UX/UI da agenda (27/12/2026)
+
+Projeto: PRJ-007 - Adamo em Natal.
+Branch operacional: main.
+
+### E14 - Encerrada
+
+- E14.1: navegacao temporal por dia, seletor horizontal
+  persistente, setas e selecao contextual.
+- Dia selecionado e modo preservados em sessionStorage.
+- Data inicial considera o fuso America/Fortaleza.
+- E14.2: visoes Dia e Viagem, com resumo dos 11 dias,
+  contadores e acesso direto a programacao diaria.
+- E14.3: cabecalho compacto, atividades a agendar
+  recolhidas e detalhes secundarios expansiveis.
+- Controles administrativos recolhidos com HTML nativo.
+- Edicao e retirada de propostas pelos participantes
+  permanecem acessiveis.
+- E14.4.1: retorno contextual da atividade a agenda,
+  preservando o dia selecionado.
+- Origem da navegacao representada por origem=agenda.
+- Retorno convencional ao catalogo preservado.
+- Nenhuma nova dependencia.
+
+### Validacao
+
+- Lint: zero erros e zero avisos.
+- TypeScript e build Vite aprovados.
+- Build final: 194 ms, 53 modulos.
+- Bundle JS: index-CbEqoG3J.js.
+- Bundle CSS: index-DwIm7L8D.css.
+- Validacao integrada local: oito criterios aprovados
+  inicialmente; retorno contextual corrigido depois.
+- Reteste final aceito pelo desenvolvedor.
+- Operacoes colaborativas de gravacao nao retestadas,
+  por restricao explicita de nao alterar dados de producao.
+- Deploy e verificacao remota registrados no relatorio
+  de publicacao do CP004.
+
+### Escopo preservado
+
+- Backend, SQLite, Docker Compose e Cloudflare Tunnel.
+- Catalogo e enriquecimento editorial.
+- Funcionalidades colaborativas e regras de negocio.
+- Pendencias de Safari/iPhone e recuperacao operacional.
+
+### Proximo passo
+
+- Confirmar publicacao e disponibilidade do frontend.
+- Sincronizar CP004 na Central de Projetos do Airtable,
+  mediante consulta ao protocolo ativo.
+- E10.1C.1 permanece suspensa ate nova autorizacao.
+- Acompanhar pendencias operacionais separadamente.

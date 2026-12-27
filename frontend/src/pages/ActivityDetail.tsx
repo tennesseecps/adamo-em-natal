@@ -77,7 +77,9 @@ export function ActivityDetail({
     item => item.id === route.activityId,
   )
 
-  const backHref = routeHref('explorar', {
+  const backHref = route.origin === 'agenda'
+    ? routeHref('agenda')
+    : routeHref('explorar', {
     category: route.category,
     subcategory: route.subcategory,
     query: route.query,
@@ -97,7 +99,7 @@ export function ActivityDetail({
           href={backHref}
           className="inline-flex min-h-11 items-center font-semibold text-petroleum"
         >
-          ← Voltar ao catálogo
+          {route.origin === 'agenda' ? '← Voltar à agenda' : '← Voltar ao catálogo'}
         </a>
       </div>
     )
@@ -204,7 +206,7 @@ export function ActivityDetail({
           href={backHref}
           className="inline-flex min-h-11 items-center text-sm font-semibold text-petroleum hover:underline"
         >
-          ← Voltar ao catálogo
+          {route.origin === 'agenda' ? '← Voltar à agenda' : '← Voltar ao catálogo'}
         </a>
 
         <Button variant="secondary" onClick={share}>

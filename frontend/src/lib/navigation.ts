@@ -13,6 +13,7 @@ export interface ExploreParams {
 export interface Route extends ExploreParams {
   page: Page
   activityId: string
+  origin?: 'agenda'
 }
 
 const pages: Page[] = [
@@ -40,6 +41,7 @@ export function readRoute(): Route {
   return {
     page: pages.includes(path as Page) ? path as Page : 'inicio',
     activityId: params.get('atividade') ?? '',
+    origin: params.get('origem') === 'agenda' ? 'agenda' : undefined,
     category: params.get('categoria') ?? '',
     subcategory: params.get('subcategoria') ?? '',
     query: params.get('q') ?? '',
@@ -50,7 +52,7 @@ export function readRoute(): Route {
 
 export function routeHref(
   page: Page,
-  params?: Partial<ExploreParams> & { activityId?: string },
+  params?: Partial<ExploreParams> & { activityId?: string; origin?: 'agenda' },
 ) {
   const search = new URLSearchParams()
 
@@ -76,6 +78,10 @@ export function routeHref(
 
   if (params?.view === 'grid') {
     search.set('visual', 'grade')
+  }
+
+  if (params?.origin === 'agenda') {
+    search.set('origem', 'agenda')
   }
 
   const suffix = search.toString()

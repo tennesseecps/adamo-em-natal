@@ -957,3 +957,62 @@ Licoes operacionais:
   a estrategia de recuperacao.
 - Distinguir configuracao de inicializacao automatica
   de recuperacao efetivamente testada.
+
+
+## CP004 - 27/12/2026 - Redesign UX/UI da agenda
+
+Objetivo:
+Reduzir o esforco de navegacao entre os dias da viagem
+e melhorar o aproveitamento da tela no celular.
+
+Atividades realizadas:
+- Inspecao do fluxo de navegacao e dos componentes.
+- E14.1: seletor temporal e visualizacao diaria.
+- E14.2: visao geral compacta da viagem.
+- E14.3: compactacao do cabecalho e dos cards,
+  recolhimento de atividades a agendar e administracao.
+- E14.4: aceitacao integrada pelo desenvolvedor.
+- E14.4.1: correcao do retorno contextual da atividade.
+
+Decisoes:
+- Priorizar navegacao temporal em vez de uma lista
+  vertical de todos os dias.
+- Utilizar sessionStorage e details/summary nativos.
+- Preservar modos Planejamento, Oficial e Custos.
+- Concentrar a validacao funcional no encerramento.
+- Nao introduzir mocks, dependencias ou infraestrutura
+  adicional de testes.
+- Suspender temporariamente E10.1C.1.
+
+Resultados e evidencias:
+- E14.1 e E14.2 compiladas e reconciliadas.
+- E14.3: 13 patches aplicados; lint e build aprovados.
+- E14.4: oito dos nove criterios aprovados inicialmente.
+- Retorno da atividade direcionava ao catalogo geral.
+- E14.4.1: origem=agenda e retorno contextual.
+- Reteste final aprovado pelo desenvolvedor.
+- Validacao estatica final: zero erros e avisos.
+- Build final: 194 ms; 53 modulos.
+- JS: index-CbEqoG3J.js, 326.24 kB, gzip 94.68 kB.
+- CSS: index-DwIm7L8D.css, 28.79 kB, gzip 6.39 kB.
+
+Limitacoes:
+- Operacoes colaborativas de escrita nao retestadas.
+- Nenhuma alteracao em dados de producao.
+- Aceitacao visual local nao equivale a homologacao
+  independente em todos os dispositivos.
+
+Arquivos tecnicos:
+- frontend/src/pages/Agenda.tsx
+- frontend/src/pages/ActivityDetail.tsx
+- frontend/src/lib/navigation.ts
+
+Persistencia:
+- Commit unico de codigo e documentacao em main.
+- SHA e resultado do deploy a confirmar pelo relatorio
+  de publicacao.
+- Sincronizacao Airtable posterior a verificacao remota.
+
+Proximo passo:
+Confirmar deploy e sincronizar o indice global.
+E10.1C.1 permanece suspensa.

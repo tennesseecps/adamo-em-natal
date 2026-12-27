@@ -28,6 +28,68 @@ import {
 
 type Mode = 'planning' | 'official' | 'finance'
 
+type AgendaView = 'day' | 'trip'
+
+const agendaViewKey = 'adamo.agenda.view'
+const agendaDayKey = 'adamo.agenda.selectedDay'
+const agendaModeKey = 'adamo.agenda.mode'
+
+function readAgendaPreference(key: string): string | null {
+  try {
+    return window.sessionStorage.getItem(key)
+  } catch {
+    return null
+  }
+}
+
+function saveAgendaPreference(key: string, value: string) {
+  try {
+    window.sessionStorage.setItem(key, value)
+  } catch {
+    // Navigation remains functional without storage.
+  }
+}
+
+function currentTripDate() {
+  const parts = new Intl.DateTimeFormat('en-CA', {
+    timeZone: 'America/Fortaleza',
+    year: 'numeric',
+    month: '2-digit',
+    day: '2-digit',
+  }).formatToParts(new Date())
+
+  const part = (type: string) =>
+    parts.find(value => value.type === type)?.value ?? ''
+
+  return `${part('year')}-${part('month')}-${part('day')}`
+}
+
+function initialAgendaDay() {
+  const saved = readAgendaPreference(agendaDayKey)
+
+  if (tripDays.some(day => day.value === saved)) {
+    return saved!
+  }
+
+  const today = currentTripDate()
+
+  if (tripDays.some(day => day.value === today)) {
+    return today
+  }
+
+  return today > tripDays[tripDays.length - 1].value
+    ? tripDays[tripDays.length - 1].value
+    : tripDays[0].value
+}
+
+function initialAgendaMode(): Mode {
+  const saved = readAgendaPreference(agendaModeKey)
+
+  return saved === 'official' || saved === 'finance'
+    ? saved
+    : 'planning'
+}
+
 type Editor =
   | { type: 'new'; day?: string }
   | { type: 'catalog'; activity: Activity; day?: string }
@@ -87,7 +149,67 @@ function AgendaContent({
   const { session, signOut, identify } = useAuth()
   const isAdmin = session?.participant.role === 'admin'
 
-  const [mode, setMode] = useState<Mode>('planning')
+  const [mode, setMode] = useState<Mode>(initialAgendaMode)
+  const [selectedDay, setSelectedDay] = useState(initialAgendaDay)
+  const [agendaView, setAgendaView] = useState<AgendaView>(
+    () => readAgendaPreference(agendaViewKey) === 'trip'
+      ? 'trip'
+      : 'day',
+  )
+
+  useEffect(() => {
+    saveAgendaPreference(agendaViewKey, agendaView)
+  }, [agendaView])
+  const dateStripRef = useRef<HTMLDivElement>(null)
+  const dateNavigatorRef = useRef<HTMLDivElement>(null)
+
+  const selectedDayIndex = tripDays.findIndex(
+    day => day.value === selectedDay,
+  )
+
+  useEffect(() => {
+    saveAgendaPreference(agendaDayKey, selectedDay)
+  }, [selectedDay])
+
+  useEffect(() => {
+    saveAgendaPreference(agendaModeKey, mode)
+  }, [mode])
+
+  useEffect(() => {
+    if (mode === 'finance') return
+
+    const strip = dateStripRef.current
+    const active = strip?.querySelector<HTMLElement>(
+      '[aria-pressed="true"]',
+    )
+
+    if (!strip || !active) return
+
+    const stripRect = strip.getBoundingClientRect()
+    const activeRect = active.getBoundingClientRect()
+
+    strip.scrollLeft +=
+      activeRect.left - stripRect.left -
+      (strip.clientWidth - activeRect.width) / 2
+  }, [selectedDay, mode, agendaView, loading, error])
+
+  function openDay(value: string) {
+    selectDay(value)
+    setAgendaView('day')
+    window.scrollTo({ top: 0, behavior: 'auto' })
+  }
+
+  function selectDay(value: string) {
+    if (!tripDays.some(day => day.value === value)) return
+
+    setSelectedDay(value)
+
+    const navigator = dateNavigatorRef.current
+
+    if (navigator && navigator.getBoundingClientRect().top <= 1) {
+      navigator.scrollIntoView({ block: 'start' })
+    }
+  }
   const [editor, setEditor] = useState<Editor | null>(null)
   const [detailsItem, setDetailsItem] = useState<AgendaItem | null>(null)
   const [ranking, setRanking] = useState<RankingItem[]>([])
@@ -184,21 +306,28 @@ function AgendaContent({
     if (!isAdmin) return null
 
     return (
-      <AgendaAdminControls
-        item={item}
-        busy={busyId !== null}
-        onEdit={() => {
-          setFailure('')
-          setFeedback('')
-          setEditor({ type: 'edit', item })
-        }}
-        onDetails={() => {
-          setFailure('')
-          setFeedback('')
-          setDetailsItem(item)
-        }}
-        onAction={action => void administer(item, action)}
-      />
+      <details className="rounded-lg border border-black/10">
+        <summary className="min-h-11 cursor-pointer px-3 py-3 text-xs font-semibold text-petroleum">
+          Gerenciar atividade
+        </summary>
+        <div className="px-3 pb-3">
+          <AgendaAdminControls
+            item={item}
+            busy={busyId !== null}
+            onEdit={() => {
+              setFailure('')
+              setFeedback('')
+              setEditor({ type: 'edit', item })
+            }}
+            onDetails={() => {
+              setFailure('')
+              setFeedback('')
+              setDetailsItem(item)
+            }}
+            onAction={action => void administer(item, action)}
+          />
+        </div>
+      </details>
     )
   }
 
@@ -237,8 +366,8 @@ function AgendaContent({
   }
 
   return (
-    <div className="space-y-5">
-      <Card className="space-y-4 p-4">
+    <div className="space-y-3" data-agenda-compact="true">
+      <Card className="space-y-2 p-3">
         <div
           role="group"
           aria-label="Visualizacao da agenda"
@@ -246,8 +375,8 @@ function AgendaContent({
         >
           {([
             { value: 'planning', label: 'Planejamento' },
-            { value: 'official', label: 'Agenda oficial' },
-            { value: 'finance', label: 'Custos e reservas' },
+            { value: 'official', label: 'Oficial' },
+            { value: 'finance', label: 'Custos' },
           ] as const).map(option => (
             <button
               key={option.value}
@@ -265,31 +394,27 @@ function AgendaContent({
           ))}
         </div>
 
-        <div className="grid grid-cols-2 gap-3 text-center">
-          <div className="rounded-xl bg-sand/40 p-3">
-            <p className="text-xl font-bold text-petroleum">
+        <div className="flex flex-wrap items-center gap-x-4 gap-y-1 px-1 text-xs text-muted">
+          <span>
+            <strong className="text-petroleum">
               {loading || error ? '-' : confirmed.length}
-            </p>
-            <p className="text-xs text-muted">Confirmadas</p>
-          </div>
-          <div className="rounded-xl bg-sand/40 p-3">
-            <p className="text-xl font-bold text-petroleum">
+            </strong>{' '}
+            confirmadas
+          </span>
+          <span>
+            <strong className="text-petroleum">
               {loading || error ? '-' : proposed.length}
-            </p>
-            <p className="text-xs text-muted">Pendentes</p>
-          </div>
+            </strong>{' '}
+            pendentes
+          </span>
         </div>
 
-        <p className="text-sm text-muted">
-          {mode === 'planning'
-            ? 'Veja as propostas do grupo e as atividades confirmadas.'
-            : mode === 'official'
-              ? 'Veja somente as atividades confirmadas.'
-              : 'Consulte os custos e as reservas das atividades confirmadas.'}
-        </p>
-
         <div className="flex flex-wrap gap-2">
-          <Button onClick={() => add()}>
+          <Button onClick={() => add(
+            mode === 'finance' || agendaView === 'trip'
+              ? undefined
+              : selectedDay,
+          )}>
             + Adicionar atividade
           </Button>
           <Button variant="secondary" onClick={refresh}>
@@ -344,6 +469,133 @@ function AgendaContent({
             />
           ) : (
             <>
+          <div
+            role="group"
+            aria-label="Visualiza&#231;&#227;o temporal"
+            className="grid grid-cols-2 gap-1 rounded-xl bg-sand p-1"
+          >
+            <button
+              type="button"
+              aria-pressed={agendaView === 'day'}
+              onClick={() => setAgendaView('day')}
+              className={`min-h-11 rounded-lg px-3 text-sm font-semibold ${
+                agendaView === 'day'
+                  ? 'bg-white text-petroleum shadow-sm'
+                  : 'text-muted'
+              }`}
+            >
+              Dia
+            </button>
+            <button
+              type="button"
+              aria-pressed={agendaView === 'trip'}
+              onClick={() => setAgendaView('trip')}
+              className={`min-h-11 rounded-lg px-3 text-sm font-semibold ${
+                agendaView === 'trip'
+                  ? 'bg-white text-petroleum shadow-sm'
+                  : 'text-muted'
+              }`}
+            >
+              Viagem
+            </button>
+          </div>
+
+          <div
+            ref={dateNavigatorRef}
+            className={agendaView === 'day'
+              ? 'sticky top-0 z-30 space-y-2 border-b border-black/10 bg-ivory py-2 shadow-sm'
+              : 'hidden'}
+          >
+            <div className="flex items-center justify-between gap-2">
+              <button
+                type="button"
+                aria-label="Dia anterior"
+                disabled={selectedDayIndex <= 0}
+                onClick={() => {
+                  const day = tripDays[selectedDayIndex - 1]
+                  if (day) selectDay(day.value)
+                }}
+                className="min-h-11 min-w-11 rounded-xl bg-sand text-xl font-bold text-petroleum disabled:opacity-30"
+              >
+                &#8249;
+              </button>
+
+              <div
+                className="min-w-0 text-center"
+                aria-live="polite"
+                aria-atomic="true"
+              >
+                <p className="text-sm font-bold capitalize text-petroleum">
+                  {new Date(`${selectedDay}T12:00:00Z`)
+                    .toLocaleDateString('pt-BR', {
+                      weekday: 'long',
+                      day: 'numeric',
+                      month: 'long',
+                      timeZone: 'UTC',
+                    })}
+                </p>
+                <p className="text-xs text-muted">
+                  Dia {selectedDayIndex + 1} de {tripDays.length}
+                </p>
+              </div>
+
+              <button
+                type="button"
+                aria-label="Dia seguinte"
+                disabled={selectedDayIndex >= tripDays.length - 1}
+                onClick={() => {
+                  const day = tripDays[selectedDayIndex + 1]
+                  if (day) selectDay(day.value)
+                }}
+                className="min-h-11 min-w-11 rounded-xl bg-sand text-xl font-bold text-petroleum disabled:opacity-30"
+              >
+                &#8250;
+              </button>
+            </div>
+
+            <div
+              ref={dateStripRef}
+              role="group"
+              aria-label="Selecionar dia da viagem"
+              className="flex gap-1 overflow-x-auto pb-1"
+            >
+              {tripDays.map(day => {
+                const active = day.value === selectedDay
+                const count = visible.filter(item =>
+                  item.day === day.value && item.period !== null,
+                ).length
+
+                return (
+                  <button
+                    key={day.value}
+                    type="button"
+                    aria-pressed={active}
+                    aria-label={`${day.label}, ${count} atividades`}
+                    onClick={() => selectDay(day.value)}
+                    className={`flex min-h-16 min-w-12 shrink-0 flex-col items-center justify-center rounded-xl px-2 py-1 ${
+                      active
+                        ? 'bg-petroleum text-white'
+                        : 'bg-sand text-petroleum'
+                    }`}
+                  >
+                    <span className="text-xs capitalize">
+                      {day.label.split(',')[0].replace('.', '')}
+                    </span>
+                    <span className="text-base font-bold">
+                      {day.value.slice(8, 10)}
+                    </span>
+                    <span className="text-[10px]">
+                      {day.value.slice(5, 7) === '12' ? 'Dez' : 'Jan'}
+                    </span>
+                    <span className="text-[10px]">
+                      {count > 0 ? count : '\u2014'}
+                    </span>
+                  </button>
+                )
+              })}
+            </div>
+          </div>
+
           {visible.length === 0 && (
             <EmptyState
               title={mode === 'official'
@@ -356,18 +608,18 @@ function AgendaContent({
           )}
 
           {unscheduled.length > 0 && (
-            <section className="space-y-3">
-              <div>
-                <h2 className="text-lg font-bold text-petroleum">
-                  {'Confirmadas \u2014 a agendar'}
-                </h2>
-                <p className="text-sm text-muted">
-                  {'Atividades decididas pelo grupo, ainda sem agendamento completo.'}
+            <details className="rounded-xl border border-black/10 bg-white">
+              <summary className="min-h-11 cursor-pointer px-3 py-3 text-sm font-semibold text-petroleum">
+                A agendar ({unscheduled.length})
+              </summary>
+
+              <div className="space-y-2 px-3 pb-3">
+                <p className="text-xs text-muted">
+                  Atividades confirmadas sem agendamento completo.
                 </p>
-              </div>
 
               {unscheduled.map(item => (
-                <Card key={item.id} className="space-y-2 p-4">
+                <Card key={item.id} className="space-y-2 p-3">
                   <div className="flex flex-wrap items-center gap-2">
                     <span className="rounded-full bg-emerald-100 px-3 py-1 text-xs font-semibold text-emerald-800">
                       Confirmada
@@ -388,6 +640,7 @@ function AgendaContent({
                   {item.activity_id ? (
                     <a
                       href={routeHref('explorar', {
+                        origin: 'agenda',
                         activityId: item.activity_id,
                       })}
                       className="block font-semibold text-petroleum hover:underline"
@@ -415,24 +668,11 @@ function AgendaContent({
                   {adminControls(item)}
                 </Card>
               ))}
-            </section>
+              </div>
+            </details>
           )}
 
-          <div className="flex flex-wrap gap-2">
-            {tripDays.map(day => (
-              <button
-                key={day.value}
-                type="button"
-                onClick={() =>
-                  document.getElementById(`day-${day.value}`)
-                    ?.scrollIntoView({ block: 'start' })
-                }
-                className="min-h-11 rounded-xl bg-sand px-3 text-xs font-semibold text-petroleum"
-              >
-                {day.value.slice(8, 10)}/{day.value.slice(5, 7)}
-              </button>
-            ))}
-          </div>
+
 
           {isAdmin && mode === 'planning' && archived.length > 0 && (
             <details className="rounded-xl bg-sand/40 p-4">
@@ -460,7 +700,162 @@ function AgendaContent({
             </details>
           )}
 
-          {tripDays.map(day => {
+          {agendaView === 'trip' && (
+            <section
+              aria-label="Resumo da viagem"
+              className="space-y-3"
+            >
+              <div>
+                <h2 className="text-lg font-bold text-petroleum">
+                  Vis&#227;o geral da viagem
+                </h2>
+                <p className="text-sm text-muted">
+                  Selecione um dia para consultar ou editar
+                  sua programa&#231;&#227;o.
+                </p>
+              </div>
+
+              <div className="divide-y divide-black/10 overflow-hidden rounded-2xl border border-black/10 bg-white">
+                {tripDays.map((day, index) => {
+                  const dayItems = visible
+                    .filter(item =>
+                      item.day === day.value &&
+                      item.period !== null,
+                    )
+                    .sort((a, b) => {
+                      const periodA = periodOrder.indexOf(a.period!)
+                      const periodB = periodOrder.indexOf(b.period!)
+
+                      return periodA - periodB ||
+                        (a.start_time ?? '99:99').localeCompare(
+                          b.start_time ?? '99:99',
+                        )
+                    })
+
+                  const confirmedCount = dayItems.filter(
+                    item => item.status === 'confirmed',
+                  ).length
+
+                  const proposedCount = dayItems.filter(
+                    item => item.status === 'proposed',
+                  ).length
+
+                  return (
+                    <button
+                      key={day.value}
+                      type="button"
+                      onClick={() => openDay(day.value)}
+                      className="flex w-full items-start gap-3 p-3 text-left transition-colors hover:bg-sand/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-petroleum"
+                    >
+                      <div className={`flex w-14 shrink-0 flex-col items-center rounded-xl px-2 py-2 ${
+                        selectedDay === day.value
+                          ? 'bg-petroleum text-white'
+                          : 'bg-sand text-petroleum'
+                      }`}>
+                        <span className="text-xs capitalize">
+                          {day.label.split(',')[0].replace('.', '')}
+                        </span>
+                        <span className="text-xl font-bold">
+                          {day.value.slice(8, 10)}
+                        </span>
+                        <span className="text-xs">
+                          {day.value.slice(5, 7) === '12'
+                            ? 'Dez'
+                            : 'Jan'}
+                        </span>
+                      </div>
+
+                      <div className="min-w-0 flex-1 space-y-2">
+                        <div className="flex flex-wrap items-center gap-x-2 gap-y-1">
+                          <span className="text-xs font-semibold text-petroleum">
+                            Dia {index + 1}
+                          </span>
+
+                          {index === 0 && (
+                            <span className="text-xs text-muted">
+                              Chegada
+                            </span>
+                          )}
+
+                          {index === tripDays.length - 1 && (
+                            <span className="text-xs text-muted">
+                              Retorno
+                            </span>
+                          )}
+
+                          {confirmedCount > 0 && (
+                            <span className="text-xs text-muted">
+                              {confirmedCount} confirmada(s)
+                            </span>
+                          )}
+
+                          {proposedCount > 0 && (
+                            <span className="text-xs text-muted">
+                              {proposedCount} proposta(s)
+                            </span>
+                          )}
+                        </div>
+
+                        {dayItems.length === 0 ? (
+                          <p className="py-1 text-sm text-muted">
+                            {mode === 'official'
+                              ? 'Sem atividades confirmadas'
+                              : 'Sem atividades programadas'}
+                          </p>
+                        ) : (
+                          <div className="space-y-2">
+                            {dayItems.map(item => (
+                              <div
+                                key={item.id}
+                                className="flex items-start gap-2"
+                              >
+                                <span
+                                  aria-hidden="true"
+                                  className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${
+                                    item.status === 'confirmed'
+                                      ? 'bg-emerald-600'
+                                      : 'bg-amber-500'
+                                  }`}
+                                />
+
+                                <div className="min-w-0">
+                                  <p className="break-words text-sm font-medium text-petroleum">
+                                    {item.title}
+                                  </p>
+                                  <p className="text-xs text-muted">
+                                    {item.start_time
+                                      ? `${item.start_time.slice(0, 5)} \u00b7 `
+                                      : ''}
+                                    {periods.find(
+                                      period => period.value === item.period,
+                                    )?.label}
+                                    {item.status === 'proposed'
+                                      ? ' \u00b7 Proposta'
+                                      : ''}
+                                  </p>
+                                </div>
+                              </div>
+                            ))}
+                          </div>
+                        )}
+                      </div>
+
+                      <span
+                        aria-hidden="true"
+                        className="self-center text-xl text-muted"
+                      >
+                        &#8250;
+                      </span>
+                    </button>
+                  )
+                })}
+              </div>
+            </section>
+          )}
+
+          {tripDays.filter(day =>
+            agendaView === 'day' && day.value === selectedDay,
+          ).map(day => {
             const dayItems = visible.filter(
               item => item.day === day.value && item.period !== null,
             )
@@ -473,8 +868,8 @@ function AgendaContent({
               >
                 <div className="flex flex-wrap items-center justify-between gap-2">
                   <div>
-                    <h2 className="text-lg font-bold capitalize text-petroleum">
-                      {day.label}
+                    <h2 className="text-sm font-semibold text-petroleum">
+                      {'Programa\u00e7\u00e3o do dia'}
                     </h2>
                     {day.value === '2026-12-29' && (
                       <p className="text-xs text-muted">Chegada</p>
@@ -519,7 +914,7 @@ function AgendaContent({
                           item.proposed_by === participantId
 
                         return (
-                          <Card key={item.id} className="space-y-3 p-4">
+                          <Card key={item.id} className="space-y-2 p-3">
                             <div className="flex flex-wrap items-center gap-2">
                               <span className={`rounded-full px-3 py-1 text-xs font-semibold ${
                                 item.status === 'confirmed'
@@ -541,6 +936,7 @@ function AgendaContent({
                             {item.activity_id ? (
                               <a
                                 href={routeHref('explorar', {
+                                  origin: 'agenda',
                                   activityId: item.activity_id,
                                 })}
                                 className="block break-words font-semibold text-petroleum hover:underline"
@@ -558,6 +954,12 @@ function AgendaContent({
                                 {item.location}
                               </p>
                             )}
+
+                            <details className="rounded-lg border border-black/10">
+                              <summary className="min-h-11 cursor-pointer px-3 py-3 text-xs font-semibold text-petroleum">
+                                Detalhes da atividade
+                              </summary>
+                              <div className="space-y-2 px-3 pb-3">
 
                             {item.notes && (
                               <p className="whitespace-pre-wrap break-words text-sm text-muted">
@@ -577,6 +979,10 @@ function AgendaContent({
                                 </span>
                               )}
                             </div>
+
+                              <AgendaDetailsSummary item={item} />
+                              </div>
+                            </details>
 
                             {editable && !isAdmin && (
                               withdrawId === item.id ? (
@@ -625,8 +1031,7 @@ function AgendaContent({
                                 </div>
                               )
                             )}
-                            <AgendaDetailsSummary item={item} />
-                  {adminControls(item)}
+                            {adminControls(item)}
                           </Card>
                         )
                       })}
@@ -684,6 +1089,7 @@ function AgendaContent({
           onClose={() => setEditor(null)}
           onSaved={saved => {
             setMode('planning')
+            if (saved.day) openDay(saved.day)
             setFeedback(saved.status === 'confirmed' ? 'Atividade confirmada salva.' : 'Proposta salva.')
           }}
         />
