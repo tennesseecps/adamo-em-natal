@@ -911,3 +911,49 @@ Engineering lessons:
 - Nenhuma alteracao funcional durante E13.
 - Nenhuma alteracao no backend, SQLite ou infraestrutura.
 - Retomada prevista: E10.1C.1.
+
+## 2026-12-26/27 - Migracao da producao
+
+- Adotada arquitetura com servidor local dedicado
+  a producao e estacao de desenvolvimento reservada
+  para desenvolvimento e contingencia.
+- Imagem do backend e configuracao operacional
+  transferidas para o servidor de destino.
+- Escritas interrompidas na origem antes do backup
+  definitivo do SQLite.
+- Backup de 49152 bytes criado com integridade OK.
+- Transferencia validada por tamanho e SHA256.
+- Banco restaurado no destino com integridade OK.
+- Backend de destino validado antes da ativacao
+  do conector de producao.
+- Cutover definitivo concluido em 26/12/2026.
+- URLs publicas e configuracao remota do tunnel
+  preservadas.
+- Health local e publico aprovados.
+- Funcionamento publico confirmado pelo usuario.
+- Containers antigos de producao desativados
+  na origem, sem exclusao dos dados.
+- Politica unless-stopped aplicada no destino.
+- Configuracao operacional do Compose validada.
+- Compartilhamentos temporarios de transferencia
+  removidos apos a migracao.
+- Comandos PowerShell de administracao instalados.
+- Status, health e resources validados.
+- Start e stop verificados apenas em modo WhatIf.
+- Configuracoes de energia e inicializacao
+  automatica preparadas para operacao permanente.
+- Recuperacao apos reboot, retorno de energia,
+  backup recorrente e contingencia ainda pendentes.
+- Nenhuma alteracao funcional no frontend ou backend.
+- Proxima atividade funcional preservada: E10.1C.1.
+
+Licoes operacionais:
+
+- Utilizar backup consistente do SQLite, nao copia
+  indiscriminada do arquivo de banco em uso.
+- Validar integridade e transferencia antes do cutover.
+- Evitar instancias concorrentes com bancos divergentes.
+- Preservar a origem desativada ate homologar
+  a estrategia de recuperacao.
+- Distinguir configuracao de inicializacao automatica
+  de recuperacao efetivamente testada.

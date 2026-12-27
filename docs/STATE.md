@@ -47,7 +47,7 @@ publico nem nos arquivos estaticos publicados.
 - Backend: Python e FastAPI.
 - Banco colaborativo: SQLite.
 - Execucao backend: Docker Compose.
-- Hospedagem backend: maquina local.
+- Hospedagem backend: servidor local dedicado a producao.
 - Acesso externo: Cloudflare Named Tunnel existente.
 - Deploy frontend: GitHub Actions.
 - Deploy backend: PowerShell e Docker Compose.
@@ -1612,3 +1612,84 @@ de por do sol, sem fotografias.
   relacionadas ao por do sol, sem inclusao de fotos.
 - Reabrir investigacao movel apenas diante de nova
   evidencia concreta de falha.
+
+## Operacao de producao - 27/12/2026
+
+Estado operacional vigente, posterior ao CP002.
+
+### Infraestrutura
+
+- Backend migrado definitivamente em 26/12/2026
+  para um servidor local dedicado a producao.
+- Estacao de desenvolvimento preservada como
+  contingencia, sem inicializacao automatica
+  dos containers antigos de producao.
+- Manter somente uma instancia ativa do backend
+  de producao e uma copia autoritativa do SQLite.
+- Manter somente um conector ativo do Named Tunnel
+  de producao nesta arquitetura.
+- Frontend, backend e URLs publicas preservados.
+- Nenhuma alteracao funcional na aplicacao.
+- Docker Compose operacional no servidor de producao,
+  com configuracoes privadas fora do repositorio.
+- Volume persistente SQLite preservado no destino.
+- Politica de reinicializacao: unless-stopped.
+- Nao executar o Compose antigo na estacao de
+  desenvolvimento sem procedimento de contingencia.
+
+### Dados e recuperacao
+
+- Escritas interrompidas na origem durante a
+  transferencia definitiva do banco.
+- Backup consistente do SQLite criado e verificado.
+- Transferencia validada por tamanho e SHA256.
+- Restauracao no destino e integridade SQLite
+  verificadas com sucesso.
+- Backend local e publico homologados.
+- Funcionamento publico confirmado pelo usuario.
+- A copia antiga na estacao de desenvolvimento
+  e historica e nao constitui a base autoritativa.
+- Restauracao durante a migracao: validada.
+- Restauracao de backups recorrentes e recuperacao
+  de desastre: ainda nao homologadas.
+- As limitacoes historicas registradas nas etapas
+  anteriores correspondem ao estado daquelas datas.
+
+### Administracao operacional
+
+Modulo PowerShell local no servidor de producao:
+
+- prod-status: estado dos containers.
+- prod-health: verificacoes locais e publicas.
+- prod-resources: consumo de recursos.
+- prod-start: inicializacao controlada.
+- prod-stop: parada controlada.
+- prod-logs: consulta de logs operacionais.
+
+Status, health e resources validados.
+Start e stop verificados em modo WhatIf;
+execucao real por esses comandos ainda nao homologada.
+
+### Disponibilidade
+
+- Configuracoes de energia ajustadas para evitar
+  suspensao e hibernacao automaticas.
+- Inicializacao automatica do ambiente configurada.
+- Recuperacao apos reinicializacao completa ainda
+  nao homologada.
+- Recuperacao automatica apos falta de energia
+  ainda pendente de configuracao e validacao.
+- Politica recorrente de backup e simulacao de
+  contingencia ainda pendentes.
+- Nao realizar reinicializacao de producao sem
+  backup atualizado e janela de manutencao.
+
+### Retomada
+
+- Proxima atividade funcional: E10.1C.1,
+  enriquecimento das oito atividades de por do sol,
+  sem inclusao de fotografias.
+- Investigacao Safari/iPhone permanece condicionada
+  a nova evidencia concreta de falha.
+- Pendencias operacionais devem ser acompanhadas
+  separadamente, sem bloquear o trabalho editorial.
