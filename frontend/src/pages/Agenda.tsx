@@ -33,6 +33,49 @@ type AgendaView = 'day' | 'trip'
 const agendaViewKey = 'adamo.agenda.view'
 const agendaDayKey = 'adamo.agenda.selectedDay'
 const agendaModeKey = 'adamo.agenda.mode'
+const tripCollapsedKey = 'adamo.agenda.trip.collapsed'
+const tripFilterKey = 'adamo.agenda.trip.available'
+const tripReturnKey = 'adamo.agenda.trip.return'
+
+const tripPeriods = ['morning', 'afternoon', 'evening'] as const
+const tripPeriodLabels = { morning: 'M', afternoon: 'T', evening: 'N' } as const
+
+function periodOccupancy(items: AgendaItem[], period: Period) {
+  const matching = items.filter(item =>
+    item.period === period || item.period === 'all_day',
+  )
+  if (matching.some(item => item.status === 'confirmed')) return 'confirmed'
+  if (matching.some(item => item.status === 'proposed')) return 'proposed'
+  return 'free'
+}
+
+const occupancyLabels = {
+  confirmed: 'Confirmada', proposed: 'Proposta', free: 'Livre',
+}
+
+const occupancySymbols = { confirmed: '●', proposed: '◐', free: '○' }
+
+const occupancyStyles = {
+  confirmed: 'bg-emerald-100 text-emerald-900',
+  proposed: 'bg-amber-100 text-amber-900',
+  free: 'bg-white text-petroleum ring-1 ring-inset ring-black/20',
+}
+
+function initialCollapsedDays() {
+  const saved = readAgendaPreference(tripCollapsedKey)
+  if (saved) {
+    try {
+      const parsed: unknown = JSON.parse(saved)
+      if (Array.isArray(parsed)) {
+        return tripDays.filter(day => parsed.includes(day.value)).map(day => day.value)
+      }
+    } catch {
+      // Ignore outdated preferences.
+    }
+  }
+  const selected = initialAgendaDay()
+  return tripDays.filter(day => day.value !== selected).map(day => day.value)
+}
 
 function readAgendaPreference(key: string): string | null {
   try {
@@ -160,6 +203,87 @@ function AgendaContent({
   useEffect(() => {
     saveAgendaPreference(agendaViewKey, agendaView)
   }, [agendaView])
+  const [collapsedDays, setCollapsedDays] = useState(initialCollapsedDays)
+  const [onlyAvailable, setOnlyAvailable] = useState(
+    () => readAgendaPreference(tripFilterKey) === 'true',
+  )
+  const [tripJump, setTripJump] = useState<{ day: string } | null>(null)
+  const tripNavigatorRef = useRef<HTMLDivElement>(null)
+  const tripStripRef = useRef<HTMLDivElement>(null)
+
+  useEffect(() => {
+    saveAgendaPreference(tripCollapsedKey, JSON.stringify(collapsedDays))
+  }, [collapsedDays])
+
+  useEffect(() => {
+    saveAgendaPreference(tripFilterKey, String(onlyAvailable))
+  }, [onlyAvailable])
+
+  useEffect(() => {
+    if (agendaView !== 'trip' || mode === 'finance' || loading || error) return
+    const strip = tripStripRef.current
+    const active = strip?.querySelector<HTMLElement>('[aria-pressed="true"]')
+    if (!strip || !active) return
+    strip.scrollLeft += active.getBoundingClientRect().left - strip.getBoundingClientRect().left -
+      (strip.clientWidth - active.getBoundingClientRect().width) / 2
+  }, [selectedDay, agendaView, mode, loading, error])
+
+  useEffect(() => {
+    if (agendaView !== 'trip' || mode === 'finance' || loading || error) return
+    const saved = readAgendaPreference(tripReturnKey)
+    if (!saved) return
+    let target: { id: string; offset: number; scroll: number }
+    try {
+      target = JSON.parse(saved)
+      if (!target || typeof target.id !== 'string' ||
+        !Number.isFinite(target.offset) || !Number.isFinite(target.scroll)) {
+        saveAgendaPreference(tripReturnKey, '')
+        return
+      }
+    } catch {
+      saveAgendaPreference(tripReturnKey, '')
+      return
+    }
+    const frame = window.requestAnimationFrame(() => {
+      const anchor = document.getElementById(target.id)
+      window.scrollTo({ top: anchor
+        ? window.scrollY + anchor.getBoundingClientRect().top - target.offset
+        : target.scroll, behavior: 'auto' })
+      saveAgendaPreference(tripReturnKey, '')
+    })
+    return () => window.cancelAnimationFrame(frame)
+  }, [agendaView, mode, loading, error])
+
+  useEffect(() => {
+    if (!tripJump || agendaView !== 'trip' || mode === 'finance' || loading || error) return
+    const frame = window.requestAnimationFrame(() => {
+      const anchor = document.getElementById('trip-day-' + tripJump.day)
+      if (!anchor) {
+        setTripJump(null)
+        return
+      }
+      const offset = (tripNavigatorRef.current?.offsetHeight ?? 0) + 8
+      window.scrollTo({ top: window.scrollY + anchor.getBoundingClientRect().top - offset, behavior: 'auto' })
+      setTripJump(null)
+    })
+    return () => window.cancelAnimationFrame(frame)
+  }, [tripJump, agendaView, mode, loading, error])
+
+  function jumpToTripDay(day: string) {
+    setSelectedDay(day)
+    setCollapsedDays(previous => previous.filter(value => value !== day))
+    setTripJump({ day })
+  }
+
+  function rememberTripPosition(day: string, id: string) {
+    const anchor = document.getElementById(id)
+    saveAgendaPreference(agendaViewKey, 'trip')
+    saveAgendaPreference(agendaDayKey, day)
+    saveAgendaPreference(tripReturnKey, JSON.stringify({
+      id, offset: anchor?.getBoundingClientRect().top ?? 0, scroll: window.scrollY,
+    }))
+  }
+
   const dateStripRef = useRef<HTMLDivElement>(null)
   const dateNavigatorRef = useRef<HTMLDivElement>(null)
 
@@ -255,6 +379,16 @@ function AgendaContent({
         item.status === 'confirmed' ||
         item.status === 'proposed',
       )
+
+  const activeTripItems = [...confirmed, ...proposed]
+  const tripSummary = tripDays.map((day, index) => {
+    const activeItems = activeTripItems.filter(item => item.day === day.value && item.period !== null)
+    const dayItems = visible.filter(item => item.day === day.value && item.period !== null)
+      .sort((a, b) => (a.start_time ?? '99:99').localeCompare(b.start_time ?? '99:99'))
+    const freeCount = tripPeriods.filter(period => periodOccupancy(activeItems, period) === 'free').length
+    return { day, index, activeItems, dayItems, freeCount }
+  })
+  const shownTripDays = onlyAvailable ? tripSummary.filter(summary => summary.freeCount > 0) : tripSummary
 
   const unscheduled = confirmed.filter(
     item => !item.day || !item.period,
@@ -701,165 +835,203 @@ function AgendaContent({
           )}
 
           {agendaView === 'trip' && (
-            <section
-              aria-label="Resumo da viagem"
-              className="space-y-3"
-            >
-              <h2 className="text-lg font-bold text-petroleum">
-                Vis&#227;o geral da viagem
-              </h2>
+            <section aria-label="Resumo da viagem" className="space-y-3">
+              <div ref={tripNavigatorRef} className="sticky top-0 z-30 space-y-2 border-b border-black/10 bg-ivory py-2 shadow-sm">
+                <div className="flex flex-wrap items-center justify-between gap-2">
+                  <h2 className="text-base font-bold text-petroleum">Visão geral da viagem</h2>
+                  <button
+                    type="button"
+                    aria-pressed={onlyAvailable}
+                    onClick={() => {
+                      setOnlyAvailable(!onlyAvailable)
+                      if (!onlyAvailable) setCollapsedDays([])
+                    }}
+                    className={'min-h-11 rounded-xl px-3 text-xs font-semibold ' +
+                      (onlyAvailable ? 'bg-petroleum text-white' : 'bg-sand text-petroleum')}
+                  >
+                    {onlyAvailable ? '✓ Só disponíveis' : 'Só disponíveis'}
+                  </button>
+                </div>
+                <div ref={tripStripRef} role="group" aria-label="Ir para dia da viagem"
+                  className="flex gap-1 overflow-x-auto pb-1">
+                  {tripSummary.map(({ day, activeItems, freeCount }) => (
+                    <button key={day.value} type="button"
+                      aria-pressed={selectedDay === day.value}
+                      aria-label={day.label + ', ' + tripPeriods.map(period =>
+                        periods.find(value => value.value === period)?.label + ': ' +
+                        occupancyLabels[periodOccupancy(activeItems, period)]
+                      ).join(', ')}
+                      disabled={onlyAvailable && freeCount === 0}
+                      onClick={() => jumpToTripDay(day.value)}
+                      className={'flex min-h-16 min-w-14 shrink-0 flex-col items-center justify-center gap-1 rounded-xl px-2 py-1 disabled:opacity-40 ' +
+                        (selectedDay === day.value ? 'bg-petroleum text-white' : 'bg-sand text-petroleum')}
+                    >
+                      <span className="text-[11px] capitalize">{day.label.split(',')[0].replace('.', '')}</span>
+                      <span className="text-sm font-bold">{day.value.slice(8, 10)}/{day.value.slice(5, 7)}</span>
+                      <span aria-hidden="true" className="flex gap-0.5">
+                        {tripPeriods.map(period => (
+                          <span key={period} className={'rounded px-0.5 text-[10px] font-semibold ' + occupancyStyles[periodOccupancy(activeItems, period)]}>
+                            {tripPeriodLabels[period]}{occupancySymbols[periodOccupancy(activeItems, period)]}
+                          </span>
+                        ))}
+                      </span>
+                    </button>
+                  ))}
+                </div>
+                <div className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[11px] text-muted">
+                  <span>M/T/N = Manhã / Tarde / Noite</span>
+                  <span className="rounded bg-emerald-100 px-1 text-emerald-900">● Confirmada</span>
+                  <span className="rounded bg-amber-100 px-1 text-amber-900">◐ Proposta</span>
+                  <span className="rounded bg-white px-1 ring-1 ring-black/20">○ Livre</span>
+                </div>
+              </div>
 
-              <div className="divide-y divide-black/10 overflow-hidden rounded-2xl border border-black/10 bg-white">
-                {tripDays.map((day, index) => {
-                  const activeItems = [...confirmed, ...proposed].filter(
-                    item => item.day === day.value && item.period !== null,
-                  )
+              {onlyAvailable && (
+                <p role="status" className="text-xs text-muted">
+                  {shownTripDays.length} de {tripDays.length} dias com períodos sem atividades ou propostas.
+                </p>
+              )}
+              {shownTripDays.length === 0 && (
+                <EmptyState title="Nenhum período disponível"
+                  description="Desative o filtro para consultar todos os dias e incluir novas atividades." />
+              )}
 
-                  const dayItems = visible
-                    .filter(item =>
-                      item.day === day.value && item.period !== null,
-                    )
-                    .sort((a, b) =>
-                      (a.start_time ?? '99:99').localeCompare(
-                        b.start_time ?? '99:99',
-                      ),
-                    )
-
-                  const confirmedCount = dayItems.filter(
-                    item => item.status === 'confirmed',
-                  ).length
-
-                  const proposedCount = dayItems.filter(
-                    item => item.status === 'proposed',
-                  ).length
+              <div className="space-y-2">
+                {shownTripDays.map(({ day, index, activeItems, dayItems, freeCount }) => {
+                  const expanded = !collapsedDays.includes(day.value)
+                  const confirmedCount = activeItems.filter(item => item.status === 'confirmed').length
+                  const proposedCount = activeItems.filter(item => item.status === 'proposed').length
+                  const dayId = 'trip-day-' + day.value
 
                   return (
-                    <article key={day.value} className="space-y-3 p-3">
-                      <button
-                        type="button"
-                        onClick={() => openDay(day.value)}
-                        className="flex w-full items-center gap-3 rounded-xl text-left hover:bg-sand/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-petroleum"
-                      >
-                        <div className={`flex w-14 shrink-0 flex-col items-center rounded-xl px-2 py-2 ${
-                          selectedDay === day.value
-                            ? 'bg-petroleum text-white'
-                            : 'bg-sand text-petroleum'
-                        }`}>
-                          <span className="text-xs capitalize">
-                            {day.label.split(',')[0].replace('.', '')}
-                          </span>
-                          <span className="text-xl font-bold">
-                            {day.value.slice(8, 10)}
-                          </span>
-                          <span className="text-xs">
-                            {day.value.slice(5, 7) === '12' ? 'Dez' : 'Jan'}
-                          </span>
-                        </div>
-
-                        <div className="min-w-0 flex-1">
-                          <p className="text-sm font-semibold text-petroleum">
-                            Dia {index + 1}
-                            {index === 0 ? ' - Chegada' : ''}
-                            {index === tripDays.length - 1 ? ' - Retorno' : ''}
-                          </p>
-                          <p className="text-xs text-muted">
-                            {confirmedCount} confirmada(s)
-                            {mode === 'planning' && ` · ${proposedCount} proposta(s)`}
-                          </p>
-                        </div>
-
-                        <span aria-hidden="true" className="text-xl text-muted">
-                          &#8250;
-                        </span>
-                      </button>
-
-                      {periodOrder.map(period => {
-                        const entries = dayItems.filter(
-                          item => item.period === period,
-                        )
-
-                        if (period === 'all_day' && entries.length === 0) {
-                          return null
-                        }
-
-                        const label = periods.find(
-                          value => value.value === period,
-                        )?.label
-
-                        const occupied = activeItems.some(
-                          item => item.period === period ||
-                            item.period === 'all_day',
-                        )
-
-                        const occupiedAllDay = dayItems.some(
-                          item => item.period === 'all_day',
-                        )
-
-                        return (
-                          <div
-                            key={period}
-                            className="space-y-2 border-t border-black/10 pt-2 pl-2"
-                          >
-                            <h3 className="text-xs font-bold uppercase tracking-wide text-petroleum">
-                              {label}
-                            </h3>
-
-                            {entries.length > 0 ? (
-                              <div className="space-y-2">
-                                {entries.map(item => (
-                                  <div key={item.id} className="flex items-start gap-2">
-                                    <span
-                                      aria-hidden="true"
-                                      className={`mt-1.5 h-2 w-2 shrink-0 rounded-full ${
-                                        item.status === 'confirmed'
-                                          ? 'bg-emerald-600'
-                                          : 'bg-amber-500'
-                                      }`}
-                                    />
-
-                                    <div className="min-w-0">
-                                      <p className="break-words text-sm font-medium text-petroleum">
-                                        {item.start_time && (
-                                          <span className="mr-2 text-xs text-muted">
-                                            {item.start_time.slice(0, 5)}
-                                          </span>
-                                        )}
-                                        {item.title}
-                                      </p>
-                                      {item.status === 'proposed' && (
-                                        <p className="text-xs text-muted">
-                                          Proposta
-                                        </p>
-                                      )}
-                                    </div>
-                                  </div>
-                                ))}
-                              </div>
-                            ) : occupied ? (
-                              <p className="text-xs text-muted">
-                                {occupiedAllDay
-                                  ? 'Atividade de dia inteiro'
-                                  : 'Proposta no planejamento'}
-                              </p>
-                            ) : (
-                              <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-dashed border-black/15 px-3 py-1">
-                                <span className="text-xs text-muted">
-                                  {'Per\u00edodo dispon\u00edvel'}
-                                </span>
-
-                                <button
-                                  type="button"
-                                  aria-label={`Agendar atividade: ${day.label}, ${label}`}
-                                  onClick={() => add(day.value, period)}
-                                  className="min-h-11 rounded-lg px-2 text-xs font-semibold text-petroleum hover:bg-sand"
-                                >
-                                  + Agendar atividade
-                                </button>
-                              </div>
-                            )}
+                    <article key={day.value} id={dayId} className="rounded-2xl border border-black/10 bg-white p-3">
+                      <div className="flex items-center gap-2">
+                        <button type="button" aria-expanded={expanded} aria-controls={dayId + '-body'}
+                          onClick={() => {
+                            setSelectedDay(day.value)
+                            setCollapsedDays(previous => expanded
+                              ? [...previous, day.value]
+                              : previous.filter(value => value !== day.value))
+                          }}
+                          className="flex min-h-14 min-w-0 flex-1 items-center gap-3 rounded-xl text-left hover:bg-sand/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-petroleum"
+                        >
+                          <div className={'flex w-14 shrink-0 flex-col items-center rounded-xl px-2 py-2 ' +
+                            (selectedDay === day.value ? 'bg-petroleum text-white' : 'bg-sand text-petroleum')}>
+                            <span className="text-xs capitalize">{day.label.split(',')[0].replace('.', '')}</span>
+                            <span className="text-lg font-bold">{day.value.slice(8, 10)}/{day.value.slice(5, 7)}</span>
                           </div>
-                        )
-                      })}
+                          <div className="min-w-0 flex-1">
+                            <p className="text-sm font-semibold text-petroleum">
+                              Dia {index + 1}{index === 0 ? ' · Chegada' : ''}{index === tripDays.length - 1 ? ' · Retorno' : ''}
+                            </p>
+                            <p className="text-xs text-muted">{confirmedCount} confirmada(s) · {proposedCount} proposta(s)</p>
+                            <div className="mt-1 flex flex-wrap items-center gap-1">
+                              {tripPeriods.map(period => {
+                                const occupancy = periodOccupancy(activeItems, period)
+                                return (
+                                  <span key={period} className={'rounded px-1 py-0.5 text-[10px] font-semibold ' + occupancyStyles[occupancy]}>
+                                    <span aria-hidden="true">{tripPeriodLabels[period]}{occupancySymbols[occupancy]}</span>
+                                    <span className="sr-only">{periods.find(value => value.value === period)?.label}: {occupancyLabels[occupancy]}</span>
+                                  </span>
+                                )
+                              })}
+                              <span className="text-[11px] text-muted">{freeCount}/3 livres</span>
+                            </div>
+                          </div>
+                          <span aria-hidden="true" className="text-lg text-muted">{expanded ? '⌃' : '⌄'}</span>
+                        </button>
+                        <button type="button" aria-label={'Ver programação de ' + day.label}
+                          onClick={() => openDay(day.value)}
+                          className="min-h-11 shrink-0 rounded-lg px-2 text-xs font-semibold text-petroleum hover:bg-sand">
+                          Ver dia ›
+                        </button>
+                      </div>
+
+                      <div id={dayId + '-body'} hidden={!expanded} className="space-y-3">
+                        {periodOrder.map(period => {
+                          const entries = dayItems.filter(item => item.period === period)
+                          const occupancy = periodOccupancy(activeItems, period)
+                          const label = periods.find(value => value.value === period)?.label
+                          if (period === 'all_day' && (entries.length === 0 || onlyAvailable)) return null
+                          if (onlyAvailable && occupancy !== 'free') return null
+                          return (
+                            <div key={period} className="space-y-2 border-t border-black/10 pt-2">
+                              <div className="flex items-center justify-between gap-2">
+                                <h3 className="text-xs font-bold uppercase tracking-wide text-petroleum">{label}</h3>
+                                {occupancy !== 'free' && (
+                                  <button type="button"
+                                    aria-label={'Adicionar outra atividade: ' + day.label + ', ' + label}
+                                    onClick={() => add(day.value, period)}
+                                    className="min-h-11 min-w-11 rounded-lg bg-sand px-2 text-xs font-semibold text-petroleum">
+                                    + Adicionar
+                                  </button>
+                                )}
+                              </div>
+                              {entries.map(item => {
+                                const itemId = 'trip-item-' + item.id
+                                const itemTitle = (
+                                  <>
+                                    <span aria-hidden="true" className={'mt-1.5 h-2 w-2 shrink-0 rounded-full ' +
+                                      (item.status === 'confirmed' ? 'bg-emerald-600' : 'bg-amber-500')} />
+                                    <span className="min-w-0 flex-1 break-words text-sm font-medium text-petroleum">
+                                      {item.start_time && <span className="mr-2 text-xs text-muted">{item.start_time.slice(0, 5)}</span>}
+                                      {item.title}
+                                      {item.status === 'proposed' && <span className="block text-xs text-muted">Proposta</span>}
+                                      {item.status === 'confirmed' && <span className="sr-only">Confirmada</span>}
+                                    </span>
+                                    <span aria-hidden="true" className="text-muted">›</span>
+                                  </>
+                                )
+                                return (
+                                  <div key={item.id} id={itemId} className="rounded-xl bg-sand/30">
+                                    {item.activity_id ? (
+                                      <a href={routeHref('explorar', { origin: 'agenda', activityId: item.activity_id })}
+                                        onClick={event => {
+                                          if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
+                                            rememberTripPosition(day.value, itemId)
+                                          }
+                                        }}
+                                        className="flex min-h-11 items-start gap-2 rounded-xl p-2 hover:bg-sand">
+                                        {itemTitle}
+                                      </a>
+                                    ) : (
+                                      <details>
+                                        <summary className="flex min-h-11 cursor-pointer list-none items-start gap-2 rounded-xl p-2 hover:bg-sand">
+                                          {itemTitle}
+                                        </summary>
+                                        <div className="space-y-2 px-3 pb-3">
+                                          {item.location && <p className="break-words text-sm text-muted">{item.location}</p>}
+                                          {item.notes && <p className="whitespace-pre-wrap break-words text-sm text-muted">{item.notes}</p>}
+                                          {item.author && <p className="text-xs text-muted">Proposta por {item.author}</p>}
+                                          <AgendaDetailsSummary item={item} />
+                                        </div>
+                                      </details>
+                                    )}
+                                  </div>
+                                )
+                              })}
+                              {entries.length === 0 && occupancy !== 'free' && (
+                                <p className="pb-2 text-xs text-muted">
+                                  {activeItems.some(item => item.period === 'all_day' && visible.includes(item))
+                                    ? 'Atividade de dia inteiro'
+                                    : 'Proposta no planejamento'}
+                                </p>
+                              )}
+                              {occupancy === 'free' && (
+                                <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-dashed border-black/15 px-3 py-1">
+                                  <span className="text-xs text-muted">Período disponível</span>
+                                  <button type="button"
+                                    aria-label={'Agendar atividade: ' + day.label + ', ' + label}
+                                    onClick={() => add(day.value, period)}
+                                    className="min-h-11 rounded-lg px-2 text-xs font-semibold text-petroleum hover:bg-sand">
+                                    + Agendar atividade
+                                  </button>
+                                </div>
+                              )}
+                            </div>
+                          )
+                        })}
+                      </div>
                     </article>
                   )
                 })}
@@ -1109,8 +1281,15 @@ function AgendaContent({
           onSaved={saved => {
             setMode('planning')
             if (editor.type !== 'edit' && editor.period) {
-              if (saved.day) selectDay(saved.day)
               setAgendaView('trip')
+              if (saved.day) {
+                setSelectedDay(saved.day)
+                setCollapsedDays(previous => previous.filter(value => value !== saved.day))
+                if (onlyAvailable || saved.day !== editor.day) {
+                  setOnlyAvailable(false)
+                  setTripJump({ day: saved.day })
+                }
+              }
             } else if (saved.day) {
               openDay(saved.day)
             }

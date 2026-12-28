@@ -1781,3 +1781,47 @@ Escopo preservado:
 - Catalogo, enriquecimento e dependencias.
 - E10.1C.1 permanece suspensa.
 - Pendencias operacionais e Safari/iPhone preservadas.
+
+## E16 - UX mobile da viagem
+
+Atualizado: 2026-12-28 14:48:14 -03:00.
+
+### Consolidacao E15
+
+- Commit funcional: 82bd572459b7d922db90275629ac83e65c20e754.
+- Deploy 52324588764 aprovado.
+- Frontend HTTP 200 e SHA256 dos bundles confirmados.
+- E15.4: homologacao funcional em producao aprovada 7/7.
+- Agrupamento, disponibilidade, agendamento, predefinicao
+  de data e periodo, retorno contextual e layout mobile
+  aprovados pelo desenvolvedor.
+- Persistencia documental incorporada nesta etapa.
+- Sincronizacao do indice global permanece pendente.
+
+### Implementacao E16
+
+- E16.1: navegacao rapida entre datas.
+- E16.2: dias recolhiveis e indicadores de ocupacao.
+- E16.3: acesso aos detalhes e recuperacao da rolagem.
+- E16.4: agendamento adicional em periodos ocupados.
+- E16.5: filtro de disponibilidade.
+- Alteracao funcional exclusiva em Agenda.tsx.
+- Blob validado: a1ba4687f9c246382fa751bdf44f2c1f35e0a931.
+- Lint sem erros ou avisos.
+- TypeScript e build Vite aprovados.
+- Homologacao local dispensada por autorizacao expressa,
+  considerando o impedimento de autenticacao da E15.
+- E16.6: publicacao autorizada neste commit.
+- Bundle JS esperado: assets/index-5b0Zt1lg.js.
+- Bundle CSS esperado: assets/index-pDZj6yju.css.
+- Deploy e integridade publica a confirmar pelo relatorio.
+
+### Proximos passos
+
+- E16.7: homologacao funcional em producao.
+- Consolidar checkpoint apos aceitacao funcional.
+- Sincronizar Airtable somente mediante comando autorizado
+  e consulta ao protocolo ativo.
+- E10.1C.1 permanece suspensa.
+- Preservar pendencias operacionais e Safari/iPhone.
+- Backend, banco, autenticacao e infraestrutura inalterados.

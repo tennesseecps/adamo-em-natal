@@ -1039,3 +1039,41 @@ Data: 2026-12-28 12:19:51 -03:00.
 
 Proximo passo:
 E15.4 - homologacao funcional em producao.
+
+## E16 - UX mobile da viagem
+
+Data: 2026-12-28 14:48:14 -03:00.
+
+### Encerramento funcional E15
+
+- Publicacao em 28/12/2026.
+- Commit: 82bd572459b7d922db90275629ac83e65c20e754.
+- Deploy: 52324588764.
+- Publicacao e verificacao: 48,53 segundos.
+- HTTP 200 e integridade SHA256 dos bundles aprovados.
+- Homologacao funcional posterior: 7/7, sem ressalvas
+  informadas pelo desenvolvedor.
+
+### E16.1-E16.5
+
+- Implementacao local em 28/12/2026, as 14:46:49 BRT.
+- Navegacao temporal, dias recolhiveis, ocupacao,
+  detalhes, recuperacao da rolagem, agendamento
+  em periodos ocupados e filtro de disponibilidade.
+- Um arquivo funcional alterado.
+- Diff: 335 insercoes e 156 exclusoes.
+- Blob: a1ba4687f9c246382fa751bdf44f2c1f35e0a931.
+- Lint e build aprovados em 3,4 segundos de operacao.
+- Fluxo de agendamento E15 preservado no codigo.
+- Homologacao local dispensada pelo desenvolvedor,
+  considerando impedimento anterior de autenticacao.
+
+### E16.6
+
+- Publicacao autorizada com documentacao no mesmo commit.
+- Deploy e verificacao publica a confirmar pelo relatorio.
+- Homologacao funcional E16 ainda pendente.
+- Nenhuma alteracao no backend, banco ou Airtable.
+
+Proximo passo:
+E16.7 - homologacao funcional em producao.
