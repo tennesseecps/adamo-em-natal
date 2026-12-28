@@ -1747,3 +1747,37 @@ Branch operacional: main.
   mediante consulta ao protocolo ativo.
 - E10.1C.1 permanece suspensa ate nova autorizacao.
 - Acompanhar pendencias operacionais separadamente.
+
+## E15 - Disponibilidade por periodo
+
+Atualizado: 2026-12-28 12:19:51 -03:00.
+
+- E15.1: implementacao local concluida em 28/12/2026.
+- Visao Viagem organizada por manha, tarde e noite.
+- Atividades de dia inteiro preservadas.
+- Periodos sem atividades ativas apresentam atalho
+  Agendar atividade.
+- Propostas pendentes consideradas na disponibilidade,
+  inclusive quando ocultas pelo modo Oficial.
+- Reutilizacao do seletor e formulario existentes,
+  com data e periodo predefinidos.
+- Retorno a visao Viagem previsto apos salvamento
+  iniciado pelo novo atalho.
+- Navegacao para a programacao diaria preservada.
+- Lint: zero erros e avisos.
+- TypeScript e build Vite aprovados.
+- E15.2: homologacao local dispensada pelo desenvolvedor
+  devido a impedimento de autenticacao local.
+- E15.3: publicacao autorizada neste commit.
+- Bundle JS esperado: assets/index-B-0xQ_kR.js.
+- Bundle CSS esperado: assets/index-CltUH2G2.css.
+- Resultado do deploy a confirmar pelo relatorio.
+- E15.4: homologacao funcional em producao pendente.
+- E15.5: sincronizacao CP005 posterior a verificacao
+  e aceitacao funcional, mediante protocolo ativo.
+
+Escopo preservado:
+- Backend, SQLite, autenticacao e infraestrutura.
+- Catalogo, enriquecimento e dependencias.
+- E10.1C.1 permanece suspensa.
+- Pendencias operacionais e Safari/iPhone preservadas.

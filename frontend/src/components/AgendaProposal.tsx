@@ -18,6 +18,7 @@ interface DialogProps {
   activity?: ProposalActivity
   item?: AgendaItem
   initialDay?: string
+  initialPeriod?: Period
   adminEnabled?: boolean
   onClose: () => void
   onSaved?: (item: AgendaItem) => void
@@ -30,6 +31,7 @@ export function AgendaProposalDialog({
   activity,
   item,
   initialDay,
+  initialPeriod,
   adminEnabled = false,
   onClose,
   onSaved,
@@ -43,7 +45,7 @@ export function AgendaProposalDialog({
   )
   const [day, setDay] = useState(item?.day ?? initialDay ?? '')
   const [period, setPeriod] = useState<Period | ''>(
-    item?.period ?? '',
+    item?.period ?? initialPeriod ?? '',
   )
   const [time, setTime] = useState(item?.start_time ?? '')
   const [location, setLocation] = useState(

@@ -1016,3 +1016,26 @@ Persistencia:
 Proximo passo:
 Confirmar deploy e sincronizar o indice global.
 E10.1C.1 permanece suspensa.
+
+## E15 - Disponibilidade por periodo
+
+Data: 2026-12-28 12:19:51 -03:00.
+
+- E15.1 iniciada em 28/12/2026 as 12:09:27 BRT.
+- Implementacao e validacao estatica: 10,75 segundos.
+- Dois arquivos funcionais alterados.
+- Lint sem erros ou avisos; build aprovado.
+- Agrupamento temporal e atalho de agendamento.
+- Formulario existente reutilizado com initialPeriod.
+- Tratamento de atividades de dia inteiro e propostas.
+- E15.2: tentativa de homologacao local impedida
+  pela autenticacao; causa nao investigada.
+- Desenvolvedor dispensou a homologacao local
+  e autorizou validacao diretamente em producao.
+- E15.3: codigo e documentacao publicados em commit unico.
+- Deploy e bundles publicos a verificar nesta operacao.
+- Aceitacao funcional permanece pendente.
+- Nenhuma alteracao no backend, banco ou infraestrutura.
+
+Proximo passo:
+E15.4 - homologacao funcional em producao.
