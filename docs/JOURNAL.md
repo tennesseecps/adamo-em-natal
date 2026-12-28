@@ -1077,3 +1077,60 @@ Data: 2026-12-28 14:48:14 -03:00.
 
 Proximo passo:
 E16.7 - homologacao funcional em producao.
+
+## CP005 - Consolidacao E15/E16
+
+Data: 2026-12-28 15:28:05 -03:00.
+
+### E15 - Disponibilidade por periodo
+
+- Commit: 82bd572459b7d922db90275629ac83e65c20e754.
+- Deploy: 52324588764, success.
+- HTTP 200 e integridade publica SHA256 confirmados.
+- Publicacao e verificacao: 48,53 segundos.
+- Homologacao funcional reportada: 7/7.
+
+### E16 - UX mobile da viagem
+
+- Implementacao local: 3,4 segundos.
+- Commit: 0349215d52b466a8abe4ea9bafb0edbb2eed6652.
+- Deploy: 52351189319, success.
+- Job build: 13 segundos.
+- Job deploy: 8 segundos.
+- Publicacao e verificacao: 48,25 segundos.
+- Conclusao E16.6: 2026-12-28T14:49:00.0242478-03:00.
+- Frontend HTTP 200.
+- SHA256 dos bundles publicos identicos aos locais.
+- Worktree limpa apos publicacao.
+
+### E16.7 - Homologacao funcional
+
+Resultado informado pelo desenvolvedor: 11/11 PASS.
+
+1. Navegacao rapida entre todas as datas.
+2. Faixa de datas acessivel durante a rolagem.
+3. Expansao e recolhimento dos dias.
+4. Indicadores de ocupacao corretos.
+5. Acesso direto aos detalhes.
+6. Retorno preservando a posicao de rolagem.
+7. Agendamento adicional em periodos ocupados.
+8. Agendamento em periodos vazios preservado.
+9. Filtro de periodos disponiveis.
+10. Propostas e atividades de dia inteiro consideradas.
+11. Layout e areas de toque adequados no celular.
+
+Nenhuma ressalva informada.
+
+### E16.8 - Consolidacao documental
+
+- CP005 consolida E15 e E16.
+- Preservacao integral dos registros anteriores.
+- Homologacao local dispensada por autorizacao
+  expressa diante do impedimento de autenticacao.
+- A aceitacao reportada nao equivale a certificacao
+  independente em todos os dispositivos.
+- Nenhuma nova alteracao funcional.
+- Nenhuma alteracao no backend, banco ou Airtable.
+- Pendencias operacionais e Safari/iPhone preservadas.
+- E10.1C.1 permanece suspensa.
+- Sincronizacao do indice global em etapa posterior.

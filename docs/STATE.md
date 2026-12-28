@@ -1825,3 +1825,77 @@ Atualizado: 2026-12-28 14:48:14 -03:00.
 - E10.1C.1 permanece suspensa.
 - Preservar pendencias operacionais e Safari/iPhone.
 - Backend, banco, autenticacao e infraestrutura inalterados.
+
+## CP005 - Consolidacao E15 e E16
+
+Projeto: PRJ-007 - Adamo em Natal.
+Atualizado: 2026-12-28 15:28:05 -03:00.
+Branch operacional: main.
+
+Esta secao consolida o estado vigente e supera as
+pendencias historicas de publicacao e homologacao
+registradas nas secoes E15 e E16.
+
+### E15 - Encerrada funcionalmente
+
+- Disponibilidade e agendamento por periodo.
+- Commit funcional:
+  82bd572459b7d922db90275629ac83e65c20e754.
+- Deploy 52324588764: success.
+- Frontend HTTP 200 e integridade SHA256 confirmada.
+- Homologacao funcional em producao: 7/7.
+- Homologacao local dispensada por impedimento
+  de autenticacao e autorizacao do desenvolvedor.
+
+### E16 - Encerrada funcionalmente
+
+- E16.1: navegacao rapida entre datas.
+- E16.2: dias recolhiveis e indicadores de ocupacao.
+- E16.3: detalhes e recuperacao da rolagem.
+- E16.4: agendamento em periodos ocupados.
+- E16.5: filtro de disponibilidade.
+- E16.6: publicacao concluida e verificada.
+- E16.7: homologacao funcional em producao, 11/11.
+- Nenhuma ressalva funcional informada.
+- Commit funcional:
+  0349215d52b466a8abe4ea9bafb0edbb2eed6652.
+- Deploy 52351189319: success.
+- Frontend HTTP 200.
+- Lint e build aprovados.
+- Integridade SHA256 dos bundles publicos confirmada.
+- JS: assets/index-5b0Zt1lg.js.
+- SHA256 JS:
+  23559737043A7E60EFEC170964CF7F3FB4D64B102A7DFC86F2C749825351C910
+- CSS: assets/index-pDZj6yju.css.
+- SHA256 CSS:
+  60F132B1E9AEC428DED04336CE3A446FB2D7E2D24DA551AC61882CA3FFE159D9
+
+### Pendencias preservadas
+
+- E10.1C.1 permanece suspensa ate autorizacao.
+- Retorno dos usuarios reais em dispositivos pessoais.
+- Causa das falhas especificas Safari/BrowserStack
+  permanece indeterminada.
+- Reabrir investigacao movel somente mediante
+  evidencia concreta de falha.
+- Homologacao da recuperacao apos reboot.
+- Recuperacao automatica apos falta de energia.
+- Backup recorrente e recuperacao de desastre.
+- Simulacao de contingencia.
+- Homologacao real dos comandos prod-start/prod-stop.
+- Restauracao durante a migracao permanece validada.
+- Manter um backend ativo, uma base autoritativa
+  e um conector de producao ativo.
+- Nao reinicializar producao sem backup atualizado
+  e janela de manutencao.
+
+### Persistencia e continuidade
+
+- E16.8: consolidacao documental do CP005.
+- Nenhuma nova alteracao funcional.
+- Backend, banco, catalogo e infraestrutura preservados.
+- Sincronizacao Airtable pendente de autorizacao
+  e consulta ao protocolo ativo.
+- Confirmacao do commit documental pelo relatorio
+  de publicacao.
+- Proxima frente funcional a definir pelo desenvolvedor.
