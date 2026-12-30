@@ -1899,3 +1899,22 @@ registradas nas secoes E15 e E16.
 - Confirmacao do commit documental pelo relatorio
   de publicacao.
 - Proxima frente funcional a definir pelo desenvolvedor.
+
+## E17 - Acesso privado de visitante (2026-12-30)
+
+- E17.1A-E: autenticacao, sessao de visitante revogavel,
+  agenda confirmada somente leitura e configuracao opcional
+  de VIEWER_ACCESS_CODE, sem nova migracao SQLite.
+- Homologacao integrada isolada E17.1E: PASS,
+  inclusive 17 operacoes bloqueadas, regressao de perfis
+  anteriores e persistencia no navegador.
+- E17.1F-R1: acesso por link com chave no fragmento,
+  limpeza da URL e protecao dos perfis existentes.
+  Testes isolados, lint e build: PASS.
+- Homologacao visual adicional isolada dispensada pelo
+  desenvolvedor; validar o novo link em producao.
+- Publicacao sequencial: backend antes do frontend.
+  Deploy e homologacao em producao ainda pendentes.
+- CP006 somente apos homologacao. Pendencias anteriores
+  permanecem preservadas.
+- Nao registrar chaves, tokens ou links privados no repo.

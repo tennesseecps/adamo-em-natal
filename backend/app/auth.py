@@ -1,4 +1,5 @@
 import hashlib
+import hmac
 import time
 from collections import deque
 from threading import Lock
@@ -58,7 +59,7 @@ MAX_FAILED_ATTEMPTS = 10
 ATTEMPT_WINDOW = 60
 
 
-def access_role(code):
+def access_role(code, validator=check_access_code):
     with ATTEMPTS_LOCK:
         current = time.monotonic()
 
@@ -82,7 +83,7 @@ def access_role(code):
             )
 
         try:
-            return check_access_code(code)
+            return validator(code)
         except HTTPException as exc:
             if exc.status_code == 401:
                 FAILED_ATTEMPTS.append(current)
@@ -213,3 +214,65 @@ def logout(
             conn.close()
 
     return {"status": "ok"}
+
+
+# Visitor tokens are intentionally separate from participant sessions.
+# Use a randomly generated, high-entropy VIEWER_ACCESS_CODE (at least 32 chars).
+def viewer_key():
+    code = os.getenv("VIEWER_ACCESS_CODE", "")
+    if len(code) < 32 or code in (
+        os.getenv("ADMIN_ACCESS_CODE", ""),
+        os.getenv("GROUP_ACCESS_CODE", ""),
+    ):
+        raise HTTPException(401, "Viewer access unavailable")
+    return code.encode("utf-8")
+
+
+def check_viewer_code(code):
+    if not secrets.compare_digest(code.encode("utf-8"), viewer_key()):
+        raise HTTPException(401, "Invalid access code")
+    return "viewer"
+
+
+def viewer_signature(payload, key):
+    return hmac.new(key, b"adamo-viewer-v1:" + payload.encode("ascii"), hashlib.sha256).hexdigest()
+
+
+def issue_viewer_token():
+    key = viewer_key()
+    expiry = int((now() + timedelta(days=SESSION_DAYS)).timestamp())
+    payload = f"viewer.v1.{expiry}.{secrets.token_hex(16)}"
+    return {
+        "token": f"{payload}.{viewer_signature(payload, key)}",
+        "expires_at": datetime.fromtimestamp(expiry, timezone.utc).isoformat(),
+    }
+
+
+def require_viewer(credentials: HTTPAuthorizationCredentials | None = Depends(bearer)):
+    key = viewer_key()
+    token = credentials.credentials if credentials else ""
+    parts = token.split(".")
+    if len(parts) != 5 or parts[:2] != ["viewer", "v1"]:
+        raise HTTPException(401, "Invalid viewer session")
+    expiry, nonce, signature = parts[2:]
+    if (not expiry.isascii() or not expiry.isdigit() or len(expiry) > 12
+        or len(nonce) != 32 or len(signature) != 64
+        or any(c not in "0123456789abcdef" for c in nonce + signature)):
+        raise HTTPException(401, "Invalid viewer session")
+    payload = ".".join(parts[:4])
+    if not secrets.compare_digest(signature, viewer_signature(payload, key)):
+        raise HTTPException(401, "Invalid viewer session")
+    if int(expiry) <= now().timestamp():
+        raise HTTPException(401, "Expired viewer session")
+    return {"role": "viewer"}
+
+
+@router.post("/viewer/login")
+def viewer_login(request: AccessRequest):
+    access_role(request.code, check_viewer_code)
+    return issue_viewer_token()
+
+
+@router.get("/viewer/me")
+def viewer_me(user=Depends(require_viewer)):
+    return user

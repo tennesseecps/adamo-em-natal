@@ -11,6 +11,7 @@ services:
       CORS_ORIGIN: https://tennesseecps.github.io
       GROUP_ACCESS_CODE: ${GROUP_ACCESS_CODE:?Required}
       ADMIN_ACCESS_CODE: ${ADMIN_ACCESS_CODE:?Required}
+      VIEWER_ACCESS_CODE: ${VIEWER_ACCESS_CODE:-}
     volumes:
       - adamo_data:/data
     networks:

@@ -1134,3 +1134,18 @@ Nenhuma ressalva informada.
 - Pendencias operacionais e Safari/iPhone preservadas.
 - E10.1C.1 permanece suspensa.
 - Sincronizacao do indice global em etapa posterior.
+
+## 2026-12-30 - E17.1 e preparacao da publicacao E17.2
+
+- Autenticacao exclusiva para visitante, sessao de 90 dias
+  revogavel por rotacao do codigo; sem migracao SQLite.
+- API de agenda confirmada com campos permitidos.
+- Frontend somente leitura com UX E16 preservada.
+- E17.1E integrada: PASS, 17 operacoes bloqueadas,
+  perfis existentes preservados e limpeza concluida.
+- E17.1F-R1: link privado, captura e limpeza do fragmento;
+  testes de unidade, lint e build aprovados no Ryzen.
+- Validacao adicional local do link dispensada por decisao
+  do desenvolvedor. Homologacao em producao pendente.
+- Publicar backend primeiro; frontend somente depois
+  da verificacao da API. CP006 apos homologacao.

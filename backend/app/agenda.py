@@ -4,7 +4,7 @@ from typing import Literal
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel, Field, field_validator, model_validator
 
-from app.auth import current_user, require_admin
+from app.auth import current_user, require_admin, require_viewer
 from app.collaboration import database, validate_activity
 
 router = APIRouter(prefix="/agenda", tags=["agenda"])
@@ -133,6 +133,28 @@ def list_agenda(user=Depends(current_user)):
             """
         ).fetchall()
 
+        return [dict(row) for row in rows]
+
+
+@router.get("/viewer")
+def list_viewer_agenda(user=Depends(require_viewer)):
+    with database() as conn:
+        rows = conn.execute(
+            """
+            SELECT id, activity_id, title, day, period,
+                   start_time, end_time, location, status, address
+            FROM agenda
+            WHERE status = 'confirmed'
+            ORDER BY day,
+                CASE period
+                    WHEN 'all_day' THEN 0
+                    WHEN 'morning' THEN 1
+                    WHEN 'afternoon' THEN 2
+                    WHEN 'evening' THEN 3
+                END,
+                start_time, id
+            """
+        ).fetchall()
         return [dict(row) for row in rows]
 
 
