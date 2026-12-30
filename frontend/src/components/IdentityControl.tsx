@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { useAuth } from '../lib/authContext'
 
 export function IdentityControl() {
-  const { session, checking, identify, signOut } = useAuth()
+  const { session, viewerSession, checking, identify, signOut } = useAuth()
   const [open, setOpen] = useState(false)
   const [busy, setBusy] = useState(false)
 
@@ -22,7 +22,7 @@ export function IdentityControl() {
     return <span className="text-xs text-muted">...</span>
   }
 
-  if (!session) {
+  if (!session && !viewerSession) {
     return (
       <button
         type="button"
@@ -42,12 +42,12 @@ export function IdentityControl() {
         onClick={() => setOpen(value => !value)}
         className="min-h-11 rounded-xl bg-sand px-3 text-xs font-semibold text-petroleum sm:text-sm"
       >
-        {session.participant.name} &#9662;
+        {session?.participant.name ?? 'Visitante'} &#9662;
       </button>
 
       {open && (
         <div className="absolute right-0 top-full z-[60] mt-2 w-48 rounded-xl border border-black/10 bg-white p-2 shadow-lg">
-          {session.participant.role === 'admin' && (
+          {session?.participant.role === 'admin' && (
             <p className="px-3 py-2 text-xs text-muted">
               Administrador
             </p>
@@ -59,7 +59,7 @@ export function IdentityControl() {
             onClick={() => void leave(true)}
             className="min-h-11 w-full rounded-lg px-3 text-left text-sm hover:bg-sand"
           >
-            Trocar participante
+            {viewerSession ? 'Trocar acesso' : 'Trocar participante'}
           </button>
 
           <button

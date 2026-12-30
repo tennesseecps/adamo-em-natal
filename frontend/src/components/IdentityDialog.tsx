@@ -1,12 +1,13 @@
 import { useEffect, useRef, useState } from 'react'
 import type { FormEvent } from 'react'
-import type { Participant, Session } from '../lib/auth'
-import { listParticipants, login } from '../lib/auth'
+import type { Participant, Session, ViewerSession } from '../lib/auth'
+import { listParticipants, login, loginViewer } from '../lib/auth'
 import { Button } from './ui'
 
 interface Props {
   onClose: () => void
   onLogin: (session: Session) => void
+  onViewerLogin: (session: ViewerSession) => void
 }
 
 function errorMessage(error: unknown) {
@@ -27,9 +28,10 @@ function errorMessage(error: unknown) {
   return 'N\u00e3o foi poss\u00edvel conectar. Tente novamente.'
 }
 
-export function IdentityDialog({ onClose, onLogin }: Props) {
+export function IdentityDialog({ onClose, onLogin, onViewerLogin }: Props) {
   const dialog = useRef<HTMLDialogElement>(null)
   const [code, setCode] = useState('')
+  const [viewer, setViewer] = useState(false)
   const [showCode, setShowCode] = useState(false)
   const [participants, setParticipants] = useState<Participant[]>([])
   const [busy, setBusy] = useState(false)
@@ -48,7 +50,13 @@ export function IdentityDialog({ onClose, onLogin }: Props) {
     setBusy(true)
 
     try {
-      setParticipants(await listParticipants(code.trim()))
+      if (viewer) {
+        const session = await loginViewer(code.trim())
+        setCode('')
+        onViewerLogin(session)
+      } else {
+        setParticipants(await listParticipants(code.trim()))
+      }
     } catch (err) {
       setError(errorMessage(err))
     } finally {
@@ -106,6 +114,11 @@ export function IdentityDialog({ onClose, onLogin }: Props) {
             {'Informe o c\u00f3digo de acesso para participar da organiza\u00e7\u00e3o da viagem.'}
           </p>
 
+          <label className="flex items-center gap-2 text-sm">
+            <input type="checkbox" checked={viewer} disabled={busy}
+              onChange={event => { setViewer(event.target.checked); setError(''); setCode('') }} />
+            Somente visualizar a agenda
+          </label>
           <label className="block text-sm font-semibold">
             {'C\u00f3digo de acesso'}
             <input

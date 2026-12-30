@@ -2,6 +2,7 @@ import { Agenda } from './pages/Agenda'
 import { Ranking } from './pages/Ranking'
 import { CollaborationProvider } from './components/CollaborationProvider'
 import { Favorites } from './pages/Favorites'
+import { useAuth } from './lib/authContext'
 import { AuthProvider } from './components/AuthProvider'
 import { IdentityControl } from './components/IdentityControl'
 import { useEffect, useState } from 'react'
@@ -31,7 +32,11 @@ const placeholders = {
 }
 
 function AppContent() {
+  const { viewerSession } = useAuth()
   const [route, setRoute] = useState(readRoute)
+  useEffect(() => {
+    if (viewerSession && route.page !== 'agenda') window.location.hash = routeHref('agenda')
+  }, [viewerSession, route.page])
   const [catalog, setCatalog] = useState<Catalog | null>(null)
   const [error, setError] = useState('')
   const [attempt, setAttempt] = useState(0)
@@ -96,7 +101,7 @@ function AppContent() {
     <div className="min-h-screen">
       <header className="border-b border-black/5 bg-ivory">
         <div className="app-shell flex min-h-20 items-center justify-between gap-2 py-3 md:flex-wrap md:gap-4">
-          <a href={routeHref('inicio')} className="shrink-0">
+          <a href={routeHref(viewerSession ? 'agenda' : 'inicio')} className="shrink-0">
             <p className="text-[10px] font-bold uppercase tracking-[0.18em] text-muted">
               Nosso guia de viagem
             </p>
@@ -104,13 +109,13 @@ function AppContent() {
               Adamo em Natal
             </p>
           </a>
-          <Navigation active={route.page} />
+          {!viewerSession && <Navigation active={route.page} />}
           <IdentityControl />
         </div>
       </header>
 
       <main className="app-shell pb-28 pt-5 md:pb-12 md:pt-8">
-        {route.page === 'inicio' || route.page === 'explorar' || route.page === 'favoritos' || route.page === 'ranking' || route.page === 'agenda' ? (
+        {viewerSession || route.page === 'inicio' || route.page === 'explorar' || route.page === 'favoritos' || route.page === 'ranking' || route.page === 'agenda' ? (
           error ? (
             <div className="space-y-4 text-center" role="alert">
               <EmptyState
@@ -128,6 +133,8 @@ function AppContent() {
             <p role="status" className="py-12 text-center text-muted">
               Carregando experiências...
             </p>
+          ) : viewerSession ? (
+            <Agenda catalog={catalog} />
           ) : route.page === 'inicio' ? (
             <Home catalog={catalog} />
           ) : route.page === 'ranking' ? (

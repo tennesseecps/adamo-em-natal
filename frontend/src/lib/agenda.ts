@@ -54,6 +54,18 @@ export interface AgendaItem extends Omit<AgendaInput, 'day' | 'period'> {
   address: string | null
 }
 
+export async function loadViewerAgenda(token: string, signal?: AbortSignal): Promise<AgendaItem[]> {
+  const rows = await authenticatedRequest<Pick<AgendaItem, 'id' | 'activity_id' | 'title' | 'day' | 'period' | 'start_time' | 'end_time' | 'location' | 'status' | 'address'>[]>(token, '/agenda/viewer', { signal })
+  return rows.filter(row => row.status === 'confirmed').map(row => ({
+    id: row.id, activity_id: row.activity_id, title: row.title, day: row.day,
+    period: row.period, start_time: row.start_time, end_time: row.end_time,
+    location: row.location, address: row.address, status: 'confirmed',
+    notes: null, author: null, proposed_by: null, created_at: '',
+    estimated_cost_cents: null, reservation_status: null, cost_type: 'unknown',
+    participant_count: 0, reservation_contact: null,
+  }))
+}
+
 export function loadAgenda(token: string, signal?: AbortSignal) {
   return authenticatedRequest<AgendaItem[]>(
     token, '/agenda', { signal },

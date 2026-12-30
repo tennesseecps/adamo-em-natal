@@ -147,7 +147,7 @@ const fieldClass =
   'min-h-11 w-full rounded-xl border border-black/15 bg-white px-3 py-2 text-sm'
 
 export function Agenda({ catalog }: { catalog: Catalog }) {
-  const { session, checking, identify } = useAuth()
+  const { session, viewerSession, checking, identify } = useAuth()
 
   return (
     <div className="space-y-5">
@@ -160,7 +160,7 @@ export function Agenda({ catalog }: { catalog: Catalog }) {
         <p role="status" className="text-sm text-muted">
           Carregando...
         </p>
-      ) : !session ? (
+      ) : !session && !viewerSession ? (
         <Card className="space-y-4 p-6 text-center">
           <p className="text-sm text-muted">
             Identifique-se para consultar e organizar a agenda.
@@ -169,10 +169,10 @@ export function Agenda({ catalog }: { catalog: Catalog }) {
         </Card>
       ) : (
         <AgendaContent
-          key={session.token}
+          key={session?.token ?? viewerSession?.token}
           catalog={catalog}
-          token={session.token}
-          participantId={session.participant.id}
+          token={session?.token ?? viewerSession?.token ?? ''}
+          participantId={session?.participant.id ?? -1}
         />
       )}
     </div>
@@ -189,10 +189,11 @@ function AgendaContent({
   participantId: number
 }) {
   const { items, error, loading, reload } = useAgenda()
-  const { session, signOut, identify } = useAuth()
+  const { session, viewerSession, signOut, identify } = useAuth()
+  const viewer = Boolean(viewerSession)
   const isAdmin = session?.participant.role === 'admin'
 
-  const [mode, setMode] = useState<Mode>(initialAgendaMode)
+  const [mode, setMode] = useState<Mode>(() => viewer ? 'official' : initialAgendaMode())
   const [selectedDay, setSelectedDay] = useState(initialAgendaDay)
   const [agendaView, setAgendaView] = useState<AgendaView>(
     () => readAgendaPreference(agendaViewKey) === 'trip'
@@ -296,8 +297,8 @@ function AgendaContent({
   }, [selectedDay])
 
   useEffect(() => {
-    saveAgendaPreference(agendaModeKey, mode)
-  }, [mode])
+    if (!viewer) saveAgendaPreference(agendaModeKey, mode)
+  }, [mode, viewer])
 
   useEffect(() => {
     if (mode === 'finance') return
@@ -347,6 +348,7 @@ function AgendaContent({
   useEffect(() => {
     const controller = new AbortController()
 
+    if (viewer) return () => controller.abort()
     loadRanking(token, controller.signal)
       .then(result => {
         if (!controller.signal.aborted) {
@@ -359,7 +361,7 @@ function AgendaContent({
       })
 
     return () => controller.abort()
-  }, [token, revision])
+  }, [token, revision, viewer])
 
   const rankingMap = new Map(
     ranking.map(item => [item.activity_id, item]),
@@ -399,7 +401,7 @@ function AgendaContent({
   )
 
   async function administer(item: AgendaItem, action: AdminAgendaAction) {
-    if (busyId !== null) return
+    if (viewer || busyId !== null) return
 
     const questions: Partial<Record<AdminAgendaAction, string>> = {
       confirm: 'Confirmar esta atividade? As propostas alternativas serao descartadas.',
@@ -471,12 +473,14 @@ function AgendaContent({
   }
 
   function add(day?: string, period?: Period) {
+    if (viewer) return
     setFeedback('')
     setFailure('')
     setEditor({ type: 'new', day, period })
   }
 
   async function withdraw(item: AgendaItem) {
+    if (viewer) return
     setBusyId(item.id)
     setFailure('')
     setFeedback('')
@@ -511,7 +515,7 @@ function AgendaContent({
             { value: 'planning', label: 'Planejamento' },
             { value: 'official', label: 'Oficial' },
             { value: 'finance', label: 'Custos' },
-          ] as const).map(option => (
+          ] as const).filter(option => !viewer || option.value === 'official').map(option => (
             <button
               key={option.value}
               type="button"
@@ -544,13 +548,13 @@ function AgendaContent({
         </div>
 
         <div className="flex flex-wrap gap-2">
-          <Button onClick={() => add(
+          {!viewer && (<Button onClick={() => add(
             mode === 'finance' || agendaView === 'trip'
               ? undefined
               : selectedDay,
           )}>
             + Adicionar atividade
-          </Button>
+          </Button>)}
           <Button variant="secondary" onClick={refresh}>
             Atualizar
           </Button>
@@ -771,7 +775,7 @@ function AgendaContent({
                     </Tag>
                   </div>
 
-                  {item.activity_id ? (
+                  {!viewer && item.activity_id ? (
                     <a
                       href={routeHref('explorar', {
                         origin: 'agenda',
@@ -798,7 +802,7 @@ function AgendaContent({
                       {item.notes}
                     </p>
                   )}
-                  <AgendaDetailsSummary item={item} />
+                  {viewer ? (item.address && <p className="text-sm text-muted">{item.address}</p>) : <AgendaDetailsSummary item={item} />}
                   {adminControls(item)}
                 </Card>
               ))}
@@ -826,7 +830,7 @@ function AgendaContent({
                     <p className="text-xs text-muted">
                       {item.day ?? 'Data a definir'}
                     </p>
-                    <AgendaDetailsSummary item={item} />
+                    {viewer ? (item.address && <p className="text-sm text-muted">{item.address}</p>) : <AgendaDetailsSummary item={item} />}
                   {adminControls(item)}
                   </Card>
                 ))}
@@ -958,14 +962,12 @@ function AgendaContent({
                             <div key={period} className="space-y-2 border-t border-black/10 pt-2">
                               <div className="flex items-center justify-between gap-2">
                                 <h3 className="text-xs font-bold uppercase tracking-wide text-petroleum">{label}</h3>
-                                {occupancy !== 'free' && (
-                                  <button type="button"
+                                {!viewer && occupancy !== 'free' && (<button type="button"
                                     aria-label={'Adicionar outra atividade: ' + day.label + ', ' + label}
                                     onClick={() => add(day.value, period)}
                                     className="min-h-11 min-w-11 rounded-lg bg-sand px-2 text-xs font-semibold text-petroleum">
                                     + Adicionar
-                                  </button>
-                                )}
+                                  </button>)}
                               </div>
                               {entries.map(item => {
                                 const itemId = 'trip-item-' + item.id
@@ -984,7 +986,7 @@ function AgendaContent({
                                 )
                                 return (
                                   <div key={item.id} id={itemId} className="rounded-xl bg-sand/30">
-                                    {item.activity_id ? (
+                                    {!viewer && item.activity_id ? (
                                       <a href={routeHref('explorar', { origin: 'agenda', activityId: item.activity_id })}
                                         onClick={event => {
                                           if (!event.ctrlKey && !event.metaKey && !event.shiftKey && !event.altKey) {
@@ -1003,7 +1005,7 @@ function AgendaContent({
                                           {item.location && <p className="break-words text-sm text-muted">{item.location}</p>}
                                           {item.notes && <p className="whitespace-pre-wrap break-words text-sm text-muted">{item.notes}</p>}
                                           {item.author && <p className="text-xs text-muted">Proposta por {item.author}</p>}
-                                          <AgendaDetailsSummary item={item} />
+                                          {viewer ? (item.address && <p className="text-sm text-muted">{item.address}</p>) : <AgendaDetailsSummary item={item} />}
                                         </div>
                                       </details>
                                     )}
@@ -1020,12 +1022,12 @@ function AgendaContent({
                               {occupancy === 'free' && (
                                 <div className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-dashed border-black/15 px-3 py-1">
                                   <span className="text-xs text-muted">Período disponível</span>
-                                  <button type="button"
+                                  {!viewer && (<button type="button"
                                     aria-label={'Agendar atividade: ' + day.label + ', ' + label}
                                     onClick={() => add(day.value, period)}
                                     className="min-h-11 rounded-lg px-2 text-xs font-semibold text-petroleum hover:bg-sand">
                                     + Agendar atividade
-                                  </button>
+                                  </button>)}
                                 </div>
                               )}
                             </div>
@@ -1064,9 +1066,9 @@ function AgendaContent({
                       <p className="text-xs text-muted">Partida</p>
                     )}
                   </div>
-                  <Button variant="ghost" onClick={() => add(day.value)}>
+                  {!viewer && (<Button variant="ghost" onClick={() => add(day.value)}>
                     + Adicionar
-                  </Button>
+                  </Button>)}
                 </div>
 
                 {dayItems.length === 0 ? (
@@ -1119,7 +1121,7 @@ function AgendaContent({
                               )}
                             </div>
 
-                            {item.activity_id ? (
+                            {!viewer && item.activity_id ? (
                               <a
                                 href={routeHref('explorar', {
                                   origin: 'agenda',
@@ -1166,7 +1168,7 @@ function AgendaContent({
                               )}
                             </div>
 
-                              <AgendaDetailsSummary item={item} />
+                              {viewer ? (item.address && <p className="text-sm text-muted">{item.address}</p>) : <AgendaDetailsSummary item={item} />}
                               </div>
                             </details>
 
@@ -1241,7 +1243,7 @@ function AgendaContent({
         />
       )}
 
-      {editor?.type === 'new' && (
+      {!viewer && editor?.type === 'new' && (
         <ActivityPicker
           catalog={catalog}
           onClose={() => setEditor(null)}
@@ -1259,7 +1261,7 @@ function AgendaContent({
         />
       )}
 
-      {editor && editor.type !== 'new' && (
+      {!viewer && editor && editor.type !== 'new' && (
         <AgendaProposalDialog
           adminEnabled={isAdmin}
           key={editor.type === 'edit'

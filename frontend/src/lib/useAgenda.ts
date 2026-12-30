@@ -1,11 +1,12 @@
 import { useEffect, useState } from 'react'
 import { useAuth } from './authContext'
-import { agendaChangedEvent, loadAgenda } from './agenda'
+import { agendaChangedEvent, loadAgenda, loadViewerAgenda } from './agenda'
 import type { AgendaItem } from './agenda'
 
 export function useAgenda() {
-  const { session } = useAuth()
-  const token = session?.token
+  const { session, viewerSession } = useAuth()
+  const token = session?.token ?? viewerSession?.token
+  const viewer = Boolean(viewerSession)
 
   const [snapshot, setSnapshot] = useState<{
     token: string
@@ -32,7 +33,8 @@ export function useAgenda() {
 
     const controller = new AbortController()
 
-    loadAgenda(token, controller.signal)
+    const loader = viewer ? loadViewerAgenda : loadAgenda
+    loader(token, controller.signal)
       .then(items => {
         if (!controller.signal.aborted) {
           setSnapshot({ token, items, error: '' })
@@ -49,7 +51,7 @@ export function useAgenda() {
       })
 
     return () => controller.abort()
-  }, [token, revision])
+  }, [token, revision, viewer])
 
   const current = token && snapshot?.token === token
     ? snapshot

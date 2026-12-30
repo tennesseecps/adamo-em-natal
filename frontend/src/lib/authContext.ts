@@ -1,8 +1,9 @@
 import { createContext, useContext } from 'react'
-import type { Session } from './auth'
+import type { Session, ViewerSession } from './auth'
 
 export interface AuthState {
   session: Session | null
+  viewerSession: ViewerSession | null
   checking: boolean
   identify: () => void
   signIn: (session: Session) => void
