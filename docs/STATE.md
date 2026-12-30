@@ -1918,3 +1918,86 @@ registradas nas secoes E15 e E16.
 - CP006 somente apos homologacao. Pendencias anteriores
   permanecem preservadas.
 - Nao registrar chaves, tokens ou links privados no repo.
+
+## CP006 - Encerramento E17
+
+Data de consolidacao: 2026-12-30 18:12:10 -03:00.
+
+Este checkpoint atualiza o estado vigente do CP005
+e encerra as pendencias de publicacao e homologacao E17.
+
+### Acesso privado de visitante
+
+- E17.1 concluida e validada.
+- Autenticacao exclusiva, sem cadastro de participante.
+- Sessao persistente com validade de 90 dias.
+- Token revogavel coletivamente por rotacao do codigo.
+- Agenda restrita a atividades confirmadas.
+- API com selecao explicita dos campos permitidos.
+- Visitante sem permissoes de escrita ou administracao.
+- Navegacao temporal da agenda preservada.
+- Link privado com autenticacao automatica.
+- Chave removida da URL apos captura.
+- Sessao existente de participante preservada.
+- Nenhuma migracao de schema SQLite.
+- Credenciais mantidas fora do repositorio publico.
+
+### E17.2 - Publicacao concluida
+
+Backend:
+- Commit: 8978ddb97ed4336c1147d5dfb17a09d00497e946.
+- Publicado no servidor Asus.
+- Backup consistente do SQLite com integridade validada.
+- SHA256 do backup:
+  15f0b01830103b47db14fa1510664cd33bae5197026ce516d7be70a6208800db
+- Autenticacao de visitante e consulta somente leitura: PASS.
+- Consulta de perfis existentes: PASS.
+- Health publico e rejeicao de acesso nao autenticado: PASS.
+- Configuracao privada persistida.
+- Cloudflare Tunnel e Voxa preservados.
+- Nenhuma restauracao do banco solicitada.
+
+Frontend:
+- Commit: 5d3c5530ce83f1f13a904a880273691b31ae5086.
+- Deploy GitHub Actions: 52775421215, success.
+- Job build: 13 segundos.
+- Job deploy: 8 segundos.
+- Lint: zero erros e avisos.
+- Build: 54 modulos, 259 ms.
+- JS: index-7H1JeAjS.js.
+- CSS: index-pDZj6yju.css.
+- Index e bundles publicos identicos aos locais.
+
+### E17.3 - Homologacao em producao
+
+Resultado confirmado pelo desenvolvedor: 4/4 PASS.
+
+- Abertura direta da agenda pelo link privado.
+- Remocao da chave da barra de endereco.
+- Somente atividades confirmadas, sem edicao.
+- Persistencia da sessao apos reabertura do site.
+
+### Limites e operacao
+
+- O link privado funciona como credencial de acesso.
+- Seu compartilhamento concede acesso ao destinatario.
+- A rotacao do codigo invalida os tokens anteriores,
+  desde que o codigo antigo nao seja reutilizado.
+- Nao existe revogacao individual de visitantes.
+- Logout remove a sessao local.
+- Nenhuma credencial registrada na documentacao.
+- Aceitacao reportada nao equivale a certificacao
+  independente em todos os dispositivos.
+
+### Estado de retomada
+
+- E17 integralmente concluida.
+- CP006 consolida a publicacao e a homologacao.
+- E10.1C.1 permanece suspensa.
+- Pendencias anteriores de Safari/iPhone preservadas.
+- Recuperacao apos reboot e retorno de energia pendentes.
+- Backup recorrente, contingencia e recuperacao de
+  desastre ainda requerem homologacao.
+- Execucao real de prod-start e prod-stop pendente.
+- Proxima demanda funcional a definir.
+- Sincronizacao do indice global em etapa posterior.

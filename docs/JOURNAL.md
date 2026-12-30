@@ -1149,3 +1149,54 @@ Nenhuma ressalva informada.
   do desenvolvedor. Homologacao em producao pendente.
 - Publicar backend primeiro; frontend somente depois
   da verificacao da API. CP006 apos homologacao.
+
+## CP006 - 30/12/2026 - Acesso privado de visitante
+
+Consolidacao: 2026-12-30 18:12:10 -03:00.
+
+### Implementacao E17.1
+
+- E17.1A-R2: autenticacao exclusiva validada.
+- E17.1B: API de agenda confirmada e isolamento.
+- E17.1C: sessao e identificacao no frontend.
+- E17.1D-R5: interface de visitante somente leitura.
+- E17.1E: validacao integrada aprovada.
+- Isolamento de 17 operacoes existentes validado.
+- Perfis existentes e rotacao de codigo testados.
+- E17.1F-R1: link privado com autenticacao automatica.
+- Testes do link, lint e build aprovados.
+- Validacao adicional local dispensada pelo desenvolvedor
+  em favor da homologacao direta em producao.
+
+### Publicacao E17.2
+
+- Primeira tentativa interrompida por validacao de escopo.
+- Guarda de workflows corrigida para considerar .gitkeep.
+- Nenhum commit criado na tentativa interrompida.
+- Backend publicado primeiro, commit:
+  8978ddb97ed4336c1147d5dfb17a09d00497e946.
+- Backup consistente do SQLite criado no Asus.
+- Integridade, autenticacao, leitura e health aprovados.
+- Configuracao privada persistida.
+- Tunnel e Voxa preservados.
+- Frontend publicado posteriormente, commit:
+  5d3c5530ce83f1f13a904a880273691b31ae5086.
+- Deploy 52775421215 aprovado.
+- Build e deploy: 13 e 8 segundos nos respectivos jobs.
+- Index, JS e CSS publicos: MATCH.
+
+### Homologacao E17.3
+
+- Desenvolvedor confirmou 4/4 PASS.
+- Acesso direto, limpeza da chave, somente leitura
+  e persistencia da sessao aprovados.
+
+### Encerramento E17.4A
+
+- Consolidacao documental do CP006.
+- Nenhuma nova alteracao funcional.
+- Nenhuma repeticao dos testes homologados.
+- Historico anterior preservado.
+- Credenciais excluidas da documentacao.
+- Pendencias operacionais anteriores mantidas.
+- Sincronizacao Airtable reservada para E17.4B.
